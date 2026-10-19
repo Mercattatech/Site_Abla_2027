@@ -30,6 +30,15 @@ export function dataPorExtenso(iso: string) {
   return `${d} de ${MESES[m - 1]} de ${a}`;
 }
 
+/** Intervalo legível: "28 e 29 de outubro de 2026", "10 a 12 de março de 2026" ou datas completas se mudar o mês. */
+export function intervaloDatas(inicio: string, fim?: string | null) {
+  if (!fim || fim === inicio) return dataPorExtenso(inicio);
+  const [a1, m1, d1] = inicio.split("-").map(Number);
+  const [a2, m2, d2] = fim.split("-").map(Number);
+  if (a1 === a2 && m1 === m2) return `${d1} ${d2 - d1 === 1 ? "e" : "a"} ${d2} de ${MESES[m1 - 1]} de ${a1}`;
+  return `${dataPorExtenso(inicio)} a ${dataPorExtenso(fim)}`;
+}
+
 /** "2026-10-08" → "08/10/2026" */
 export function dataCurta(iso: string) {
   const [a, m, d] = iso.split("-");

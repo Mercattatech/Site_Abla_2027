@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { cn, dataCurta, dataPorExtenso, ehExterno } from "@/lib/site";
+import { cn, dataCurta, dataPorExtenso, ehExterno, intervaloDatas } from "@/lib/site";
 import { Icone, type NomeIcone } from "./Icone";
 
 // Padrão de card acessível: o link principal fica no título e um pseudo-elemento
@@ -162,8 +162,7 @@ export function CardEvento({ href, titulo, dataInicio, dataFim, local, tipo, enc
         </H>
         <p className="text-sm text-tinta-600">
           <span className="sr-only">Data: </span>
-          <time dateTime={dataInicio}>{dataPorExtenso(dataInicio)}</time>
-          {diaFim && <> a <time dateTime={dataFim}>{dataPorExtenso(dataFim!)}</time></>}
+          <time dateTime={dataInicio}>{intervaloDatas(dataInicio, dataFim)}</time>
         </p>
         <p className="flex items-center gap-1.5 text-sm text-tinta-600">
           <Icone nome="local" tamanho={16} className="shrink-0" />
@@ -202,10 +201,10 @@ export function CardParceiro({ parceiro, titulo, descricao, href, cta, categoria
         {...(fora ? { target: "_blank", rel: "noopener noreferrer" } : {})}
         data-track={href.includes("wa.me") ? "contact_click" : "outbound_click"}
         data-track-params={JSON.stringify(href.includes("wa.me") ? { channel: "whatsapp", purpose: categoria } : { destination: parceiro, link_text: cta })}
-        className="link mt-5 inline-flex items-center gap-1.5 font-semibold"
+        className="link mt-5 font-semibold"
       >
         {cta}
-        {fora && <><Icone nome="externo" tamanho={16} /><span className="sr-only"> (abre em nova aba)</span></>}
+        {fora && <><Icone nome="externo" tamanho={16} className="ml-1 inline-block align-[-2px]" /><span className="sr-only"> (abre em nova aba)</span></>}
       </a>
     </article>
   );

@@ -61,6 +61,12 @@ for (const rota of rotas) {
       violacoes = axe.violations.map((v) => ({ id: v.id, impacto: v.impact, ajuda: v.help, nos: v.nodes.slice(0, 4).map((n) => n.target.join(" ") + " :: " + (n.failureSummary ?? "").split("\n").slice(1, 2).join("")) }));
     }
     if (fotos) {
+      // rola a página para disparar o carregamento preguiçoso das imagens
+      await page.evaluate(async () => {
+        for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); }
+        window.scrollTo(0, 0);
+      });
+      await new Promise((r) => setTimeout(r, 800));
       const nome = `${rota === "/" ? "home" : rota.replace(/^\//, "").replace(/[\/?=&#]/g, "_")}-${w}.png`;
       await page.screenshot({ path: path.join(SAIDA, "telas", nome), fullPage: true });
     }

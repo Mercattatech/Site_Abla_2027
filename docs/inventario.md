@@ -26,21 +26,21 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 - [ ] Contato (/contato)
 
 ### Home
-- [ ] Carrossel com 4 banners (2 para Contato, 1 para Associe-se, 1 para WhatsApp 11 99201-1110)
-- [ ] Banner WhatsApp (11 93429-7652)
-- [ ] Banner PriceFleet / Preço Justo (abla.pricefleet.com.br)
-- [ ] Banner GM Envolve (chevrolet.com.br/gm-envolve)
-- [ ] Banner evento C-Move Minas Gerais (Sympla)
-- [ ] Banner WhatsApp (11 99201-1110) e link "WhatsPaula" (rebrand.ly/WhatsPaula)
-- [ ] Banner Banco Stellantis – financiamento para frotistas
-- [ ] Banner WhatsApp (11 91608-1013)
-- [ ] Banner Uniabla
-- [ ] Banner Área do Associado
-- [ ] Notícias: 4 destaques com imagem + "Ver mais notícias"
-- [ ] Artigos assinados: 3 com autor + "Ver mais artigos" (/artigos)
-- [ ] Seção Eventos
-- [ ] Seção Fala, Associado!
-- [ ] Seção Institucional
+- [x] Carrossel com 4 banners (2 para Contato, 1 para Associe-se, 1 para WhatsApp 11 99201-1110)
+- [x] Banner WhatsApp (11 93429-7652)
+- [x] Banner PriceFleet / Preço Justo (abla.pricefleet.com.br)
+- [x] Banner GM Envolve (chevrolet.com.br/gm-envolve)
+- [x] Banner evento C-Move Minas Gerais (Sympla)
+- [x] Banner WhatsApp (11 99201-1110) e link "WhatsPaula" (rebrand.ly/WhatsPaula)
+- [x] Banner Banco Stellantis – financiamento para frotistas
+- [x] Banner WhatsApp (11 91608-1013)
+- [x] Banner Uniabla
+- [x] Banner Área do Associado
+- [x] Notícias: 4 destaques com imagem + "Ver mais notícias"
+- [x] Artigos assinados: 3 com autor + "Ver mais artigos" (/artigos)
+- [x] Seção Eventos
+- [x] Seção Fala, Associado!
+- [x] Seção Institucional
 
 ### Benefícios
 - [ ] Parceria com corretoras de seguros
@@ -108,9 +108,9 @@ Coletado do site em produção (HTML bruto + imagens dos banners). Itens que ant
 
 #### Home — seções Eventos, Fala, Associado! e Institucional
 As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via editor, em tamanho pequeno (249px), o que explica a impressão de "vazias" no diagnóstico.
-- [ ] Eventos: vídeo "EXPO ABLA 2025" (youtube MDWsvwDa48o)
-- [ ] Fala, Associado!: **8 depoimentos em vídeo de associados reais**: Carmem Marcela (Rovema Locadora, rQ453a1rpd8), Antonio Henrique (Caiena Locadora, G1-2AJigx8U), Christian Sérgio do Couto (Pollo Veículos, mh_Qe4hUYvE), Cláudia Marques (Experience Locadora, _hfYydcpxxE), Vitor Couto (Locavel, FX6ykMg04WA), Paulo Tarso (Cananéia Locadora, YMuTULt7HAg), Pâmela Seibel (Wincar, kxFcCWeZJJo), Hugo Picao (Mac Aluguel de Veículos, HEhteSYeZZI)
-- [ ] Institucional: vídeo "Institucional ABLA" (iM398JKaCgY)
+- [x] Eventos: vídeo "EXPO ABLA 2025" (youtube MDWsvwDa48o)
+- [x] Fala, Associado!: **8 depoimentos em vídeo de associados reais**: Carmem Marcela (Rovema Locadora, rQ453a1rpd8), Antonio Henrique (Caiena Locadora, G1-2AJigx8U), Christian Sérgio do Couto (Pollo Veículos, mh_Qe4hUYvE), Cláudia Marques (Experience Locadora, _hfYydcpxxE), Vitor Couto (Locavel, FX6ykMg04WA), Paulo Tarso (Cananéia Locadora, YMuTULt7HAg), Pâmela Seibel (Wincar, kxFcCWeZJJo), Hugo Picao (Mac Aluguel de Veículos, HEhteSYeZZI)
+- [x] Institucional: vídeo "Institucional ABLA" (iM398JKaCgY)
 
 #### Listagens de Notícias, Destaques, Artigos e Eventos
 - [ ] Notícias (/noticias): 5 por página, cerca de 52 páginas (~260 notícias), paginação `/Noticias/Noticia?nroPagina=N`, **sem filtros nem categorias**. Detalhe em `/noticia/{slug}` com data, título, imagem e corpo. Sem autor estruturado, sem compartilhamento e sem relacionadas.
@@ -128,15 +128,15 @@ As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via edi
 - [ ] **Barra lateral das páginas internas**: linkme.bio + banner PriceFleet + banner Uniabla/WhatsApp (11) 93429-7652.
 - [ ] **Âncoras em /beneficios**: #descontos, #bancos, #seguros, #servicos, #negocios (devem ser preservadas).
 - [ ] **Anuário Brasileiro do Setor de Locação (Anuário ABLA)**: citado nas FAQs #271/#272 e em artigos como a principal fonte de dados do setor (edição 2026: faturamento de R$ 61,7 bi em 2025; investimento de R$ 79 bi em compra de veículos). **Não está hospedado no site.** `[PENDENTE CLIENTE]` arquivo PDF e autorização para publicar.
-- [ ] **Serviços para locadoras: Biometria facial, Checklist e Serasa**: aparecem só dentro da imagem do banner 4 do carrossel (→ WhatsApp 99201-1110) e no banner Serasa ("não há franquia mínima; pague só o que consultar; consulta-teste" → WhatsApp 91608-1013). **Não estão na página de Benefícios.**
-- [ ] **"Seja Parceiro"**: banner 2 do carrossel ("conecte sua marca a mais de 900 locadoras em todo o Brasil" → /contato). Não existe página para parceiros.
-- [ ] **"Sua locadora conectada – cadastre-se e receba informações do setor"**: banner 1 do carrossel (→ /contato). É captação de leads/newsletter.
-- [ ] **Banner "Condições especiais para associados"**: compra de veículos, taxas de financiamento, apoio jurídico (→ /associe-se).
-- [ ] **Banner BYD – Vendas Diretas** (→ WhatsApp 99201-1110): oferta de parceiro.
-- [ ] **Banner Chevrolet Sonic / Expo ABLA** (→ GM Envolve) e **Banco Stellantis – estande B12 na Expo ABLA 2026, São Paulo Expo, 28 e 29/10** (→ financiamento frotistas).
-- [ ] O "Banner Área do Associado" é a arte **"Preço Justo 2.0"**: o software PriceFleet/Preço Justo também é acessado pela Área do Associado. Banner PriceFleet: "Sistema de precificação ABLA, acesso gratuito, versão exclusiva para associados; automação, reforma tributária atualizada, rentabilidade, inteligência de dados".
-- [ ] Banner Uniabla: "Capacitar é investir no crescimento da sua locadora" (→ WhatsApp 93429-7652).
-- [ ] Banner do evento C-Move Minas Gerais (Sympla): o link existe, mas **sem imagem visível** no HTML atual.
+- [x] **Serviços para locadoras: Biometria facial, Checklist e Serasa**: aparecem só dentro da imagem do banner 4 do carrossel (→ WhatsApp 99201-1110) e no banner Serasa ("não há franquia mínima; pague só o que consultar; consulta-teste" → WhatsApp 91608-1013). **Não estão na página de Benefícios.**
+- [x] **"Seja Parceiro"**: banner 2 do carrossel ("conecte sua marca a mais de 900 locadoras em todo o Brasil" → /contato). Não existe página para parceiros.
+- [x] **"Sua locadora conectada – cadastre-se e receba informações do setor"**: banner 1 do carrossel (→ /contato). É captação de leads/newsletter.
+- [x] **Banner "Condições especiais para associados"**: compra de veículos, taxas de financiamento, apoio jurídico (→ /associe-se).
+- [x] **Banner BYD – Vendas Diretas** (→ WhatsApp 99201-1110): oferta de parceiro.
+- [x] **Banner Chevrolet Sonic / Expo ABLA** (→ GM Envolve) e **Banco Stellantis – estande B12 na Expo ABLA 2026, São Paulo Expo, 28 e 29/10** (→ financiamento frotistas).
+- [x] O "Banner Área do Associado" é a arte **"Preço Justo 2.0"**: o software PriceFleet/Preço Justo também é acessado pela Área do Associado. Banner PriceFleet: "Sistema de precificação ABLA, acesso gratuito, versão exclusiva para associados; automação, reforma tributária atualizada, rentabilidade, inteligência de dados".
+- [x] Banner Uniabla: "Capacitar é investir no crescimento da sua locadora" (→ WhatsApp 93429-7652).
+- [x] Banner do evento C-Move Minas Gerais (Sympla): o link existe, mas **sem imagem visível** no HTML atual.
 - [x] Logos em uso: `logo-atualizado-2024.png` (header) e `logo-2024.png` (rodapé). Favicon: `abla-busca-google.png`.
 
 #### Problemas técnicos adicionais (entram no diagnóstico)

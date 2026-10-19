@@ -7,7 +7,7 @@ Atualize este arquivo ao fim de cada fase. Leia-o antes de começar qualquer fas
 |---|---|---|---|---|
 | 01 | Estratégia e sitemap | ✅ Aprovada | Revisão humana (chat) | 19/10/2026 |
 | 02 | Design system | ✅ Concluída (execução contínua autorizada) | Execução contínua pedida pelo usuário em 19/10/2026 | 19/10/2026 |
-| 03 | Home | ⬜ Não iniciada | | |
+| 03 | Home | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 04 | Quem Somos | ⬜ Não iniciada | | |
 | 05 | Setor, Benefícios e Associe-se | ⬜ Não iniciada | | |
 | 06 | Notícias, Artigos e Eventos | ⬜ Não iniciada | | |
@@ -101,6 +101,31 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
   - A imagem de duas notícias da home atual só se associa pela ordem no HTML (o script corrigiu um deslocamento).
 - Arquivos: `app/`, `components/`, `lib/`, `content/`, `public/`, `qa/`, `next.config.ts`, `package.json`, `README.md`.
 - Pendências: códigos de cor oficiais e logo SVG (o logo PNG atual foi recortado e usado como provisório).
+
+### Fase 03 — Home (19/10/2026)
+- O que foi feito: nova home em 11 blocos, todos com texto real (nenhum conteúdo dentro de imagem):
+  1. Hero estático com proposta de valor, CTAs "Quero ser associado" e "Área do Associado" e selo ISO 9001.
+  2. Números do setor com fonte e data.
+  3. Por que se associar (3 pilares + vídeo institucional).
+  4. Acesso rápido do associado (Área do Associado, PriceFleet, Uniabla, FAQ, 0800).
+  5. Fala, Associado! com 3 dos 8 depoimentos reais em vídeo.
+  6. 4 notícias + 3 artigos com autor.
+  7. Eventos: EXPO ABLA 2026 em destaque, com vídeo da edição 2025, próximos eventos e realizados (C-Move).
+  8. Ofertas de parceiros transcritas dos banners (PriceFleet, Serasa, Banco Stellantis, Chevrolet, BYD) + serviços (Biometria, Checklist, Serasa).
+  9. Uniabla.
+  10. Seja parceiro.
+  11. Newsletter (rodapé).
+- Decisões:
+  - Os 3 pilares da estratégia absorvem os grupos sugeridos pela fase (Assessoria, Negócios e Parcerias): "Negócios e parcerias" e "Assessoria e conhecimento", mais "Representação", que é o diferencial institucional para o público 1.
+  - A newsletter ("Sua locadora conectada") fica só no bloco do rodapé, logo abaixo do último bloco da home, para não repetir dois formulários iguais na mesma página.
+  - Cada WhatsApp aparece com finalidade escrita: serviços (99201-1110), Serasa (91608-1013), Uniabla (93429-7652).
+  - O "+900 locadoras" do banner Seja Parceiro não foi usado até a confirmação do cliente.
+  - A home é revalidada a cada 24h para mover eventos de "próximos" para "realizados".
+- Verificação: auditoria sem problemas em 360/768/1280/1440 (axe AA, 1 H1, meta title/description, JSON-LD Organization, sem overflow, todas as imagens com alt).
+- Pendências:
+  - Fotos institucionais para o hero (hoje usa o grafismo da marca).
+  - Frases curtas dos depoimentos.
+  - Validade das ofertas.
 
 <!-- ### Fase XX
 - O que foi feito:

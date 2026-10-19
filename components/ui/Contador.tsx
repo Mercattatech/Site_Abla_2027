@@ -11,17 +11,20 @@ type Props = {
   rotulo: string;
   fonte?: string;
   claro?: boolean;
+  /** Desliga o separador de milhar (ex.: anos) */
+  semMilhar?: boolean;
 };
 
-const fmt = (n: number, casas: number) => n.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas });
+const fmt = (n: number, casas: number, agrupar = true) =>
+  n.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas, useGrouping: agrupar });
 
 /**
  * Número do setor com animação de contagem.
  * O valor final já vem no HTML (SEO, sem JS, leitores de tela); a animação é só visual,
  * roda uma vez ao entrar na tela e é desligada com prefers-reduced-motion.
  */
-export function Contador({ valor, formato = "{n}", casas = 0, rotulo, fonte, claro }: Props) {
-  const final = formato.replace("{n}", fmt(valor, casas));
+export function Contador({ valor, formato = "{n}", casas = 0, rotulo, fonte, claro, semMilhar }: Props) {
+  const final = formato.replace("{n}", fmt(valor, casas, !semMilhar));
   const [exibido, setExibido] = useState(final);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -38,7 +41,7 @@ export function Contador({ valor, formato = "{n}", casas = 0, rotulo, fonte, cla
         const passo = (t: number) => {
           const p = Math.min(1, (t - inicio) / dur);
           const suave = 1 - Math.pow(1 - p, 3);
-          setExibido(formato.replace("{n}", fmt(valor * suave, casas)));
+          setExibido(formato.replace("{n}", fmt(valor * suave, casas, !semMilhar)));
           if (p < 1) raf = requestAnimationFrame(passo);
         };
         raf = requestAnimationFrame(passo);
@@ -50,7 +53,7 @@ export function Contador({ valor, formato = "{n}", casas = 0, rotulo, fonte, cla
       obs.disconnect();
       cancelAnimationFrame(raf);
     };
-  }, [valor, formato, casas]);
+  }, [valor, formato, casas, semMilhar]);
 
   return (
     <div ref={ref} className="flex flex-col">

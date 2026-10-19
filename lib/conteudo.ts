@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Bloco } from "@/components/ui/TextoRico";
+import eventosJson from "@/content/eventos.json";
 
 const RAIZ = path.join(process.cwd(), "content");
 
@@ -49,6 +50,43 @@ export function noticia(slug: string) {
 export function artigo(slug: string) {
   return artigos().find((a) => a.slug === slug);
 }
+
+export type Evento = {
+  slug: string;
+  titulo: string;
+  tipo: string;
+  inicio: string;
+  fim: string;
+  local: string;
+  cidade: string;
+  endereco: string | null;
+  organizador: string;
+  resumo: string;
+  descricao: Bloco[];
+  programacao: string[];
+  numerosEdicaoAnterior?: { valor: string; rotulo: string }[];
+  inscricao: { href: string; rotulo: string; plataforma: string };
+  expositores?: { nome: string; detalhe: string }[];
+  video?: { youtubeId: string; titulo: string };
+  noticiaRelacionada?: string;
+  idAntigo?: number;
+  pendente?: string;
+  fonte?: string;
+};
+
+/** Data de hoje em São Paulo (AAAA-MM-DD). As páginas de eventos são revalidadas diariamente. */
+export function hojeSP() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
+}
+
+export function eventos(): Evento[] {
+  return (eventosJson as Evento[]).slice().sort((a, b) => a.inicio.localeCompare(b.inicio));
+}
+
+export const encerrado = (e: Evento) => e.fim < hojeSP();
+export const proximosEventos = () => eventos().filter((e) => !encerrado(e));
+export const eventosRealizados = () => eventos().filter(encerrado).reverse();
+export const evento = (slug: string) => eventos().find((e) => e.slug === slug);
 
 /** Primeiro parágrafo, sem marcação, cortado em ~`max` caracteres (para cards e meta description). */
 export function resumo(body: Bloco[], max = 180) {
