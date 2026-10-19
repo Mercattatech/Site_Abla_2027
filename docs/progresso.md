@@ -9,7 +9,7 @@ Atualize este arquivo ao fim de cada fase. Leia-o antes de começar qualquer fas
 | 02 | Design system | ✅ Concluída (execução contínua autorizada) | Execução contínua pedida pelo usuário em 19/10/2026 | 19/10/2026 |
 | 03 | Home | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 04 | Quem Somos | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
-| 05 | Setor, Benefícios e Associe-se | ⬜ Não iniciada | | |
+| 05 | Setor, Benefícios e Associe-se | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 06 | Notícias, Artigos e Eventos | ⬜ Não iniciada | | |
 | 07 | Contato e Área do Associado | ⬜ Não iniciada | | |
 | 08 | Revisão final | ⬜ Não iniciada | | |
@@ -153,6 +153,42 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
   - Teclado OK no FAQ (120 paradas) e na Diretoria.
   - 301 testados.
 - Pendências: texto/PDF do Código de Conduta; fotos da diretoria; contato da unidade BH; revisão jurídica das FAQs.
+
+### Fase 05 — Setor, Benefícios e Associe-se (19/10/2026)
+- O que foi feito:
+  - **/setor-de-locacao:**
+    - Números em destaque com fonte e data.
+    - 3 gráficos: frota GTF/RAC em barra 100%, locadoras por tipo em barras e terceirização Brasil × Europa/EUA em faixas.
+    - Bloco "Quer abrir uma locadora?" com SEBRAE, SEST/SENAT e guia, além do link para o Anuário.
+  - **/como-abrir-uma-locadora (nova):** guia em 5 passos montado com textos existentes (definição da atividade, FAQ #275 de legislação, SEBRAE, SEST/SENAT/Uniabla, filiação provisória) e 7 FAQs para quem está começando.
+  - **/anuario (nova):** o que o Anuário mede (FAQs #271/#272) e o destaque de R$ 79 bi citado em artigo da ABLA. Download pronto para quando o PDF chegar.
+  - **/beneficios:**
+    - 3 pilares com argumento e texto integral; as âncoras #descontos, #bancos e #seguros foram preservadas.
+    - Ferramentas e serviços (#ferramentas, nova): PriceFleet em destaque, Serasa, Biometria e Checklist.
+    - Destaque do 0800, Assessoria direta (#servicos) com os 11 itens em 4 grupos e Negócios (#negocios) com os 11 itens e ícones.
+    - Ofertas de parceiros, depoimentos, "Veja também" e CTA no meio e no fim.
+  - **/associe-se:**
+    - Topo com 3 motivos e CTA.
+    - Checklist "quem pode" (aceitos × não aceitos) e passo a passo em 5 etapas.
+    - Documentos em duas colunas (regular × provisória), com âncora #filiacao-provisoria.
+    - Projeto ISA destacado e investimento com `mailto:` funcionando.
+    - Depoimentos, FAQ da associação (8 perguntas, com FAQPage) e CTA repetido 3×, sempre com o aviso "abre em nova aba, na plataforma de associados (Associatec)".
+- Gráficos:
+  - Paleta validada com o script da skill de dataviz: azul-500 #255d96 + sol-600 #E0A800. Passa em faixa de luminosidade, croma, CVD (ΔE 34) e visão normal (ΔE 39). As cores da marca puras falhavam na faixa de luminosidade.
+  - O amarelo tem contraste < 3:1 com o fundo, compensado com rótulo visível em todo valor e tabela de dados em cada gráfico.
+  - Gráficos sem tooltip: todos os valores (2 a 3 por gráfico) já têm rótulo direto, então o hover não acrescentaria informação.
+  - Descrição em texto para leitores de tela.
+- GTM: `associe_cta_click` nos CTAs internos e `associe_outbound` nos botões que levam ao Associatec; `contact_click` nos e-mails de associação.
+- Reescritas registradas:
+  - Associe-se: os títulos em MAIÚSCULAS viraram caixa normal e as listas com "–" viraram checklists. O título duplicado ("PROCESSO ASSOCIATIVO – DOCUMENTAÇÃO" aparecia 2×) virou "Documentação" com duas colunas.
+  - O passo a passo é novo, mas construído com frases do texto original. O passo "Boas-vindas" é texto novo, sem prazos.
+  - Benefícios: o item "Rastreamento Softwares de Gestão" (dois itens colados no original) foi separado em "Rastreamento" e "Softwares de gestão específicos para locadoras"; "aba Perguntas & Respostas" → "seção Perguntas & Respostas".
+  - FAQ da associação: respostas montadas só com o texto existente. A primeira versão do resumo da #251 acrescentava "bancos", o que não está no original; foi corrigido para o texto integral.
+- Verificação: 20 verificações (5 páginas × 4 larguras) sem problemas; os gráficos foram conferidos visualmente em 360 e 1280.
+- Pendências:
+  - Faixa de valores da associação.
+  - PDF do Anuário.
+  - Validação das descrições de Biometria e Checklist (texto explicativo novo, a partir do banner).
 
 <!-- ### Fase XX
 - O que foi feito:

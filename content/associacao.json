@@ -1,0 +1,109 @@
+{
+  "_fonte": "Texto integral de /associe-se (levantado em 19/10/2026). Passo a passo e FAQ de filiação organizados a partir desse texto e das FAQs #243 e #251.",
+  "perfil": {
+    "intro": "Poderá ser admitida como associada toda empresa que exerça as seguintes atividades econômicas, segundo a classificação (CNAE) adotada pela Receita Federal do Brasil:",
+    "cnaes": [
+      {
+        "codigo": "77.11-0-00",
+        "descricao": "Locação de automóveis sem condutor"
+      },
+      {
+        "codigo": "49.23-0-02",
+        "descricao": "Serviço de transporte de passageiros – locação de automóveis com motorista"
+      }
+    ],
+    "regras": [
+      "Para empresas que possuem as atividades econômicas citadas como “secundária”, é exigida a atuação há no mínimo 6 (seis) meses."
+    ],
+    "exclusoes": [
+      "Empresas que atuem na atividade de compra e venda de veículos",
+      "Empresas que atuam na locação de táxi"
+    ]
+  },
+  "documentos": {
+    "regular": [
+      "Contrato social e alterações (se houver)",
+      "Cartão do CNPJ",
+      "Alvará de funcionamento ou licença de funcionamento",
+      "2 (dois) contratos de locação (dos veículos) e notas de débito",
+      "Cópia do CRLV dos veículos locados nos contratos de locação enviados"
+    ],
+    "regularObs": "Caso seja necessário, será solicitada documentação complementar.",
+    "provisoria": [
+      "Alvará ou licença de funcionamento",
+      "Contrato social e alterações (se houver)",
+      "Cartão do CNPJ"
+    ]
+  },
+  "provisoria": "Sua locadora de veículos acabou de ser constituída e ainda não possui operação? É possível se associar! Empresas nessas condições só serão aceitas se tiverem a locação de veículos como atividade principal em seu CNPJ e atendam as demais regras associativas. Neste caso será realizada a “filiação provisória”, tendo um prazo de até seis meses para que a locadora apresente a documentação complementar e comprove sua atuação.",
+  "investimento": {
+    "texto": "Para mais informações sobre a taxa de adesão e a contribuição associativa, e para o envio de documentação, entre em contato:",
+    "emails": [
+      "admsp@abla.com.br",
+      "relacionamento@abla.com.br"
+    ],
+    "_pendente": "[PENDENTE CLIENTE] faixa de valores da taxa de adesão e da contribuição (ou decisão de não exibir)"
+  },
+  "isa": [
+    "O Projeto de Integração Sindloc-ABLA (ISA) promove o acesso de locadoras para se associarem e facilita a integração das associadas já existentes em ambas as entidades.",
+    "Pagando uma só contribuição associativa, a locadora garante economia na mensalidade ao mesmo tempo em que multiplica os benefícios, na medida em que passa a contar com produtos, serviços, assistência e atendimento da ABLA e do Sindloc.",
+    "Importante: com o ISA, a ABLA e o Sindloc continuam a operar de acordo com seus próprios estatutos, regulamentos, decisões e diretrizes estabelecidas por suas administrações."
+  ],
+  "passos": [
+    {
+      "titulo": "Confira os requisitos",
+      "texto": "Verifique se a sua empresa tem um dos CNAEs aceitos e se atende às demais regras associativas."
+    },
+    {
+      "titulo": "Separe os documentos",
+      "texto": "Reúna a documentação da filiação regular ou, se a locadora acabou de ser constituída, da filiação provisória."
+    },
+    {
+      "titulo": "Cadastre-se",
+      "texto": "Clique em “Quero ser associado”, preencha suas informações e insira os documentos na plataforma de associados da ABLA."
+    },
+    {
+      "titulo": "Análise",
+      "texto": "A ABLA analisa o cadastro e a documentação. Caso seja necessário, será solicitada documentação complementar."
+    },
+    {
+      "titulo": "Boas-vindas",
+      "texto": "Com a filiação concluída, sua locadora passa a contar com os benefícios da ABLA e com o acesso à Área do Associado."
+    }
+  ],
+  "faq": [
+    {
+      "pergunta": "Quem pode se associar à ABLA?",
+      "resposta": "Empresas que exerçam a atividade de locação de automóveis sem condutor (CNAE 77.11-0-00) ou locação de automóveis com motorista (CNAE 49.23-0-02). Locadoras grandes, médias e pequenas, sejam franqueadoras, franqueadas ou independentes, têm os mesmos direitos."
+    },
+    {
+      "pergunta": "A locação é atividade secundária da minha empresa. Posso me associar?",
+      "resposta": "Sim, desde que a empresa atue na atividade há no mínimo 6 (seis) meses."
+    },
+    {
+      "pergunta": "Minha locadora acabou de ser aberta. Posso me associar?",
+      "resposta": "Sim, pela filiação provisória, desde que a locação de veículos seja a atividade principal no CNPJ e as demais regras associativas sejam atendidas. A locadora tem até seis meses para apresentar a documentação complementar e comprovar sua atuação."
+    },
+    {
+      "pergunta": "Quais empresas não podem se associar?",
+      "resposta": "Empresas que atuam na compra e venda de veículos e empresas que atuam na locação de táxi."
+    },
+    {
+      "pergunta": "Quanto custa se associar?",
+      "resposta": "Para informações sobre a taxa de adesão e a contribuição associativa, escreva para [admsp@abla.com.br](mailto:admsp@abla.com.br) ou [relacionamento@abla.com.br](mailto:relacionamento@abla.com.br)."
+    },
+    {
+      "pergunta": "Quais as vantagens de se associar à ABLA?",
+      "resposta": "A ABLA oferece aos associados parcerias com diversas montadoras, seguradoras, fornecedoras de peças e acessórios, assessoria sobre legislação de trânsito e fiscal, apoio jurídico, auxílio na prevenção de fraudes e apropriação indébita, avaliação de crédito e cadastro e biometria facial. Veja todos os detalhes na página de [Benefícios](/beneficios)."
+    },
+    {
+      "pergunta": "Já sou associado do Sindloc. Preciso pagar duas contribuições?",
+      "resposta": "Com o Projeto de Integração Sindloc-ABLA (ISA), a locadora paga uma só contribuição associativa e passa a contar com produtos, serviços, assistência e atendimento das duas entidades."
+    },
+    {
+      "pergunta": "Os cursos da Uniabla são só para associados?",
+      "resposta": "Prioritariamente, os cursos são dirigidos aos associados da ABLA e aos filiados aos Sindicatos das Locadoras (SINDLOC) em cada estado. As vagas remanescentes são oferecidas para empresas não associadas. O programa de cada ano está no portal da [Uniabla](https://www.uniabla.com.br/)."
+    }
+  ],
+  "_faq_fontes": "Respostas construídas somente com o texto atual de /associe-se e /modernizacao e das FAQs #251 (integral) e #243 (integral, com a ordem das frases ajustada)."
+}

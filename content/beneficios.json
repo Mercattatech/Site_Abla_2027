@@ -1,0 +1,82 @@
+{
+  "_fonte": "Texto integral de /beneficios (levantado em 19/10/2026). Agrupamentos e ícones são novos; os itens são os originais.",
+  "intro": "Nós da ABLA consideramos de suma importância realizarmos acordos e parcerias com empresas fornecedoras dos diversos produtos e serviços que são contratados e adquiridos pelas locadoras associadas. Desta forma, buscamos constantemente empresas especializadas em nosso setor visando conseguir condições comerciais vantajosas para nossos associados.",
+  "pilares": [
+    {
+      "id": "seguros",
+      "titulo": "Parceria com corretoras de seguros",
+      "curto": "Seguros",
+      "icone": "escudo",
+      "argumento": "As melhores e maiores corretoras do mercado, com parcerias exclusivas para associados.",
+      "texto": "As corretoras de seguros fazem parte deste grupo de empresas e temos hoje as melhores e maiores corretoras do mercado brasileiro com parcerias exclusivas para nossos associados."
+    },
+    {
+      "id": "descontos",
+      "titulo": "Acordo com montadoras e descontos exclusivos",
+      "curto": "Montadoras",
+      "icone": "carro",
+      "argumento": "O setor compra cerca de 13% de toda a produção nacional de automóveis.",
+      "texto": "Nosso setor é hoje o maior comprador de veículos leves do Brasil. Adquirimos cerca de 13% de toda a produção nacional de automóveis. Desta forma, a ABLA como única representante nacional do setor de locação de automóveis, mantém constante diálogo com todas as montadoras que atuam em território nacional, conseguindo com isso condições comerciais extremamente vantajosas para a aquisição e manutenção de veículos."
+    },
+    {
+      "id": "bancos",
+      "titulo": "Parceria com bancos",
+      "curto": "Bancos",
+      "icone": "banco",
+      "argumento": "Um dos segmentos com melhor comportamento no pagamento de financiamentos.",
+      "texto": "O segmento de locação de automóveis é considerado pelo mercado financeiro como um dos que possui o melhor comportamento no pagamento de seus financiamentos. Além disso, somos grandes consumidores dos produtos e serviços de instituições financeiras tais como: financiamentos, adquirência de cartões, seguros, consórcios, etc."
+    }
+  ],
+  "assessoria": {
+    "titulo": "Assessoria direta",
+    "subtitulo": "Atendimento de dúvidas específicas de cada associado",
+    "grupos": [
+      {
+        "titulo": "Jurídico e fiscal",
+        "icone": "balanca",
+        "itens": ["Legislação de trânsito", "Legislação fiscal", "Apoio jurídico"]
+      },
+      {
+        "titulo": "Operação da locadora",
+        "icone": "carro",
+        "itens": [
+          "Questões operacionais (cobrança, infrações de trânsito, devolução de veículos, sinistros, desmobilização, manutenção etc.)",
+          "Desbloqueio de cadastro junto a montadoras em casos de venda de ativo antes do prazo (12 meses), em casos de sinistro",
+          "Orientação sobre o uso do software Preço Justo"
+        ]
+      },
+      {
+        "titulo": "Prevenção a fraudes",
+        "icone": "escudoCheck",
+        "itens": ["Auxílio na prevenção a fraudes (estelionato, CNH falsa, cartão de crédito clonado etc.)"]
+      },
+      {
+        "titulo": "Atendimento",
+        "icone": "chat",
+        "itens": [
+          "Canal de atendimento 0800 aos associados",
+          "Resposta aos e-mails recebidos no abla@abla.com.br, Facebook e Portal ABLA (Fale Conosco)",
+          "Publicação de todas as questões respondidas no Portal ABLA, na seção “Perguntas & Respostas”",
+          "Atualização de cadastro via site"
+        ]
+      }
+    ]
+  },
+  "negocios": {
+    "titulo": "Negócios",
+    "subtitulo": "Fornecedores com condições diferenciadas para associados",
+    "itens": [
+      { "titulo": "Aquisição de veículos de várias montadoras", "icone": "carro" },
+      { "titulo": "Taxas diferenciadas para financiamento de veículos", "icone": "cifrao" },
+      { "titulo": "Concessionárias fidelizadas", "icone": "predio" },
+      { "titulo": "Corretora de seguros", "icone": "escudo" },
+      { "titulo": "Consultas de análise de crédito", "icone": "lupaCheck" },
+      { "titulo": "Blindagens", "icone": "escudoCheck" },
+      { "titulo": "Rastreamento", "icone": "satelite" },
+      { "titulo": "Softwares de gestão específicos para locadoras", "icone": "grafico" },
+      { "titulo": "Sinalização da frota", "icone": "sinal" },
+      { "titulo": "Assistência 24 horas", "icone": "relogio" },
+      { "titulo": "Compra de pneus", "icone": "pneu" }
+    ]
+  }
+}

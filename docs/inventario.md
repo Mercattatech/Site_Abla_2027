@@ -19,9 +19,9 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
   - [x] Diretoria (/diretoria)
   - [x] Perguntas Frequentes (/perguntas-frequentes)
   - [x] Código de Conduta (/codigo-de-conduta)
-- [ ] Setor de Locação (/setor-de-locacao)
+- [x] Setor de Locação (/setor-de-locacao)
 - [ ] Notícias (/noticias e /destaques)
-- [ ] Benefícios (/beneficios)
+- [x] Benefícios (/beneficios)
 - [x] Uniabla (externo: uniabla.com.br)
 - [ ] Contato (/contato)
 
@@ -43,30 +43,30 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 - [x] Seção Institucional
 
 ### Benefícios
-- [ ] Parceria com corretoras de seguros
-- [ ] Acordo com montadoras e descontos exclusivos (setor compra ~13% da produção nacional de automóveis)
-- [ ] Parceria com bancos (setor com bom histórico de pagamento; financiamentos, adquirência, seguros, consórcios)
-- [ ] Serviços – Assessoria direta: legislação de trânsito; legislação fiscal; apoio jurídico; questões operacionais (cobrança, infrações, devolução, sinistros, desmobilização, manutenção); resposta a e-mail/Facebook/Fale Conosco; publicação de Perguntas & Respostas; prevenção a fraudes (estelionato, CNH falsa, cartão clonado); orientação sobre o software Preço Justo; desbloqueio de cadastro junto a montadoras em venda antecipada de ativo (sinistro); atualização de cadastro via site; atendimento 0800
-- [ ] Negócios: aquisição de veículos de várias montadoras; blindagens; rastreamento; softwares de gestão para locadoras; sinalização de frota; assistência 24h; pneus; corretora de seguros; análise de crédito; taxas diferenciadas de financiamento; concessionárias fidelizadas
-- [ ] "Veja também" com notícias relacionadas
+- [x] Parceria com corretoras de seguros
+- [x] Acordo com montadoras e descontos exclusivos (setor compra ~13% da produção nacional de automóveis)
+- [x] Parceria com bancos (setor com bom histórico de pagamento; financiamentos, adquirência, seguros, consórcios)
+- [x] Serviços – Assessoria direta: legislação de trânsito; legislação fiscal; apoio jurídico; questões operacionais (cobrança, infrações, devolução, sinistros, desmobilização, manutenção); resposta a e-mail/Facebook/Fale Conosco; publicação de Perguntas & Respostas; prevenção a fraudes (estelionato, CNH falsa, cartão clonado); orientação sobre o software Preço Justo; desbloqueio de cadastro junto a montadoras em venda antecipada de ativo (sinistro); atualização de cadastro via site; atendimento 0800
+- [x] Negócios: aquisição de veículos de várias montadoras; blindagens; rastreamento; softwares de gestão para locadoras; sinalização de frota; assistência 24h; pneus; corretora de seguros; análise de crédito; taxas diferenciadas de financiamento; concessionárias fidelizadas
+- [x] "Veja também" com notícias relacionadas
 
 ### Setor de Locação
-- [ ] Definição da atividade (capital intensivo, riscos da locadora)
-- [ ] Cultura da locação: 20–25% das empresas privadas no Brasil com frota terceirizada vs. 55–70% na Europa/EUA; crescimento entre pessoas físicas
-- [ ] Frota: 1.717.848 automóveis e comerciais leves (jan/2026) — 54% GTF (Gestão e Terceirização de Frotas) / 46% RAC (Rent a Car)
-- [ ] Locadoras: 37.047 (jan/2026) — 21.217 leves; 6.306 leves com motorista; 9.524 outros meios (caminhões, ônibus, motos)
-- [ ] Como abrir uma locadora: indicação do SEBRAE (sebrae.com.br)
-- [ ] Cursos SEST/SENAT (uniabla.com.br/cursos-sest-senat)
+- [x] Definição da atividade (capital intensivo, riscos da locadora)
+- [x] Cultura da locação: 20–25% das empresas privadas no Brasil com frota terceirizada vs. 55–70% na Europa/EUA; crescimento entre pessoas físicas
+- [x] Frota: 1.717.848 automóveis e comerciais leves (jan/2026) — 54% GTF (Gestão e Terceirização de Frotas) / 46% RAC (Rent a Car)
+- [x] Locadoras: 37.047 (jan/2026) — 21.217 leves; 6.306 leves com motorista; 9.524 outros meios (caminhões, ônibus, motos)
+- [x] Como abrir uma locadora: indicação do SEBRAE (sebrae.com.br)
+- [x] Cursos SEST/SENAT (uniabla.com.br/cursos-sest-senat)
 
 ### Associe-se
-- [ ] Perfil exigido: CNAE 77.11-0-00 (locação sem condutor) e 49.23-0-02 (locação com motorista)
-- [ ] Atividade secundária exige mínimo de 6 meses de atuação
-- [ ] Exclusões: compra e venda de veículos; locação de táxi
-- [ ] Documentação: contrato social e alterações; cartão CNPJ; alvará/licença; 2 contratos de locação e notas de débito; CRLV dos veículos dos contratos; documentação complementar se necessário
-- [ ] Filiação provisória: empresas recém-constituídas com locação como atividade principal; prazo de até 6 meses; documentos: alvará/licença, contrato social, cartão CNPJ
-- [ ] Taxa de adesão e contribuição: contato por admsp@abla.com.br e relacionamento@abla.com.br
-- [ ] Projeto ISA (Integração Sindloc-ABLA): uma contribuição, benefícios das duas entidades, estatutos independentes
-- [ ] Botão "Quero ser Associado" (Associatec – cadastro PJ)
+- [x] Perfil exigido: CNAE 77.11-0-00 (locação sem condutor) e 49.23-0-02 (locação com motorista)
+- [x] Atividade secundária exige mínimo de 6 meses de atuação
+- [x] Exclusões: compra e venda de veículos; locação de táxi
+- [x] Documentação: contrato social e alterações; cartão CNPJ; alvará/licença; 2 contratos de locação e notas de débito; CRLV dos veículos dos contratos; documentação complementar se necessário
+- [x] Filiação provisória: empresas recém-constituídas com locação como atividade principal; prazo de até 6 meses; documentos: alvará/licença, contrato social, cartão CNPJ
+- [x] Taxa de adesão e contribuição: contato por admsp@abla.com.br e relacionamento@abla.com.br
+- [x] Projeto ISA (Integração Sindloc-ABLA): uma contribuição, benefícios das duas entidades, estatutos independentes
+- [x] Botão "Quero ser Associado" (Associatec – cadastro PJ)
 
 ### Rodapé
 - [x] Newsletter (cadastro de e-mail)
@@ -126,8 +126,8 @@ As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via edi
 - [x] **Google Analytics 4 G-4V2ZLN2W6S** via gtag direto, em paralelo ao GTM.
 - [x] **Popup na home** (`#modalPopupHome`, abre automaticamente): mecanismo ativo, sem conteúdo no momento do levantamento.
 - [ ] **Barra lateral das páginas internas**: linkme.bio + banner PriceFleet + banner Uniabla/WhatsApp (11) 93429-7652.
-- [ ] **Âncoras em /beneficios**: #descontos, #bancos, #seguros, #servicos, #negocios (devem ser preservadas).
-- [ ] **Anuário Brasileiro do Setor de Locação (Anuário ABLA)**: citado nas FAQs #271/#272 e em artigos como a principal fonte de dados do setor (edição 2026: faturamento de R$ 61,7 bi em 2025; investimento de R$ 79 bi em compra de veículos). **Não está hospedado no site.** `[PENDENTE CLIENTE]` arquivo PDF e autorização para publicar.
+- [x] **Âncoras em /beneficios**: #descontos, #bancos, #seguros, #servicos, #negocios (devem ser preservadas).
+- [x] **Anuário Brasileiro do Setor de Locação (Anuário ABLA)**: citado nas FAQs #271/#272 e em artigos como a principal fonte de dados do setor (edição 2026: faturamento de R$ 61,7 bi em 2025; investimento de R$ 79 bi em compra de veículos). **Não está hospedado no site.** `[PENDENTE CLIENTE]` arquivo PDF e autorização para publicar.
 - [x] **Serviços para locadoras: Biometria facial, Checklist e Serasa**: aparecem só dentro da imagem do banner 4 do carrossel (→ WhatsApp 99201-1110) e no banner Serasa ("não há franquia mínima; pague só o que consultar; consulta-teste" → WhatsApp 91608-1013). **Não estão na página de Benefícios.**
 - [x] **"Seja Parceiro"**: banner 2 do carrossel ("conecte sua marca a mais de 900 locadoras em todo o Brasil" → /contato). Não existe página para parceiros.
 - [x] **"Sua locadora conectada – cadastre-se e receba informações do setor"**: banner 1 do carrossel (→ /contato). É captação de leads/newsletter.

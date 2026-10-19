@@ -1,0 +1,42 @@
+{
+  "_fonte": "Texto integral de /setor-de-locacao (levantado em 19/10/2026). Números: ABLA, janeiro/2026.",
+  "definicao": "Basicamente, a atividade de locação de veículos exige capital intensivo e é caracterizada pela entrega de veículos para utilização de outras pessoas, mediante pagamento de um aluguel. Nessa atividade, a locadora fica com os riscos da não devolução e do estado de conservação em que os veículos são devolvidos.",
+  "fonteNumeros": "ABLA, janeiro de 2026",
+  "frota": {
+    "total": 1717848,
+    "descricao": "automóveis e comerciais leves",
+    "partes": [
+      { "id": "gtf", "sigla": "GTF", "nome": "Gestão e Terceirização de Frotas", "percentual": 54, "texto": "Contratos de longa duração para empresas privadas e órgãos públicos; e para carros por assinatura para pessoas físicas." },
+      { "id": "rac", "sigla": "RAC", "nome": "Rent a Car", "percentual": 46, "texto": "Aluguéis de curta duração para turismo (viagens de lazer e viagens de negócios); e locações para motoristas de aplicativos." }
+    ]
+  },
+  "locadoras": {
+    "total": 37047,
+    "tipos": [
+      { "rotulo": "Automóveis e comerciais leves", "valor": 21217, "texto": "oferecendo locação de automóveis e veículos comerciais leves" },
+      { "rotulo": "Outros meios de transporte", "valor": 9524, "texto": "oferecendo locação de outros meios de transporte (caminhões, ônibus, motos e outros)" },
+      { "rotulo": "Automóveis e comerciais leves, com motorista", "valor": 6306, "texto": "oferecendo locação de automóveis e veículos comerciais leves, com motorista" }
+    ]
+  },
+  "cultura": {
+    "texto1": "O aluguel de veículos está ganhando espaço em todos os setores e tem potencial para crescer: no Brasil, aproximadamente 20% a 25% das empresas privadas têm frotas terceirizadas, enquanto na Europa e nos Estados Unidos elas são entre 55% e 70%.",
+    "texto2": "E, também, mais pessoas físicas estão descobrindo que alugar é fácil e barato, desmistificando a ideia do passado de que alugar era complicado e caro.",
+    "faixas": [
+      { "rotulo": "Brasil", "min": 20, "max": 25 },
+      { "rotulo": "Europa e Estados Unidos", "min": 55, "max": 70 }
+    ]
+  },
+  "abrir": {
+    "sebrae": "Para entender como abrir, melhorar, ampliar ou desenvolver habilidades para gerir uma empresa de locação de veículos, a ABLA indica aos interessados que procurem diretamente o SEBRAE (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas).",
+    "sebrae2": "Há unidades em cada um dos estados da federação e no Distrito Federal, com ideias, oportunidades e orientações para ajudar empreendedores.",
+    "sestSenat": "Também é interessante checar cursos de qualificação relacionados ao transporte dentro da parceria entre a ABLA e o SEST/SENAT."
+  },
+  "anuario": {
+    "_pendente": "[PENDENTE CLIENTE] arquivo PDF da edição atual, edições anteriores e autorização de publicação",
+    "pdf": null,
+    "edicaoAtual": "Anuário ABLA 2026",
+    "destaques": [
+      { "valor": "R$ 79 bilhões", "rotulo": "investidos pelas locadoras na compra de veículos no último ano", "fonte": "Anuário ABLA 2026, citado no artigo “China, os EUA e os números do setor no Brasil” (27/05/2026)" }
+    ]
+  }
+}
