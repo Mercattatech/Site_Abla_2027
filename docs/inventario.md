@@ -11,14 +11,14 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 - [x] Logo ABLA + selo ISO 9001
 
 ### Menu principal
-- [ ] Quem Somos
-  - [ ] Histórias (/historias)
-  - [ ] Modernização (/modernizacao)
-  - [ ] Grandes Princípios (/grandes-principios)
-  - [ ] Onde Estamos (/onde-estamos)
-  - [ ] Diretoria (/diretoria)
-  - [ ] Perguntas Frequentes (/perguntas-frequentes)
-  - [ ] Código de Conduta (/codigo-de-conduta)
+- [x] Quem Somos
+  - [x] Histórias (/historias)
+  - [x] Modernização (/modernizacao)
+  - [x] Grandes Princípios (/grandes-principios)
+  - [x] Onde Estamos (/onde-estamos)
+  - [x] Diretoria (/diretoria)
+  - [x] Perguntas Frequentes (/perguntas-frequentes)
+  - [x] Código de Conduta (/codigo-de-conduta)
 - [ ] Setor de Locação (/setor-de-locacao)
 - [ ] Notícias (/noticias e /destaques)
 - [ ] Benefícios (/beneficios)
@@ -84,20 +84,20 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 Coletado do site em produção (HTML bruto + imagens dos banners). Itens que antes estavam como "A levantar".
 
 #### Quem Somos — conteúdo das 7 subpáginas
-- [ ] **Histórias** (/historias): fundação oficial em 30/03/1977 em São Paulo; origem da locação em meados dos anos 1950 (revendas de usados); 1956 — Auto Drive S.A. (Adalberto Camargo e outros), primeira empresa exclusiva de locação; primeiro carro alugado: um Fusca; anos 1960 — profissionalização com base no modelo norte-americano, contratos de longo prazo, chegada de redes internacionais, franquias; anos 1970 — necessidade de associação com 4 objetivos: defender interesses, profissionalizar, divulgar a atividade e combater concorrência predatória.
-- [ ] **Modernização** (/modernizacao): 8 blocos — Modernização (mobilidade urbana, políticas públicas), Abrangência (grandes, médias e pequenas; franqueadoras, franqueadas e independentes; mesmos direitos; 26 estados + DF), Qualificação (Uniabla), Crescimento (orientação administrativa, jurídica e operacional; fornecedores com preços e prazos diferenciados), Conduta (código de conduta; livre iniciativa e concorrência leal), Network (eventos digitais e presenciais, palestras, painéis, workshops, rodadas de negócios, encontros jurídicos, convenções), Comunicação (publicações próprias, imprensa, portal, redes), Governança (Conselho Nacional eleito a cada 3 anos; conselho consultivo de ex-presidentes; diretores regionais).
-- [ ] **Grandes Princípios** (/grandes-principios): Propósito transformador ("Representar o setor e entregar valor aos associados"); 4 valores — Transparência, Foco no associado, Gente que entrega, Resultados impulsionadores (cada um com 3 frases de apoio); Visão ("Consolidar o segmento como fundamental para a mobilidade"); Política da Qualidade (3 compromissos) — base do selo ISO 9001.
-- [ ] **Onde Estamos** (/onde-estamos): 3 unidades com função descrita —
+- [x] **Histórias** (/historias): fundação oficial em 30/03/1977 em São Paulo; origem da locação em meados dos anos 1950 (revendas de usados); 1956 — Auto Drive S.A. (Adalberto Camargo e outros), primeira empresa exclusiva de locação; primeiro carro alugado: um Fusca; anos 1960 — profissionalização com base no modelo norte-americano, contratos de longo prazo, chegada de redes internacionais, franquias; anos 1970 — necessidade de associação com 4 objetivos: defender interesses, profissionalizar, divulgar a atividade e combater concorrência predatória.
+- [x] **Modernização** (/modernizacao): 8 blocos — Modernização (mobilidade urbana, políticas públicas), Abrangência (grandes, médias e pequenas; franqueadoras, franqueadas e independentes; mesmos direitos; 26 estados + DF), Qualificação (Uniabla), Crescimento (orientação administrativa, jurídica e operacional; fornecedores com preços e prazos diferenciados), Conduta (código de conduta; livre iniciativa e concorrência leal), Network (eventos digitais e presenciais, palestras, painéis, workshops, rodadas de negócios, encontros jurídicos, convenções), Comunicação (publicações próprias, imprensa, portal, redes), Governança (Conselho Nacional eleito a cada 3 anos; conselho consultivo de ex-presidentes; diretores regionais).
+- [x] **Grandes Princípios** (/grandes-principios): Propósito transformador ("Representar o setor e entregar valor aos associados"); 4 valores — Transparência, Foco no associado, Gente que entrega, Resultados impulsionadores (cada um com 3 frases de apoio); Visão ("Consolidar o segmento como fundamental para a mobilidade"); Política da Qualidade (3 compromissos) — base do selo ISO 9001.
+- [x] **Onde Estamos** (/onde-estamos): 3 unidades com função descrita —
   - São Paulo/SP (Cond. Central Park, R. Estela 515, Bl. A, 5º andar, CEP 04011-904; (11) 5087-4100; 0800 777 4200; abla@abla.com.br): sede administrativa, financeira, comercial, operacional, comunicação e marketing.
   - Brasília/DF (Ed. CNT, SAUS Qd. 1, Bl. J, 5º andar, Sala 511, CEP 70070-010; (61) 3225-6728; adm.bsb@abla.com.br): acompanhamento legislativo, questões jurídicas, apoio a diretores regionais e cursos Uniabla.
   - **Belo Horizonte/MG** (Centro Comercial Vivaldi, Av. Bias Fortes 349, Sala 302, CEP 30170-010): desenvolvimento de ferramentas de tecnologia e informação para gestão. *(Unidade não constava no inventário; sem telefone/e-mail publicados.)*
-- [ ] **Diretoria** (/diretoria) — Triênio 2024/2026, sem fotos e sem empresas, apenas nome + cidade/UF:
+- [x] **Diretoria** (/diretoria) — Triênio 2024/2026, sem fotos e sem empresas, apenas nome + cidade/UF:
   - Conselho Gestor (8 titulares + 2 suplentes): Marco Aurélio Gonçalves Nazaré (Presidente, Itaúna/MG), Paulo Miguel Junior (Vice-Presidente, São Paulo/SP), Jacqueline Moraes de Mello, Dirley Pingnatti Ricci, Lusirlei Albertini, Livia Cravo Sodre de Aragão de Villar, Luiz Felipe Coser Nemer, Luciano Miranda Chagas; suplentes Saulo Tomaz Froes e Eduardo Andriotti Ignacio.
   - Conselho Fiscal (3 titulares + 2 suplentes): Alvani Manoel Laurindo, Cláudio Rigolino, Paulo Hermas Bonilha Jr; suplentes Daniel Bittencourt e Maria Helena Teixeira Lima.
   - Conselho de Ex-Presidentes (3): José Adriano Donzelli, Paulo Gaba Júnior, Paulo Roberto do Val Nemer.
   - Diretores Regionais (20 diretores cobrindo as regiões 1, 2/26, 4, 6, 7, 8, 9, 10, 11, 12/24, 13, 15, 16, 17/22, 18, 19, 20, 25, 27, 28). A lista completa com cidade/UF está no HTML atual e vai para `content/diretoria.json` na fase 04.
-- [ ] **Perguntas Frequentes** (/perguntas-frequentes): **50 perguntas** (IDs 236–285), 5 por página, 10 páginas (`/Associacao/PerguntasFrequentes?nroPagina=N`), sem categorias nem busca, cada uma com página própria (`/pergunta-frequente/{id}`) e link "Leia mais". Problemas: #248 está vazia (exibe só o título do site); #277 e #285 são duplicadas ("documentos do motorista adicional"). Há um link para o formulário de contato para perguntas não listadas. Lista completa e categorização em `docs/sitemap.md` (Anexo A).
-- [ ] **Código de Conduta** (/codigo-de-conduta): **a página está vazia** (só o título). Não há texto nem PDF. `[PENDENTE CLIENTE]` enviar o documento.
+- [x] **Perguntas Frequentes** (/perguntas-frequentes): **50 perguntas** (IDs 236–285), 5 por página, 10 páginas (`/Associacao/PerguntasFrequentes?nroPagina=N`), sem categorias nem busca, cada uma com página própria (`/pergunta-frequente/{id}`) e link "Leia mais". Problemas: #277 e #285 são duplicadas. *(Correção na fase 04: a #248 não está vazia; é "Há desconto no seguro?", com título curto que a listagem não exibia.)* ("documentos do motorista adicional"). Há um link para o formulário de contato para perguntas não listadas. Lista completa e categorização em `docs/sitemap.md` (Anexo A).
+- [x] **Código de Conduta** (/codigo-de-conduta): **a página está vazia** (só o título). Não há texto nem PDF. `[PENDENTE CLIENTE]` enviar o documento.
 
 #### Contato — formulário e canais
 - [ ] Formulário (`POST /FaleConosco/Contato/enviar`): Nome (máx. 50), E-mail (máx. 100), Telefone, "Empresa" (o campo técnico se chama `assunto`, mas o placeholder diz Empresa), Mensagem. Só placeholders, sem `<label>`, sem marcação de obrigatório, **sem consentimento LGPD**. Usa Google reCAPTCHA.
@@ -157,7 +157,7 @@ As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via edi
 14. **SEO técnico ausente**: sem robots.txt/sitemap.xml, title único, sem meta description, sem H1 na home, conteúdo duplicado (/ vs /home, /noticias vs /destaques, com e sem www).
 15. **Busca quebrada** e restrita a notícias.
 16. **Conteúdo valioso escondido em imagens**: serviços (Biometria, Checklist, Serasa), programa de parceiros e captação de leads só existem como texto dentro de banners.
-17. **Código de Conduta vazio** e FAQ com item vazio (#248) e duplicado (#277/#285).
+17. **Código de Conduta vazio** e FAQ com item duplicado (#277/#285).
 18. **Eventos órfãos**: /eventos sem link no menu e detalhe de evento com redirecionamento para outra entidade no mobile.
 7. **Dados fortes enterrados**: 1,7 mi de veículos, 37 mil locadoras, 13% da produção nacional aparecem só como texto corrido.
 8. **Benefícios** em listas longas, sem agrupamento visual, prova social nem CTA.

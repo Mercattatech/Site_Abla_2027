@@ -261,7 +261,7 @@ Legenda da coluna 301: **Sim** = redirect permanente da URL atual · **Não** = 
 
 ## Anexo A: Perguntas frequentes (50 itens → 7 categorias)
 
-Os slugs finais serão gerados a partir do título curto na fase em que o FAQ for implementado. O mapa `/pergunta-frequente/{id}` → `/perguntas-frequentes/{slug}` vai para `content/redirects.json`.
+Slugs definidos na fase 04 (curtos e descritivos, em `content/faq.json`). O mapa `/pergunta-frequente/{id}` → `/perguntas-frequentes/{slug}` vai para `content/redirects.json`.
 
 | Categoria | IDs | Qtde |
 |---|---|---|
@@ -270,9 +270,9 @@ Os slugs finais serão gerados a partir do título curto na fase em que o FAQ fo
 | **Contratos, garantias e operação** | 260 (RENAPTV), 262 (veículos blindados), 268 (modelo de contrato), 269 (arquivo de contratos), 270 (tamanho da fonte), 273 (lucro cessante), 278 (cartão de crédito/caução), 280 (não devolução), 281 (caução com cartão negativado), 282 (van apreendida), 284 (travessia de fronteira) | 11 |
 | **Tributos e IPVA** | 245 (benefícios fiscais), 246 (desconto de IPVA), 263 (tributos na venda), 264 (ISS e NFS-e), 265 (nota fiscal e ISS), 274 (PIS/COFINS) | 6 |
 | **Compra, financiamento e venda de veículos** | 244 (crédito com bancos), 249 (montadoras parceiras), 250 (desconto em 0 km), 266 (compradores de usados), 267 (prazo para venda) | 5 |
-| **Associação, benefícios e cursos** | 242 (cursos para gestores), 243 (cursos só para associados?), 247 (corretoras parceiras), 251 (vantagens de se associar) | 4 |
+| **Associação, benefícios e cursos** | 242 (cursos para gestores), 243 (cursos só para associados?), 247 (corretoras parceiras), 248 (desconto no seguro), 251 (vantagens de se associar) | 5 |
 | **Dados do setor e abertura de locadora** | 271 (abrangência do Anuário), 272 (número de locadoras), 275 (legislação para abrir) | 3 |
-| **Tratamento especial** | **248**: página vazia → 301 para /perguntas-frequentes · **285**: duplicata da 277 → 301 para o slug da 277 | 2 |
+| **Tratamento especial** | **285**: duplicata da 277 → 301 para o slug da 277. *(A 248 não é vazia, ver correção da fase 04)* | 1 |
 | **Total** | | **50** |
 
 Observações de conteúdo para a fase de implementação:

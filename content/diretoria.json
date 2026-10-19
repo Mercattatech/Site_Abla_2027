@@ -1,0 +1,73 @@
+{
+  "_fonte": "https://www.abla.com.br/diretoria (levantado em 19/10/2026). Nomes convertidos de MAIÚSCULAS para grafia normal.",
+  "_pendente": "[PENDENTE CLIENTE] fotos dos dirigentes (a página atual não tem) e confirmação da grafia dos nomes",
+  "mandato": "Triênio 2024/2026",
+  "colegiados": [
+    {
+      "id": "conselho-gestor",
+      "titulo": "Conselho Gestor",
+      "descricao": "Conselho Nacional de empresários associados, eleito a cada três anos, que administra a ABLA.",
+      "titulares": [
+        { "nome": "Marco Aurélio Gonçalves Nazaré", "cargo": "Presidente do Conselho Gestor", "cidade": "Itaúna/MG" },
+        { "nome": "Paulo Miguel Junior", "cargo": "Vice-Presidente do Conselho Gestor", "cidade": "São Paulo/SP" },
+        { "nome": "Jacqueline Moraes de Mello", "cidade": "Vitória/ES" },
+        { "nome": "Dirley Pingnatti Ricci", "cidade": "Maringá/PR" },
+        { "nome": "Lusirlei Albertini", "cidade": "Maceió/AL" },
+        { "nome": "Livia Cravo Sodre de Aragão de Villar", "cidade": "Salvador/BA" },
+        { "nome": "Luiz Felipe Coser Nemer", "cidade": "Vitória/ES" },
+        { "nome": "Luciano Miranda Chagas", "cidade": "Belo Horizonte/MG" }
+      ],
+      "suplentes": [
+        { "nome": "Saulo Tomaz Froes", "cidade": "Belo Horizonte/MG" },
+        { "nome": "Eduardo Andriotti Ignacio", "cidade": "Itajaí/SC" }
+      ]
+    },
+    {
+      "id": "conselho-fiscal",
+      "titulo": "Conselho Fiscal",
+      "descricao": null,
+      "titulares": [
+        { "nome": "Alvani Manoel Laurindo", "cidade": "Várzea Grande/MT" },
+        { "nome": "Cláudio Rigolino", "cidade": "Curitiba/PR" },
+        { "nome": "Paulo Hermas Bonilha Jr", "cidade": "São Paulo/SP" }
+      ],
+      "suplentes": [
+        { "nome": "Daniel Bittencourt", "cidade": "Rio de Janeiro/RJ" },
+        { "nome": "Maria Helena Teixeira Lima", "cidade": "Boa Vista/RR" }
+      ]
+    },
+    {
+      "id": "ex-presidentes",
+      "titulo": "Conselho de Ex-Presidentes",
+      "descricao": "Conselho consultivo que apoia a gestão da ABLA.",
+      "titulares": [
+        { "nome": "José Adriano Donzelli", "cidade": "Goiânia/GO" },
+        { "nome": "Paulo Gaba Júnior", "cidade": "São Paulo/SP" },
+        { "nome": "Paulo Roberto do Val Nemer", "cidade": "Vitória/ES" }
+      ],
+      "suplentes": []
+    }
+  ],
+  "regionais": [
+    { "regiao": "Região 1", "nome": "Sidnei Reche Galdeano Filho", "cidade": "Manaus/AM", "ufs": ["AM"] },
+    { "regiao": "Regiões 2 e 26 (CE/PI)", "nome": "Carlos Augusto da Silva", "cidade": "Fortaleza/CE", "ufs": ["CE", "PI"] },
+    { "regiao": "Região 4", "nome": "Rogeria Vianna Alencar", "cidade": "Salvador/BA", "ufs": ["BA"] },
+    { "regiao": "Região 6", "nome": "João Antonio Gama", "cidade": "Goiânia/GO", "ufs": ["GO"] },
+    { "regiao": "Região 7", "nome": "Luciano Miranda Chagas", "cidade": "Belo Horizonte/MG", "ufs": ["MG"] },
+    { "regiao": "Região 8", "nome": "Daniel Bittencourt", "cidade": "Rio de Janeiro/RJ", "ufs": ["RJ"] },
+    { "regiao": "Região 9 (SP e Interior SP)", "nome": "Eládio Paniagua Jr", "cidade": "São Paulo/SP", "ufs": ["SP"] },
+    { "regiao": "Região 10", "nome": "Eduardo Andriotti Ignacio", "cidade": "Itajaí/SC", "ufs": ["SC"] },
+    { "regiao": "Região 11", "nome": "Júlio Torres Ribeiro Neto (Júlio Ribal)", "cidade": "Brasília/DF", "ufs": ["DF"] },
+    { "regiao": "Regiões 12 e 24 (RO/AC)", "nome": "Miguel Alves Ferreira Junior", "cidade": "Porto Velho/RO", "ufs": ["RO", "AC"] },
+    { "regiao": "Região 13", "nome": "Luiz Felipe Coser Nemer", "cidade": "Vitória/ES", "ufs": ["ES"] },
+    { "regiao": "Região 15", "nome": "Maria Helena Teixeira Lima", "cidade": "Boa Vista/RR", "ufs": ["RR"] },
+    { "regiao": "Região 16", "nome": "Israel Protásio", "cidade": "Natal/RN", "ufs": ["RN"] },
+    { "regiao": "Regiões 17 e 22 (PA/AP)", "nome": "Rafael Teixeira", "cidade": "Belém/PA", "ufs": ["PA", "AP"] },
+    { "regiao": "Região 18", "nome": "Rossilvan Pablo Brasilino e Alencar (Rossi)", "cidade": "João Pessoa/PB", "ufs": ["PB"] },
+    { "regiao": "Região 19 (RS)", "nome": "Jair Aloisio Limberger", "cidade": "Santa Cruz do Sul/RS", "ufs": ["RS"] },
+    { "regiao": "Região 20", "nome": "Cláudio Rigolino", "cidade": "Curitiba/PR", "ufs": ["PR"] },
+    { "regiao": "Região 25", "nome": "Kleiton Aguiar", "cidade": "São Luís/MA", "ufs": ["MA"] },
+    { "regiao": "Região 27", "nome": "Lusirlei Albertini", "cidade": "Maceió/AL", "ufs": ["AL"] },
+    { "regiao": "Região 28", "nome": "Rafael Azevedo Freitas", "cidade": "Aracaju/SE", "ufs": ["SE"] }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "_fonte": "Texto integral de /historias, /modernizacao e /grandes-principios (levantado em 19/10/2026). Só a organização visual mudou; reescritas registradas em docs/progresso.md.",
+  "historia": {
+    "intro": "No dia 30 de março de 1977, em São Paulo (SP), um grupo de empresários oficializou a fundação da ABLA, numa iniciativa que fincou as raízes da atividade de aluguel de carros no Brasil.",
+    "marcos": [
+      {
+        "periodo": "Década de 1950",
+        "titulo": "Os primeiros negócios de locação",
+        "texto": "Os primeiros negócios de locação de veículos haviam surgido quase 30 anos antes, em meados da década de 50, também em São Paulo (SP). Naquela época, empresários de revendas de usados começaram a alugar os automóveis como atividade suplementar."
+      },
+      {
+        "periodo": "1956",
+        "titulo": "Nasce a primeira locadora do Brasil",
+        "texto": "Foi justamente um desses revendedores, Adalberto Camargo, que vislumbrou no aluguel de carros um negócio promissor. Em 1956, ele se associou a empresários de outros setores em busca de financiamento para fundar a Auto Drive S.A. Indústria e Comércio, a primeira empresa criada no Brasil exclusivamente com a finalidade de alugar carros."
+      },
+      {
+        "periodo": "O primeiro aluguel",
+        "titulo": "Um Fusca",
+        "texto": "O primeiro automóvel alugado foi de fabricação da Volkswagen, o antigo Fusca, para clientes brasileiros que já haviam viajado ao exterior, onde haviam tomado conhecimento das conveniências da locação."
+      },
+      {
+        "periodo": "Década de 1960",
+        "titulo": "Profissionalização e contratos de longo prazo",
+        "texto": "Na metade da década de 1960, a atividade teve um grande impulso, ao importar a experiência norte-americana, necessária na época, e começou a se profissionalizar rapidamente. O perfil da locação deixou de ser exclusivamente de locações de curto prazo, para incluir contratos com empresas que utilizavam frotas."
+      },
+      {
+        "periodo": "Expansão",
+        "titulo": "Redes internacionais, franquias e empresas regionais",
+        "texto": "Isso deu início ao aluguel a longo prazo e à chegada ao país das redes internacionais de aluguel de automóveis. As empresas nacionais passaram a formar redes, utilizando o sistema de franquia. E, com a natural pulverização do know-how da locação, pequenas empresas regionais também puderam se constituir."
+      },
+      {
+        "periodo": "Década de 1970",
+        "titulo": "A necessidade de uma associação",
+        "texto": "Nesse panorama de expansão, na década de 70 surgiu a necessidade de formar uma associação que reunisse os empreendedores em torno de objetivos comuns: defender os direitos das empresas do setor, profissionalizar a atividade e divulgá-la junto à sociedade, além de combater a concorrência predatória. Assim surgiu a ABLA."
+      },
+      {
+        "periodo": "30 de março de 1977",
+        "titulo": "Fundação da ABLA",
+        "texto": "Em São Paulo (SP), um grupo de empresários oficializa a fundação da ABLA, numa iniciativa que fincou as raízes da atividade de aluguel de carros no Brasil.",
+        "destaque": true
+      }
+    ],
+    "objetivos": [
+      "Defender os direitos das empresas do setor",
+      "Profissionalizar a atividade",
+      "Divulgá-la junto à sociedade",
+      "Combater a concorrência predatória"
+    ]
+  },
+  "comoAtuamos": {
+    "intro": "A ABLA é uma garantia institucional para que o aluguel de veículos esteja mais presente na modernização das políticas públicas de mobilidade urbana. A associação acompanha e participa das mudanças e das tendências nacionais e internacionais de mobilidade que possam gerar impactos diretos ao setor de locação e defende o associativismo, a união e a aproximação entre todas as locadoras de veículos.",
+    "blocos": [
+      { "id": "abrangencia", "titulo": "Abrangência", "icone": "globo", "texto": "O quadro de empresas associadas da ABLA reúne as grandes, as médias e as pequenas locadoras, sejam franqueadoras, franqueadas ou empresas independentes. Estatutariamente, todas têm os mesmos direitos e são atendidas com a mesma prioridade nos 26 estados e no Distrito Federal." },
+      { "id": "qualificacao", "titulo": "Qualificação", "icone": "capelo", "texto": "Palavra-chave, a capacitação é a prioridade que solidifica o modelo de modernização do setor de aluguel de veículos. Por meio da UNIABLA, são oferecidos cursos com temas 100% voltados para locadoras, formando cada vez mais profissionais aptos para atenderem aos usuários de veículos alugados em território nacional.", "link": { "href": "https://www.uniabla.com.br/", "rotulo": "Conheça a Uniabla" } },
+      { "id": "crescimento", "titulo": "Crescimento", "icone": "grafico", "texto": "A ABLA monitora e oferece soluções para as necessidades das locadoras, esclarecendo dúvidas sobre questões administrativas, jurídicas e operacionais. Também há parcerias comerciais com fornecedores do setor, que oferecem condições diferenciadas de prazos e de preços para locadoras, em produtos e serviços que ajudam a economizar recursos, tempo e dinheiro.", "link": { "href": "/beneficios", "rotulo": "Ver os benefícios" } },
+      { "id": "conduta", "titulo": "Conduta", "icone": "escudoCheck", "texto": "Em benefício da livre iniciativa, da concorrência leal e da modernização das condições de trabalho, a ABLA mantém e acompanha o cumprimento do código de conduta do setor de locação de veículos. A partir de normas morais, comportamentais e técnicas, a associação pode orientar as locadoras visando relacionamento ético com seus públicos internos e externos.", "link": { "href": "/codigo-de-conduta", "rotulo": "Código de conduta" } },
+      { "id": "network", "titulo": "Network", "icone": "pessoas", "texto": "A ABLA estimula negócios e a troca de experiências por meio de eventos digitais e presenciais com palestras, painéis, workshops ou rodadas de negócios, que reúnem empresários, líderes de montadoras, dirigentes de instituições financeiras e especialistas em temas ligados à atividade. A associação também promove encontros jurídicos entre advogados que atendem locadoras, além de realizar convenções com os principais líderes nacionais da locação de veículos.", "link": { "href": "/eventos", "rotulo": "Ver eventos" } },
+      { "id": "comunicacao", "titulo": "Comunicação", "icone": "megafone", "texto": "A ABLA é a maior responsável pela comunicação do setor aluguel de veículos no Brasil. Por meio de publicações próprias – impressas ou digitais – e de entrevistas concedidas à imprensa, a associação divulga notícias e novidades em abrangência nacional. Paralelamente, mantém ativo o portal da locação de veículos e também promove a comunicação do setor por meio de redes sociais.", "link": { "href": "/noticias", "rotulo": "Ler notícias" } },
+      { "id": "governanca", "titulo": "Governança", "icone": "balanca", "texto": "A ABLA é administrada por um Conselho Nacional de empresários associados eleitos a cada três anos. O modelo de gestão segue os mais modernos princípios de governança corporativa e também conta com o apoio de um conselho consultivo de ex-presidentes, de diretores regionais e das equipes internas.", "link": { "href": "/diretoria", "rotulo": "Conheça a diretoria" } }
+    ]
+  },
+  "principios": {
+    "proposito": "Representar e entregar valor aos associados.",
+    "valores": [
+      { "titulo": "Transparência", "icone": "lupaCheck", "itens": ["Comunicação simples e objetiva.", "Integridade.", "Decisões baseadas em fatos, dados e evidências."] },
+      { "titulo": "Foco no associado", "icone": "usuario", "itens": ["Cultura de atendimento excepcional.", "O associado está no centro de tudo que fazemos.", "Tratamos igual os iguais."] },
+      { "titulo": "Gente que entrega", "icone": "pessoas", "itens": ["Agilidade, eficiência e simplicidade.", "Construímos relacionamento de longo prazo.", "Proporcionamos oportunidades de desenvolvimento contínuo."] },
+      { "titulo": "Resultados impulsionadores", "icone": "grafico", "itens": ["Metas ousadas e desafiadoras.", "Caixa forte para reinvestimentos constantes.", "Melhoria contínua e inovação em todas as áreas."] }
+    ],
+    "visao": "Consolidar o segmento como fundamental para a mobilidade.",
+    "politicaQualidade": "Representar e defender a indústria de aluguel de veículos, em especial os interesses dos associados, desenvolvendo e disseminando a cultura de locação e prestando suporte por meio de rotinas padronizadas, comprometendo-se a satisfazer os requisitos aplicáveis e comprometendo-se com a melhoria contínua do Sistema de Gestão da Qualidade e com a plena capacitação de nossos recursos humanos."
+  },
+  "codigoDeConduta": {
+    "_pendente": "[PENDENTE CLIENTE] texto integral (a página atual está vazia) e, se houver, PDF para download. Quando chegar, preencher 'secoes' (título + blocos) e 'pdf'.",
+    "versao": null,
+    "pdf": null,
+    "secoes": []
+  }
+}

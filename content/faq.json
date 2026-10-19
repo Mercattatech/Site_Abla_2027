@@ -1,0 +1,624 @@
+{
+  "_fonte": "50 perguntas de /perguntas-frequentes (IDs 236–285), respostas integrais migradas. #285 é duplicata da #277 e redireciona para ela.",
+  "_pendente": "[PENDENTE CLIENTE] revisão jurídica de atualidade das respostas (ex.: #260 RENAPTV, #258 multas NIC)",
+  "categorias": [
+    {
+      "id": "multas",
+      "titulo": "Multas e infrações de trânsito"
+    },
+    {
+      "id": "condutor",
+      "titulo": "Condutor e documentos"
+    },
+    {
+      "id": "contratos",
+      "titulo": "Contratos, garantias e operação"
+    },
+    {
+      "id": "tributos",
+      "titulo": "Tributos e IPVA"
+    },
+    {
+      "id": "veiculos",
+      "titulo": "Compra, financiamento e venda de veículos"
+    },
+    {
+      "id": "associacao",
+      "titulo": "Associação, benefícios e cursos"
+    },
+    {
+      "id": "setor",
+      "titulo": "Dados do setor e abertura de locadora"
+    }
+  ],
+  "itens": [
+    {
+      "id": 236,
+      "slug": "o-que-e-o-sne-servico-de-notificacao-eletronica",
+      "categoria": "multas",
+      "pergunta": "O que é o SNE (Serviço de Notificação Eletrônica)?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "O SNE (Serviço de Notificação Eletrônica) é uma de solução do DENATRAN (Departamento Nacional de Trânsito), desenvolvido pelo SERPRO (Serviço Federal de Processamento de Dados), que possibilita aos proprietários de veículos automotores por meio de aplicativo, a ciência das eventuais notificações de infrações de trânsito identificadas. As notificações são recebidas apenas por meio eletrônico, e para fazer uso do serviço é necessário que o Órgão e a Locadora tenham aderido ao SNE, o que permite postular a redução do valor da multa em 20% ou até 40% desde que o infrator “opte por não apresentar defesa prévia nem recurso, reconhecendo o cometimento da infração”. (CTB, art. 284, e §1º). Recomenda-se que as locadoras conheçam e divulguem aos locatários as condições para acesso aos descontos autorizados pela legislação de trânsito caso reconheçam o cometimento de infração, evitando defesas e recursos desnecessários. Recomenda-se também que se previnam de problemas futuros exigindo o depósito ou recolhimento do valor da multa como condição para a interposição de defesa ou recurso pelos locatários (CTB, art. 284, §2º), cujo valor lhes será devolvido em caso de procedência da defesa ou do recurso."
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "slug": "prazo-para-repassar-multas-ao-cliente",
+      "categoria": "multas",
+      "pergunta": "Qual o prazo para que as locadoras repassem a cobrança das multas de trânsito aos clientes infratores?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "O contrato de locação pode fixar prazos para a comunicação, cobrança e reembolso de infrações e multas de trânsito. Em terceirização de frotas são comuns ciclos semanais, quinzenais ou mensais de informações. Caso o contrato não preveja prazos específicos a recomendação é as comunicações se darem nos prazos mais breves possíveis para permitir o direito de defesa pelo locatário caso assim o deseje. Os prazos para apresentação de defesa ou recurso, ou para pagamento da penalidade multa, são indicados nos próprios documentos. É recomendável que o contrato de locação deixe claro que eventual defesa de autuação ou penalidade será condicionada ao prévio recolhimento do valor da multa como autorizado em lei (CTB, art. 284, §2º). Em caso de êxito na defesa ou no recurso o valor da multa será devolvido à locatária. Essa cautela previne o risco de a locadora ser surpreendida, anos após a locação, com a cobrança de multas relacionadas a penalidades suspensas enquanto se processavam e julgavam os recursos. A Secretaria Nacional de Trânsito (SENATRAN) disponibiliza diversos sistemas de acesso público para consulta às infrações de veículos. Esses sistemas melhoraram o ambiente de negócios ao permitir consultas antes do recebimento das comunicações postais de notificação de autuação ou da notificação de penalidade. Se não houver disposição contratual específica, entende-se que as locadoras de veículos têm o prazo de 5 anos para cobrar dívidas líquidas constantes do contrato de locação de veículos (cf. Código Civil, art. 206, §5º, I)."
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "slug": "multa-recebida-apos-30-dias-da-infracao",
+      "categoria": "multas",
+      "pergunta": "O que acontece se a locadora receber uma multa após os 30 dias da infração já passados?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A notificação de autuação deve ser expedida em até 30 (trinta) dias após a data do fato (cf. CTB, art. 281, parágrafo único, II). Se a notificação de autuação não for expedida nesse prazo ocorrerá a caducidade da autuação. Em 2021 o Código de Trânsito Brasileiro foi alterado para também prever prazo decadencial para a conversão da autuação em multa. Uma vez notificado no prazo de 30 (trinta) dias após a data de cometimento da infração (CTB, art. 281, parágrafo único, II), a autoridade de trânsito terá o prazo de 180 dias para expedir a multa, caso não haja defesa ou recurso. Se houver defesa ou recurso o prazo será de 360 dias após a conclusão do processo administrativo (cf. CTB, art. 282, §6º, com redação data pela Lei 14.229/2021)."
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "slug": "defesa-de-multas-cometidas-por-locatarios",
+      "categoria": "multas",
+      "pergunta": "No caso das multas de trânsito cometidas por locatários, é necessário fazer uma defesa junto ao órgão de trânsito?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A locadora de veículos é obrigada a comunicar o condutor infrator ao órgão de trânsito, sob pena de ser sancionada com nova “multa por não indicação do condutor infrator” (“multa NIC”), cujo valor será igual a 2 (duas) vezes o da multa originária (cf. Código de Trânsito Brasileiro, art. 257, §8º). A defesa da autuação não é obrigatória. Como a maioria das autuações envolve infrações praticadas na condução do veículo, ato praticado pelo locatário, as locadoras geralmente não têm condições para a defesa de mérito. Contudo, são em comuns as defesas em relação a erros ou inconsistências do auto de infração (veículo, placa, modelo, local, horário etc.)."
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "slug": "pontos-de-multas-de-locatarios-vao-para-o-dono-da-empresa",
+      "categoria": "multas",
+      "pergunta": "A pontuação das multas cometidas por locatários é dirigida ao proprietário da empresa?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Nem as multas de trânsito nem os pontos em CNH são direcionadas para os sócios, acionistas ou administradores da locadora de veículos. As multas se vinculam aos veículos das locadoras, não às pessoas dos sócios ou administradores das locadoras de veículos. Ao condutor caberá a responsabilidade pelas infrações decorrentes de atos praticados na direção do veículo (cf. CTB, art. 257, §3º). O condutor é penalizado por infrações por meio de multas e pontuação em sua CNH. A pessoa jurídica proprietária do veículo é responsável solidária pelas multas de trânsito. Caso o condutor não pague as multas, a proprietária do veículo responderá solidariamente. A locadora tem direito de ser ressarcida de valores utilizados para o pagamento de multas por infrações de trânsito de seus locatários."
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "slug": "procedimento-para-multas-cometidas-por-locatarios",
+      "categoria": "multas",
+      "pergunta": "Qual procedimento em relação às multas cometidas por locatários?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "As locadoras de veículos são obrigadas pela legislação de trânsito a comunicarem o condutor infrator (cf. Código de Trânsito, art. 257, §7º). Caso não seja feita tal comunicação a pessoa jurídica proprietária do veículo será sancionada com nova “multa por não indicação do condutor infrator” (“multa NIC”), cujo valor será igual a 2 (duas) vezes o da multa originária (cf. Código de Trânsito Brasileiro, art. 257, §8º)."
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "slug": "cursos-para-gestores-de-locadoras",
+      "categoria": "associacao",
+      "pergunta": "A ABLA disponibiliza cursos voltados para os gestores de locadoras?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "O programa de cursos oferecido a cada ano pela UNIABLA pode ser visto no portal da UNIABLA ([www.uniabla.com.br](https://www.uniabla.com.br)). Prioritariamente os cursos são dirigidos aos associados da ABLA e aos filiados aos Sindicatos das Locadoras (SINDLOC) em cada estado. As vagas remanescentes são oferecidas para empresas não associadas."
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "slug": "cursos-sao-so-para-associados",
+      "categoria": "associacao",
+      "pergunta": "Os cursos da ABLA são restritos somente aos associados?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "O programa de cursos oferecido a cada ano pela UNIABLA pode ser visto no portal da UNIABLA ([www.uniabla.com.br](https://www.uniabla.com.br)). Prioritariamente os cursos são dirigidos aos associados da ABLA e aos filiados aos Sindicatos das Locadoras (SINDLOC) em cada estado. As vagas remanescentes são oferecidas para empresas não associadas."
+        }
+      ]
+    },
+    {
+      "id": 244,
+      "slug": "dificuldade-de-financiamento-nos-bancos-parceiros",
+      "categoria": "veiculos",
+      "pergunta": "Estou com dificuldades para financiamento nos bancos associados. Como faço para conseguir o crédito?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A ABLA divulga, na área restrita do associado no portal www.abla.com.br, condições de juros previamente negociadas pela associação junto a bancos parceiros. Porém, a obtenção de crédito depende de cada empresa, cujo cadastro é avaliado diretamente pelas instituições financeiras."
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "slug": "beneficios-fiscais-na-compra-de-veiculos-para-locacao",
+      "categoria": "tributos",
+      "pergunta": "Ao comprar veículos para locação, existe algum tipo de benefício como redução de impostos e/ou outros, para empresa que é locadora?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Exceto pela redução de alíquotas do IPVA, não existem benefícios tributários para as Locadoras. Os descontos na aquisição de veículos são concedidos de acordo com a política comercial de cada montadora de veículos, em função de acordos efetuados com a ABLA."
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "slug": "desconto-de-ipva-para-locadoras",
+      "categoria": "tributos",
+      "pergunta": "Há desconto de IPVA? Qual a porcentagem?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A maioria dos estados da federação oferece descontos no IPVA para veículos de locadoras, desde que comprovadamente utilizados na atividade. As alíquotas variam de 0,5% a 1,0%, conforme cada lei estadual. Ser locadora associada da ABLA não implica automaticamente na obtenção de desconto, mas a ABLA poderá orientá-la sobre como se cadastrar nas Secretarias de Fazenda e obter o benefício."
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "slug": "corretoras-de-seguro-parceiras",
+      "categoria": "associacao",
+      "pergunta": "Quais as corretoras de seguro que tem parceria com a ABLA?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Corretoras parceiras oferecem descontos e produtos específicos voltados para o setor de locação. As corretoras parceiras podem ser encontradas no portal do Associado ([abla.com.br/MinhaConta/Login?ReturnUrl=%2Farea-do-associado](/area-do-associado))"
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "slug": "desconto-no-seguro",
+      "categoria": "associacao",
+      "pergunta": "Há desconto no seguro?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Corretoras parceiras oferecem descontos e produtos específicos voltados para o setor de locação. As corretoras parceiras podem ser encontradas no portal ABLA ([www.abla.com.br](/))."
+        }
+      ]
+    },
+    {
+      "id": 249,
+      "slug": "montadoras-parceiras-e-tabela-de-descontos",
+      "categoria": "veiculos",
+      "pergunta": "Quais são as montadoras parceiras da ABLA que garantem descontos exclusivos aos associados e a tabela de desconto de cada montadora?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A ABLA tem convênio com a maioria das montadoras e os descontos e a política comercial de cada uma são publicados periodicamente no portal ABLA ([www.abla.com.br](/)), na área restrita do associado. Os descontos para compra de veículos dependem da política comercial de cada montadora e podem variar ao longo dos meses."
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "slug": "desconto-na-compra-de-veiculos-zero-km",
+      "categoria": "veiculos",
+      "pergunta": "Tem desconto na compra de veículos zero km, qual é a percentagem?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A ABLA tem convênio com a maioria das montadoras e os descontos e a política comercial de cada uma são publicados periodicamente no portal ABLA ([www.abla.com.br](/)), na área restrita do associado. Os descontos para compra de veículos dependem da política comercial de cada montadora e podem variar ao longo dos meses."
+        }
+      ]
+    },
+    {
+      "id": 251,
+      "slug": "vantagens-de-se-associar-a-abla",
+      "categoria": "associacao",
+      "pergunta": "Quais as vantagens de se associar a ABLA?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A ABLA oferece aos Associados parcerias com diversas montadoras, seguradoras, fornecedoras de peças e acessórios, assessoria sobre legislação de trânsito e fiscal, apoio jurídico, auxílio na prevenção de fraudes e apropriação indébita, avaliação de crédito e cadastro e biometria facial."
+        }
+      ]
+    },
+    {
+      "id": 252,
+      "slug": "multas-de-veiculo-furtado-ou-roubado",
+      "categoria": "multas",
+      "pergunta": "Sobre carros que não ficam registrados nos DETRANS quando furtados ou roubados, e recebem infrações de trânsito relativas ao período em que não estava de posse do carro. A ABLA tem algum caminho junto aos órgãos para nos auxiliar nesse problema?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Roubo, furto, estelionato e apropriação indébita são crimes cometidos por contra o patrimônio das locadoras. A partir da data dos crimes ocorre a extinção da propriedade e as locadoras não serão mais responsáveis pelas multas de trânsito ou pelo IPVA incidente pelos veículos. A locadora deverá comunicar no menor prazo possível às autoridades policiais, de trânsito (DETRAN) e fiscais (Secretaria da Fazenda) a ocorrência dos crimes em relação a seus veículos. Em todos os casos a polícia precisará ser comunicada. Em alguns Estados a polícia civil ou militar faz a comunicação direta aos demais órgãos, mas é recomendável que a própria locadora apresente requerimento à Secretaria da Fazenda e ao DETRAN para que cada órgão dê baixa aos lançamentos efetuados até a data do crime. Se houver novas notificações de autuação ou de penalidades expedidas, ou novas guias do IPVA expedidas, recomenda-se que a locadora ainda assim apresente defesa ou recurso em cada caso, anexando o boletim de ocorrência policial, e os comprovantes de protocolo do requerimento perante o DETRAN e SEFAZ. Se essas medidas não forem eficazes a locadora precisará ingressar na Justiça para obter declaração judicial da perda da propriedade e nulidade das autuações e tributos lançados após a data do crime."
+        }
+      ]
+    },
+    {
+      "id": 253,
+      "slug": "placa-clonada-e-multas-indevidas",
+      "categoria": "multas",
+      "pergunta": "Quando a locadora tem veículo cuja placa foi clonada – e são aplicadas várias multas de trânsito que, portanto, não são suas. Mesmo apresentando defesa para que sejam canceladas, para licenciar o veículo, o órgão de trânsito não acata. O que fazer?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A existência de veículos dublê ou clonados normalmente é descoberta quando a locadora recebe as notificações de autuação e multas de veículo o qual comprovadamente não praticou tais infrações. A primeira recomendação é a locadora apresentar defesa de autuação ou recurso de penalidade, conforme o estágio do processo, informando a existência do veículo dublê ou clonado. Em casos menos graves pode ter sido simples erro de preenchimento do auto de infração. Não deixem de efetuar a comunicação do condutor infrator, informando o fato da clonagem do veículo impedir a identificação do condutor. Avaliem o depósito administrativo do valor da multa para evitar problemas futuros no licenciamento, sendo que o depósito será devolvido casos os recursos sejam providos pela autoridade de trânsito. A segunda recomendação, em casos graves e confirmados de clonagem, é a locadora requerer a troca da placa de identificação do veículo clonado. A troca da placa é autorizada e regulamentada pela Resolução nº 670/2017, do CONTRAN, e envolve procedimento com várias exigências de laudos criminalísticos e vistorias para se evitarem outros crimes e fraudes por meio desse processo. Recomendam-se às locadoras os veículos medidas adicionais no caso de requerimento de troca de placa de identificação. Avaliem, conforme as circunstâncias, requererem a não inclusão da restrição administrativa de “suspeita de clonagem” no cadastro do veículo original (cf. CONTRAN, Resolução nº 670/2017, art. 4º, parágrafo único). Isso evitará intercorrências durante a locação dos veículos tais como o recolhimento do veículo alugado em caso de abordagem em operações policiais. Recomenda-se também que as locadoras não efetuem a venda do veículo enquanto não concluído o procedimento de alteração da placa, o que pode demorar alguns meses. Se a locadora tiver problemas no licenciamento do veículo em virtude de multas já registradas a orientação pode envolver o depósito administrativo da multa, se ainda possível, ou o depósito judicial cautelar dos valores para se obter a liberação do veículo enquanto se desenvolve o procedimento de troca da placa do veículo clonado."
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "slug": "multas-e-indicacao-de-condutor-estrangeiro",
+      "categoria": "multas",
+      "pergunta": "Em caso de locação para estrangeiros, qual o procedimento e/ou legislação no caso de multas e comunicação de infrator?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A locadora de veículos deverá comunicar ao órgão de trânsito o condutor infrator e apresentar cópias dos seguintes documentos: I - carteira de habilitação estrangeira, dentro do prazo de validade; II - Permissão Internacional para Dirigir (PID) acompanhada da carteira de habilitação estrangeira, válidas, quando se tratar de documentos expedidos por Parte Contratante da Convenção de Viena sobre Trânsito Viário de 1968; III - documento de identificação; e IV - documento que comprove a data de entrada no País (geralmente o passaporte) (Contran, Resolução 933, de 28/03/2022). A comprovação da data da entrada do condutor estrangeiro no país é importante porque a regra geral é pela autorização pelo prazo máximo de 180 dias a partir da entrada no território nacional. Recomenda-se que as locadoras conheçam e divulguem aos locatários as condições para acesso aos descontos autorizados pela legislação de trânsito caso reconheçam o cometimento de infração, evitando defesas e recursos desnecessários. Recomenda-se também que se previnam de problemas futuros exigindo contratualmente o depósito ou recolhimento do valor da multa como condição para a interposição de defesa ou recurso pelos locatários (CTB, art. 284, §2º), cujo valor lhes será devolvido em caso de procedência da defesa ou do recurso."
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "slug": "cnh-estrangeira-vale-no-brasil",
+      "categoria": "condutor",
+      "pergunta": "Um cliente estrangeiro apresentou na locadora uma carteira de habilitação do seu país de origem. Essa carteira tem validade no Brasil?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "O Brasil aderiu à Convenção de Viena sobre Trânsito Viário de 1968 e se obrigou a aceitar no território nacional as habilitações de outros países os quais ratificaram aquela convenção. A lista atualizada de países pode ser consultada, em inglês, no portal da Organização das Nações Unidas: [https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&lang=en](https://treaties.un.org/Pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&lang=en)"
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "slug": "condutor-de-pais-com-alfabeto-diferente",
+      "categoria": "condutor",
+      "pergunta": "As locadoras atendem clientes de países nos quais a grafia e alfabeto são diferentes do nosso. Eles são autorizados a dirigir no Brasil, apresentando os mesmos documentos exigidos de outros estrangeiros?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Os condutores de veículos automotores, oriundos destes países onde a grafia e alfabeto são diferentes do nosso e neles habilitados, são detentores de habilitação não reconhecida pelo Governo brasileiro, e assim só poderá dirigir no Território Nacional mediante a troca da sua habilitação de origem pela equivalente nacional junto ao órgão ou entidade executiva de trânsito dos Estados ou do Distrito Federal e ser aprovado nos Exames de Aptidão Física e Mental, Avaliação Psicológica e de Direção Veicular, respeitada a sua categoria, com vistas à obtenção da Carteira Nacional de Habilitação. Pelo princípio da reciprocidade das relações internacionais enquanto estes países não aderirem à Convenção de Viena e aceitarem a CHN brasileira lá, o Brasil não aceitará condutores destes países por aqui. Por esse motivo deverão aprender a ler em português e se submeterem aos exames para obtenção da habilitação no Brasil. Há solução, mas não na prática é quase inviável."
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "slug": "multas-na-terceirizacao-de-frotas-para-orgaos-publicos",
+      "categoria": "multas",
+      "pergunta": "Na terceirização de frotas para órgãos públicos, ao ter a notificação de autuação da infração, enviamos ao cliente para que indiquem e devolva assinada e preenchida por ele, em sua maioria, o infrator não é indicado. O que fazer nessa situação?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A orientação geral é pelo direito de as locadoras de veículos pedirem o ressarcimento ou reembolso dos valores pagos em virtude de multas por não indicação do condutor infrator (“multa NIC”) em virtude da demora injustificada de locatários públicos ou privados em informar o condutor. Em nenhum caso cláusula de contrato de locação de veículos poderá ser interpretado como imunidade ao condutor infrator para a condução de veículos em desacordo com a legislação de trânsito. A legislação de trânsito é imperativa e não pode ser afastada por cláusulas contratuais (cf. Código Civil, art. 166, VI e VII)."
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "slug": "multa-por-nao-indicacao-do-condutor-nic",
+      "categoria": "multas",
+      "pergunta": "Tivemos uma infração de trânsito cometida pelo nosso locatário, que foi paga, mas não indicamos o condutor infrator. Está correta a cobrança depois de tanto tempo? Não há um prazo máximo previsto no código de trânsito ou no código civil?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "As multas por não indicação do condutor infrator (“multas NIC” – CTB, art. 257, §º) eram fonte de muitos problemas às locadoras de veículos e tema prioritário da Abla. Greves dos correios causavam grandes prejuízos às locadoras pela demora na entrega das notificações; demora injustificada dos locatários na resposta expunham as locadoras ao risco das multas NIC. As discussões podem ser divididas como anteriores ou posteriores a 2021, quando diversos eventos alteraram a regulação aplicável às multas NIC, sempre com apoio ou atuação direta da ABLA. Em 2021 o Código de Trânsito foi alterado para, atendendo a reinvindicações históricas das locadoras de veículos, limitar o valor das multas NIC a duas vezes o valor da multa originária. De grande importância para as locadoras, permitiu-se expressamente o direito de defesa também às multas NIC (CTB, art. 257, §8º, com a redação dada pela Lei 14.229/2021). Fixaram-se também prazos breves para expedição das notificações de penalidades em 180 dias quando não for apresentada defesa e 360 dias quando apresentada defesa (CTB, art. 282, §6º, com a redação dada pela Lei 14.229/2021). Em 2021 também foi julgado pelo Superior Tribunal de Justiça (STJ) o “recurso repetitivo” tema 1097. Definiu-se que “\"em se tratando de multa aplicada às pessoas jurídicas proprietárias de veículo, fundamentada na ausência de indicação do condutor infrator, é obrigatório observar a dupla notificação: a primeira, que se refere à autuação da infração, e a segunda, sobre a aplicação da penalidade, conforme estabelecido nos artigos 280, 281 e 282 do Código de Trânsito Brasileiro\". (STJ, Recurso Especial 1.925.456/SP). As penalidades anteriores a 2021 podem ter sua nulidade alegada judicialmente porque era comum os órgãos de trânsito não aceitarem defesas das locadoras em relação às multas NIC. Caso tenha havido respeito ao direito de defesa, até 2021 o prazo para cobrança das multas NIC era de cinco anos a partir da data do fato."
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "slug": "dirigir-sem-comprovante-do-ipva-e-infracao",
+      "categoria": "condutor",
+      "pergunta": "Dirigir veículo sem portar o comprovante de pagamento do IPVA constitui infração de trânsito?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Não. O Certificado de Registro e Licenciamento de Veículo somente é expedido quando “quitados os débitos relativos a tributos, encargos e multas de trânsito e ambientais, vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas” (CTB, art. 131, §2º). O único documento veicular de porte obrigatório é o certificado de licenciamento anual (CTB, arts. 121 e 131, com redação dada pela Lei 14.071/2020). Destaca-se que o Contran regulamentou o Certificado de Registro e Licenciamento do Veículo por meio digital (CRLV-e), disponível por aplicativo da SENATRAN, o qual permite dispensa o porte do CRLV impresso em papel moeda."
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "slug": "renaptv-registro-nacional-de-posse-e-uso-temporario",
+      "categoria": "contratos",
+      "pergunta": "Gostaria de saber mais sobre o Registro Nacional de Posse e Uso Temporário de Veículos – RENAPTV. Na prática, já está funcionando?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "O RENAPTV foi criado pela Resolução Contran n 461, de 12/11/2013, mas não chegou a ser operacionalmente implementado em virtude de questões próprias. O RENAPTV foi revogado pela Resolução Contran nº 906, de 22/03/2022. Outras figuras foram desenvolvidas e implementadas com funções equivalentes ao RENAPTV. A mais importante foi a implantação do “principal condutor”, pessoa a qual poderá ser comunicada previamente como responsável pela condução do veículo (cf. CTB, art. 257, §§ 7º, 10º e 11º com a redação dada pela Lei 14.071/2020)."
+        }
+      ]
+    },
+    {
+      "id": 261,
+      "slug": "clausula-de-multas-e-pontos-no-contrato-de-locacao",
+      "categoria": "multas",
+      "pergunta": "Como posso incluir em meu contrato de locação as multas do veículo e a pontuação para que seja de responsabilidade do condutor?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Sempre será do condutor “a responsabilidade pelas infrações decorrentes de atos praticados na direção do veículo” (CTB, art. 257, §3º). Essa responsabilidade se dá por força de lei, havendo ou não previsão específica no contrato de locação. Feita essa ressalva, é recomendável haver previsão no contrato de locação de regra clara quanto à responsabilidade do locatário e do condutor pelas infrações de trânsito durante a locação; e a autorização para a locadora comunicar à autoridade de trânsito o condutor infrator. Essa cautela é de especial interesse quando o condutor e locatário não forem a mesma pessoa. E a previsão contratual facilitará à locadora eventual exercício do direito de regresso, reembolso ou indenização quanto às multas de trânsito."
+        }
+      ]
+    },
+    {
+      "id": 262,
+      "slug": "regularizacao-de-veiculos-blindados",
+      "categoria": "contratos",
+      "pergunta": "Quando a locadora tem veículos blindados, é obrigada a regularizar, junto à Polícia Civil, a documentação de cada carro blindado da frota? Está ocorrendo alguma fiscalização?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A blindagem de veículos comuns é considerada como modificação de veículo cuja regularidade se dá pelo código de marca/modelo/versão concedido ao fabricante, encarroçador ou transformador conforme normas específicas. Para as locadoras e demais proprietários a blindagem de veículos comuns não exige nenhum outro documento ou autorização para o registro ou licenciamento além de “certificado de segurança expedido por instituição técnica credenciada por órgão ou entidade de metrologia legal, conforme norma elaborada pelo CONTRAN” (CTB, art. 106, parágrafo único, incluído pela Lei 14.071/2020). Os “carros fortes”, veículos especiais de transporte de numerários, bens e valores com blindagem contra armas de fogo, possuem regulamentação específica. Os “carros fortes” podem ser de propriedade de locadoras de veículos, porém somente podem ser utilizados por empresas de segurança privada registradas na Polícia Federal, e há diversas outras exigências aplicáveis."
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "slug": "tributos-na-venda-de-veiculos-da-locadora",
+      "categoria": "tributos",
+      "pergunta": "Quais os tributos incidentes na venda dos veículos?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Independente do regime tributário da locadora - Simples, Lucro Presumido ou Lucro Real, na venda do veículo usado é tratada como desativação de patrimônio e incide IRPJ e CSSL sobre o resultado entre o valor de venda do carro e o valor contábil já depreciado. Mesmo as empresas enquadradas no SIMPLES estão obrigadas ao pagamento de imposto na venda do carro usado caso obtido lucro na revenda. Os veículos adquiridos pelo regime de “vendas diretas” são isentos do ICMS caso revendidos em prazo superior a 12 meses de aquisição; porém será devido o ICMS se revendidos em prazo inferior a 12 meses (STF, Recurso Extraordinário nº 1.025.986)."
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "slug": "iss-e-emissao-de-nfs-e-na-locacao",
+      "categoria": "tributos",
+      "pergunta": "Gostaríamos de um esclarecimento sobre o fato de as locadoras serem isentas do ISS. Se cumprirmos com a obrigatoriedade de emissão NFS-e, mesmo constando ressalva de isenção, não estaremos abrindo precedente para uma fiscalização e cobrança deste?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A resposta correta depende se a atividade é a locação de veículos com ou sem motoristas. Não incide o ISSQN sobre as atividades de locação de veículos sem condutor (STF, Súmula Vinculante #31). Não sendo devida a obrigação tributária principal de pagar o ISSQN, não há a obrigação tributária acessória de emitir a nota fiscal de serviços sobre suas atividades. A locadora de veículos em tese não deveria emitir notas fiscais em suas operações, apenas notas de débito, faturas ou outro documento de cobrança análogo. No caso da locação de veículos com motorista as locadoras devem emitir a fatura de locação com o valor do aluguel, e a nota fiscal com o valor dos serviços de motorista associados à locação do veículo. O ISSQN incidirá somente sobre o valor dos serviços de motorista."
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "slug": "nota-fiscal-e-iss-na-locacao-de-veiculos",
+      "categoria": "tributos",
+      "pergunta": "A legislação diz que locadora de veículos não tem obrigatoriedade de emitir notas fiscais, porém algumas empresas com quem trabalhamos exigem a apresentação da nota. Como fica a questão do ISS? Na emissão da nota tenho obrigatoriedade de recolhimento?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A nota fiscal só pode ser exigida para documentar fatos geradores de obrigações tributárias. A locação de veículos pura, sem motorista, não é fato gerador do ISS e não deve ser emitida NF sobre a operação. Nesse caso será indevida a exigência do cliente de nota fiscal sobre o valor do aluguel. Se a locação de veículo for com motorista, será necessário emitir nota fiscal somente do preço dos serviços de motorista. A resposta genérica ao questionamento é informar que a atividade de locação não está incluída na lista de serviços tributáveis pelo ISS prevista na Lei Complementar 116/2003. O STF também decidiu sobre o assunto ao redigir a súmula vinculante 31: É inconstitucional a incidência do imposto sobre serviços de qualquer natureza – ISS sobre operações de locação de bens móveis."
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "slug": "principais-compradores-de-carros-usados-de-locadoras",
+      "categoria": "veiculos",
+      "pergunta": "Quem são os principais compradores de carros usados das locadoras?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "As concessionárias de veículos, agencias físicas e virtuais de usados e consumidor final."
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "slug": "tempo-minimo-para-vender-o-veiculo-da-locadora",
+      "categoria": "veiculos",
+      "pergunta": "Gostaria de saber o tempo que eu preciso ficar com o veículo em nome da locadora para depois vender. Quando comprei os veículos fui informado que seria depois de um ano, mas me informaram que poderia vender os veículos com seis meses. Está correto?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A recomendação é a alienação dos veículos após 12 meses da aquisição. Essa prática evitará muitos problemas com montadoras e autoridades tributárias. As montadoras e concessionárias adotam diversas medidas para inibir a revenda de veículos em prazo inferior a 12 meses da aquisição, tais como o cancelamento do cadastro para vendas diretas. Na área tributária o Supremo Tribunal Federal fixou que ““É constitucional a incidência do ICMS sobre a operação de venda, realizada por locadora de veículos, de automóvel com menos de 12 (doze) meses de aquisição da montadora” (RE 1025986, STF, Rel. Marco Aurélio, Rel. p/ Acórdão: Alexandre De Moraes, Pleno, j. 05/08/2020, Processo Eletrônico Repercussão Geral – Mérito DJE 224, Divulg. 09/09/2020, Public. 10/09/2020)."
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "slug": "modelo-de-contrato-de-locacao",
+      "categoria": "contratos",
+      "pergunta": "A ABLA possui algum modelo de contrato de locação?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A elaboração do contrato de locação é uma atividade que compete a cada locadora e, assim, a ABLA não produz e tampouco ratifica contratos. A associação, porém, pode indicar advogados para auxiliar as locadoras associadas na elaboração e/ou aperfeiçoamento de seus contratos, conforme a evolução das legislações vigentes."
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "slug": "tempo-de-arquivo-dos-contratos-de-locacao",
+      "categoria": "contratos",
+      "pergunta": "Qual o tempo ideal para a locadora manter em arquivo os contratos de locação?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Os arquivos são o conjunto de documentos produzidos e recebidos pelas locadoras de veículos em decorrência de suas atividades. Nas empresas a manutenção de arquivos deve se dar conforme tabela de temporalidade, que é o meio pelo qual se determina o prazo de guarda e documentos produzidos pela entidade. Os principais motivos para a manutenção de arquivo são a produção de prova em processos de fiscalização e judiciais. Esses prazos de guarda em geral são compatíveis com os prazos prescricionais previstos em lei e são interrompidos em caso de citação em processos judiciais, permanecendo suspensos durante a tramitação de tais prazos. Os contratos de locação documentam relações de caráter privado e por esse motivo a orientação prudencial é guardá-los por 11 anos após a conclusão do contrato (10 anos – prazo prescricional geral do Código Civil, art. 205, e 1 ano por questões prudenciais). O limite mínimo de guarda dos contratos de locação seria de 6 anos, embora envolva algum risco (5 anos - Código Civil, art. 206, §5º e 1 ano por questões prudenciais). A legislação tem admitido “o armazenamento, em meio eletrônico, óptico ou equivalente, de documentos públicos ou privados, compostos por dados ou por imagens, observado o disposto nesta Lei, nas legislações específicas e no regulamento” (Lei 12.682/2012, art. 2º-A, incluído pela Lei nº 13.874/2019). Isso facilita o armazenamento de longo prazo de documentos."
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "slug": "tamanho-minimo-da-letra-no-contrato-de-adesao",
+      "categoria": "contratos",
+      "pergunta": "Existe um tamanho mínimo do corpo da letra (fonte) a ser aplicado nos contratos de locação por adesão?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Os contratos de locação por adesão precisam estar adequados ao Código de Defesa do Consumidor, que determina, em seu § 3º, que os contratos de adesão escritos serão redigidos em termos claros e com caracteres ostensivos e legíveis, cujo tamanho da fonte não será inferior ao corpo doze, de modo a facilitar sua compreensão pelo consumidor."
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "slug": "abrangencia-dos-dados-do-anuario-abla",
+      "categoria": "setor",
+      "pergunta": "Gostaria de confirmar se os dados do Anuário ABLA sobre o mercado de locação referem-se apenas às associadas ABLA ou se inclui locadoras associadas e não associadas?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Os dados e estatísticas reunidos e apresentados em nossos Anuários se referem ao mercado GERAL de locação de carros no Brasil, com e sem motorista, associada a ABLA ou não."
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "slug": "numero-de-locadoras-no-brasil",
+      "categoria": "setor",
+      "pergunta": "A ABLA pode fornecer o número atual de locadoras no Brasil?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Sim. Os números e estatísticas do setor encontram-se disponíveis no Anuário Brasileiro do Setor de Locação de Veículos, na seção de Publicações do nosso Portal [www.abla.com.br](/)."
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "slug": "lucro-cessante-em-caso-de-sinistro",
+      "categoria": "contratos",
+      "pergunta": "Tenho dúvidas sobre Lucro Cessante. Em caso de colisão, o carro vai para funilaria, é cobrado as diárias paradas? O cliente tem direito a carro reserva sem ônus? Em caso de perda total, é cobrado o período até a seguradora ressarcir o valor do carro?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "O lucro cessante é o valor que a locadora deixou de auferir em razão do carro está parado devido ao tempo necessário para reparação por quebra, sinistro, acidente ou avarias, perícias, substituição ou indenização em caso de Perda Total, descumprimento das obrigações contratuais, mau uso, negligência, imprudência ou utilização inadequada, ficando o veículo indisponível para aluguel ou uso. Assim, o pagamento de lucros cessantes a ser pago pelo locatário deve estar previsto em cláusula no contrato de locação, independente da contratação de seguro pela locadora. Se o reparo é feito pela locadora e se previsto em contrato o pagamento de lucros cessantes, é cobrado do locatário o tempo necessário a reparação, normalmente limitado a até 30 dias e se o carro da locadora é reparado pelo seguro do terceiro, normalmente a locadora cobra da própria seguradora o valor das diárias correspondentes ao tempo que o veículo esteve parado para reparação. Quando o cliente tiver direito ao carro reserva sem ônus, deverá constar do contrato de locação, mas neste caso o carro reserva só é disponibilizado após o cliente entregar toda a documentação referente ao sinistro. Em se tratando de perda total do veículo, o habitual é que a locadora encerre o contrato de locação, devendo pleitear o recebimento dos lucros cessantes junto ao cliente, conforme cláusula contratual."
+        }
+      ]
+    },
+    {
+      "id": 274,
+      "slug": "locacao-e-isenta-de-pis-e-cofins",
+      "categoria": "tributos",
+      "pergunta": "A atividade de locação de bens móveis é isenta de PIS e COFINS?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Não. As locadoras se obrigam a recolher PIS/COFINS. Nos casos das empresas no Simples, estes impostos estão contemplados na alíquota respectiva incidente."
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "slug": "legislacao-para-abrir-uma-locadora",
+      "categoria": "setor",
+      "pergunta": "Tenho interesse em abrir uma locadora e preciso de mais informações sobre as leis que regem o setor. Onde obtê-las?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Não existem legislações específicas para abertura de locadoras, documentos ou licenças especiais. O procedimento segue, basicamente, o padrão para a abertura de empresas na maioria dos segmentos de atividade. Sugerimos visita ao SEBRAE, para elaboração do plano de negócio, dimensionamento de um plano de investimentos adequado ao capital disponível, bem como consultar um contador que poderá orientá-lo na abertura da empresa."
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "slug": "idade-minima-para-alugar-veiculo",
+      "categoria": "condutor",
+      "pergunta": "Novo Código Civil e Plena Capacidade Civil aos 18 anos. É legal o procedimento de não autorizar a locação a pessoas plenamente capazes, em virtude da idade?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Em razão do advento do Novo Código Civil, a idade mínima exigida para o exercício pessoal de atos da vida civil foi reduzida de 21 para 18 anos. Assim, o condutor a partir de 18 anos que desejar locar veículo automotor, estará apto a fazê-lo, sem necessidade de ser assistido pelos pais, desde que possua a carteira nacional de habilitação dentro da validade. As locadoras de veículos costumam exigir a idade mínima de 21 anos e 2 anos de habilitação, daí não ser usual alugar para jovens que tenham pouco tempo de habilitação e, de uma forma geral, menos habilidade na condução do veículo. De qualquer forma, é importante notar que é vedado ao prestador de serviços recusar-se a contratar com quem tenha condições de fazê-lo (artigo 39, IX, CDC). Por esta razão, e visando manter o equilíbrio nas contratações efetuadas pela locadora, sem aumentar o risco de sua atividade, uma solução inteligente seria proceder-se a cobrança de taxa adicional, de acordo com a faixa etária do condutor e/ou tempo de habilitação. Assim, por exemplo, justifica-se a cobrança de aluguéis mais elevados de locatários condutores que possuam apenas a habilitação provisória, bem assim de condutores com menos de 2 anos de habilitados. No entanto, há de se destacar, que a taxa cobrada em razão da faixa etária deve ser fixada de forma razoável e justificável, a fim de não ser considerada abusiva."
+        }
+      ]
+    },
+    {
+      "id": 277,
+      "slug": "documentos-do-motorista-adicional",
+      "categoria": "condutor",
+      "pergunta": "Quais os documentos que devem ser solicitados ao motorista adicional?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Devem ser solicitados os mesmos documentos exigidos do cliente principal, como: carteira de habilitação, CPF, RG e dados cadastrais, ou seja, telefone, endereço e cópia da CNH, para facilitar a indicação do condutor em caso de infração de trânsito."
+        }
+      ]
+    },
+    {
+      "id": 278,
+      "slug": "exigir-cartao-de-credito-ou-caucao",
+      "categoria": "contratos",
+      "pergunta": "É correto exigir o cartão de crédito para alugar um veículo? Se o locatário não possuir cartão de crédito, é possível a caução por outro meio (dinheiro ou cheque)?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A locadora é livre para exigir garantias para contratar a locação, conquanto as exigências sejam uniformes a todos os seus clientes. Os veículos são bens cujo valor ultrapassa, em muito, o valor do aluguel isolado e por esse motivo há sólida razão econômica e jurídica para a exigência de garantias adequadas. Nenhum banco concede crédito para devedores sem condições de pagamento, a locadora pode exigir capacidade econômica do locatário para responder por eventuais danos aos veículos. Caso o locatário não possua cartão de crédito, poderá oferecer a caução em dinheiro ou cheque para o que será solicitado que preencha a ficha cadastral, a ser submetida à aprovação da locadora e informado do prazo para a resposta da aprovação. Porém, lembramos que é obrigatório que a locadora coloque em local visível que a aceitação de dinheiro ou cheque dependerá de aprovação cadastral pela locadora."
+        }
+      ]
+    },
+    {
+      "id": 279,
+      "slug": "porte-do-documento-original-do-veiculo-alugado",
+      "categoria": "condutor",
+      "pergunta": "É obrigatório que o usuário de um veículo alugado seja portador do documento original do automóvel que está dirigindo?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "Sim. O motorista deve portar os originais dos seus documentos de identidade e habilitação, passaporte e permissão para dirigir (se estrangeiro) bem como o documento do veículo (CRLV). Destaca-se que o Contran regulamentou o Certificado de Registro e Licenciamento do Veículo por meio digital (CRLV-e), disponível por aplicativo da SENATRAN, o qual permite dispensa o porte do CRLV impresso em papel moeda."
+        }
+      ]
+    },
+    {
+      "id": 280,
+      "slug": "cliente-nao-devolveu-o-veiculo-no-prazo",
+      "categoria": "contratos",
+      "pergunta": "Como devo proceder caso o cliente não efetue a devolução do veículo no prazo previsto?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "É recomendável que a locadora tenha plano de contingência para acelerar o tempo de resposta nestes casos. A primeira medida é avaliar se a demora na devolução é questão contratual comum ou se a locadora foi vítima de crime contra o patrimônio. Recomenda-se a tentativa de contato com o locatário imediatamente antes do término do prazo da locação, antes de caracterizada a demora, para melhor avaliar eventual inadimplência. Caracterizada a demora do cliente, mas ainda não concluído quanto a eventual crime contra o patrimônio a recomendação é pela intensificação dos esforços de contato comercial com o cliente ou de localização do veículo, bem como a reanálise de demais evidências para identificar indícios sugestivos de eventual fraude. Concluída pela demora injustificada sem indícios sugestivos de fraude a recomendação é iniciar a formalização da rescisão do contrato por notificações formais (telegrama ou notificação de cartório, de preferência). Essas notificações facilitarão prova para futura cobrança judicial e reintegração de posse do veículo. Concluído haver indícios sugestivos de crime, fraude, sinistro, acidente ou outra intercorrência grave, recomenda-se (i.) proceder à formalização da rescisão do contrato, (ii.) Comunicar à autoridade policial o sinistro; (iii.) Registrar o crime no sistema Sinal da Polícia Rodoviária Federal, (iv.) Registrar o boletim de ocorrência no DETRAN e Secretaria da Fazenda para evitar o lançamento de taxas e IPVA sobre o veículo sinistrado (em alguns Estados a comunicação é automática, em outros somente um dos órgãos ou nenhum deles é comunicado); (v.) manter esses documentos acessíveis e organizados, porque se o veículo não for para o desmanche ou para o exterior a locadora poderá receber expressivo volume de multas de trânsito; (vi.) Revogar empréstimo do CRLV-e, caso utilizada esta maneira de documentação. Caso o veículo tenha seguro, acionar sem demora a seguradora para análise do caso e pagamento da indenização."
+        }
+      ]
+    },
+    {
+      "id": 281,
+      "slug": "caucao-em-cartao-negativado",
+      "categoria": "contratos",
+      "pergunta": "O cliente pediu que a caução em seu cartão fosse em data posterior, atendemos sem consultar a administradora. No momento de efetuar o depósito na data marcada, o cartão já estava negativado e não considerou o crédito a favor da empresa. O que fazer?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A locadora é livre para aceitar o nível de risco de crédito envolvido na operação. Entretanto, nesse caso o nível de risco é muito elevado, porque o locatário não demonstrou capacidade patrimonial sequer para pagar o valor do aluguel, estando descobertos os riscos de acidentes, avarias, danos a terceiros ou multas de trânsito. Neste caso específico, a locadora assumiu o risco, pois deveria ter consultado a administradora do cartão antes de liberar o veículo, mesmo que o valor da locação fosse inferior ao crédito da loja. Da mesma forma, não deve efetuar a locação sem prévia consulta à Serasa ou CDL. É bom saber que, mesmo havendo uma pré-autorização ou autorização do cartão de crédito, ambas têm um prazo de validade e, adiando o depósito, neste período poderá ocorrer o vencimento. Por fim, as locadoras devem consultar as administradoras de cartões para ter a informação sobre esses prazos de validade."
+        }
+      ]
+    },
+    {
+      "id": 282,
+      "slug": "van-apreendida-por-transporte-irregular-de-passageiros",
+      "categoria": "contratos",
+      "pergunta": "Aluguei uma van para um cliente e o veículo foi apreendido por transportar passageiros sem o devido credenciamento para tal fim. Como devo proceder nesses casos?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A atividade de transporte remunerado de passageiros depende de autorização a ser obtida pelo transportador perante os órgãos de transporte e trânsito. Essa obrigação não é da locadora, porém os mecanismos de fiscalização incidem principalmente sobre o veículo, motivo pelo qual a locadora deve adotar algumas medidas prudenciais. Veículos acima de 7 lugares exige que o condutor tenha habilitação D, e o transporte de pessoas entre municípios mesmo que não remunerado, exige licença específica obtida na agência reguladora de transporte do Estado. Existe uma grande diferença entre transporte remunerado e aluguel de veículos. Para realizar transporte remunerado, o veículo deve ter placa vermelha expedida pelas autoridades competentes, enquanto no aluguel de veículos, basta apenas que o cliente apresente à fiscalização cópia do contrato de locação, que deve constar cláusula explícita de proibição de transporte remunerado. Se o cliente que alugou o carro estiver praticando transporte remunerado, ele será totalmente responsável por seus atos, devendo esclarecer os fatos junto às autoridades."
+        }
+      ]
+    },
+    {
+      "id": 283,
+      "slug": "porte-da-copia-do-contrato-de-locacao",
+      "categoria": "condutor",
+      "pergunta": "É obrigatório, ao condutor do veículo, portar a cópia do contrato de locação?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "É desnecessário o porte da cópia do contrato de locação, pois a legislação não prevê que o documento seja de porte obrigatório pelo condutor do veículo locado. No entanto, nada impede que o contrato fique guardado junto com o documento do veículo – CRLV, até mesmo para que o locatário ou o condutor do veículo tenha fácil acesso aos telefones e endereços da locadora. Destaca-se que o Contran regulamentou o Certificado de Registro e Licenciamento do Veículo por meio digital (CRLV-e), disponível por aplicativo da SENATRAN, o qual permite dispensa o porte do CRLV impresso em papel moeda. Essa funcionalidade permite o empréstimo temporário do CRLV-e para o locatário, facilitando a identificação da locadora."
+        }
+      ]
+    },
+    {
+      "id": 284,
+      "slug": "locacao-para-atravessar-a-fronteira",
+      "categoria": "contratos",
+      "pergunta": "Quais as providências que devemos tomar ao alugar um veículo para um cliente que pretende atravessar a fronteira?",
+      "resposta": [
+        {
+          "type": "p",
+          "text": "A recomendação é exigir garantias suficientes para perda, dano, avaria, sinistros e crimes contra o patrimônio. Fora do território nacional é mais complexo o acionamento de autoridades policiais, judiciais, creditícias em relação a eventuais intercorrências na locação. Normalmente, as locadoras não permitem que o veículo atravesse a fronteira e é recomendável que haja previsão contratual expressa proibindo o trânsito internacional do veículo. Portanto, ao tomar conhecimento que o cliente/usuário pretende atravessar a fronteira de outro país, a locadora poderá autorizar o cruzamento da fronteira pelo locatário, mediante um termo aditivo ao contrato de aluguel do carro, identificando-o junto às autoridades, desde que o veículo seja de propriedade da locadora. Neste caso, o carro fica a descoberto de risco pela Seguradora, já que os seguros contratados no Brasil não cobrem sinistros em outros países, e o locatário e locadora se obrigam ao cumprimento da legislação específica de cada país. Se o veículo pertencer a banco ou instituição financeira em decorrência de arrendamento mercantil ou alienação fiduciária é preciso obter a respectiva autorização. Para se deslocar para países do Mercosul (Paraguai, Argentina e Uruguai) é preciso obter a Carta Verde, que é o seguro obrigatório para cobertura de danos materiais e/ou corporais causados a terceiros nestes países, por exemplo, pedestres ou ocupantes de outros veículos."
+        }
+      ]
+    }
+  ]
+}

@@ -157,7 +157,8 @@ p { text-wrap: pretty; }
 .sobre-escuro a.link:hover { color: var(--color-sol-100); }
 
 /* Texto longo (notícias, artigos, FAQ, código de conduta) */
-.prosa { max-width: 68ch; }
+.prosa { max-width: 68ch; overflow-wrap: break-word; }
+.prosa a { overflow-wrap: anywhere; }
 .prosa > * + * { margin-top: 1.15em; }
 .prosa h2 { font-size: var(--text-2xl); line-height: var(--text-2xl--line-height); margin-top: 2em; }
 .prosa h3 { font-size: var(--text-xl); line-height: var(--text-xl--line-height); margin-top: 1.6em; }

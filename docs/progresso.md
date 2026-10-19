@@ -8,7 +8,7 @@ Atualize este arquivo ao fim de cada fase. Leia-o antes de começar qualquer fas
 | 01 | Estratégia e sitemap | ✅ Aprovada | Revisão humana (chat) | 19/10/2026 |
 | 02 | Design system | ✅ Concluída (execução contínua autorizada) | Execução contínua pedida pelo usuário em 19/10/2026 | 19/10/2026 |
 | 03 | Home | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
-| 04 | Quem Somos | ⬜ Não iniciada | | |
+| 04 | Quem Somos | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 05 | Setor, Benefícios e Associe-se | ⬜ Não iniciada | | |
 | 06 | Notícias, Artigos e Eventos | ⬜ Não iniciada | | |
 | 07 | Contato e Área do Associado | ⬜ Não iniciada | | |
@@ -126,6 +126,33 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
   - Fotos institucionais para o hero (hoje usa o grafismo da marca).
   - Frases curtas dos depoimentos.
   - Validade das ofertas.
+
+### Fase 04 — Quem Somos (19/10/2026)
+- O que foi feito (8 páginas, todas com breadcrumb e navegação local da seção):
+  - /quem-somos (nova, agora clicável): resumo institucional, vídeo institucional, objetivos de fundação e cards para as subpáginas.
+  - /historias: linha do tempo visual com 7 marcos.
+  - /modernizacao, com rótulo "Como atuamos": 7 frentes com ícone e âncoras.
+  - /grandes-principios, com rótulo "Propósito, valores e qualidade": propósito, visão, 4 valores, Política da Qualidade e selo ISO.
+  - /onde-estamos: 3 unidades com endereço, `tel:`/`mailto:` corretos, função de cada uma e mapa sob demanda.
+  - /diretoria: 3 colegiados em cards e tabela de 20 diretores regionais com filtro.
+  - /perguntas-frequentes: 49 perguntas em 7 temas, com busca no texto das respostas, filtro e FAQPage schema.
+  - /perguntas-frequentes/[slug]: 49 páginas estáticas com relacionadas e CTA de assessoria.
+  - /codigo-de-conduta: estrutura pronta para índice lateral e PDF. Enquanto o texto não chega, mostra a descrição oficial do código (texto de Modernização) e o e-mail para pedir cópia.
+- URLs: as 7 URLs institucionais foram preservadas. 50 redirects 301 levam de /pergunta-frequente/{id} para /perguntas-frequentes/{slug} (a #285 vai para a #277). A paginação antiga do FAQ também redireciona.
+- Redirects agora usam **301** explícito (`statusCode: 301`); o padrão do Next era 308.
+- Reescritas registradas (o texto original foi preservado integralmente; só estes trechos mudaram):
+  - Títulos: "História" → "Nossa história"; "Modernização" → "Como atuamos" (a palavra segue no sobretítulo); "Grandes Princípios" → "Propósito, valores e qualidade" (idem).
+  - História: o texto foi dividido em 7 marcos, com títulos curtos novos (ex.: "Nasce a primeira locadora do Brasil", "Um Fusca"). O marco final repete a frase de abertura no presente ("oficializa").
+  - Grandes Princípios: as maiúsculas viraram caixa normal; "REPRESENTAR E ENTREGAR VALOR AOS ASSOCIADOS." → "Representar e entregar valor aos associados."
+  - Diretoria: nomes passaram de MAIÚSCULAS para a grafia normal; "Aracajú" → "Aracaju" (ortografia oficial); "REGIÃO 9: (SP & Interior SP)" → "Região 9 (SP e Interior SP)".
+  - Código de conduta: a página atual só tem o título. Foi usada a descrição do código que já existia em /modernizacao (bloco "Conduta"), com "orienta" no lugar de "pode orientar".
+  - FAQ: pergunta e resposta mantidas na íntegra; o link interno da #247 para o login antigo foi trocado por /area-do-associado.
+- Correção de dado: a #248 não está vazia ("Há desconto no seguro?"); o inventário e o sitemap foram corrigidos.
+- Verificação:
+  - 40 verificações (10 páginas × 4 larguras) sem violação axe, sem overflow, com 1 H1 e meta únicos.
+  - Teclado OK no FAQ (120 paradas) e na Diretoria.
+  - 301 testados.
+- Pendências: texto/PDF do Código de Conduta; fotos da diretoria; contato da unidade BH; revisão jurídica das FAQs.
 
 <!-- ### Fase XX
 - O que foi feito:

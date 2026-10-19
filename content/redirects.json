@@ -1,15 +1,344 @@
 [
-  { "from": "/:path*", "to": "https://www.abla.com.br/:path*", "has": [{ "type": "host", "value": "abla.com.br" }], "motivo": "Canonicalização do host (sem www → www)" },
-  { "from": "/home", "to": "/", "motivo": "Conteúdo duplicado da home" },
-  { "from": "/destaques", "to": "/noticias", "motivo": "Listagem idêntica a /noticias" },
-  { "from": "/Noticias/Noticia", "to": "/noticias?pagina=:p", "has": [{ "type": "query", "key": "nroPagina", "value": "(?<p>\\d+)" }], "motivo": "Paginação antiga de notícias" },
-  { "from": "/Noticias/Noticia", "to": "/noticias", "motivo": "Rota antiga de notícias sem página" },
-  { "from": "/Artigos/Artigo", "to": "/artigos?pagina=:p", "has": [{ "type": "query", "key": "nroPagina", "value": "(?<p>\\d+)" }], "motivo": "Paginação antiga de artigos" },
-  { "from": "/Artigos/Artigo", "to": "/artigos", "motivo": "Rota antiga de artigos sem página" },
-  { "from": "/Associacao/PerguntasFrequentes", "to": "/perguntas-frequentes", "motivo": "Paginação antiga do FAQ (agora em categorias)" },
-  { "from": "/Busca/Resultado/buscar", "to": "/busca?q=:q", "has": [{ "type": "query", "key": "valorBusca", "value": "(?<q>.*)" }], "motivo": "Busca antiga" },
-  { "from": "/Busca/Resultado/buscar", "to": "/busca", "motivo": "Busca antiga sem termo" },
-  { "from": "/MinhaConta/Login", "to": "/area-do-associado", "motivo": "Login antigo da Área do Associado" },
-  { "from": "/MinhaConta/RecuperacaoSenha/:path*", "to": "/area-do-associado#esqueci-senha", "motivo": "Recuperação de senha antiga" },
-  { "from": "/FaleConosco/Contato/:path*", "to": "/contato", "motivo": "Endpoint antigo do formulário" }
+  {
+    "from": "/:path*",
+    "to": "https://www.abla.com.br/:path*",
+    "has": [
+      {
+        "type": "host",
+        "value": "abla.com.br"
+      }
+    ],
+    "motivo": "Canonicalização do host (sem www → www)"
+  },
+  {
+    "from": "/home",
+    "to": "/",
+    "motivo": "Conteúdo duplicado da home"
+  },
+  {
+    "from": "/destaques",
+    "to": "/noticias",
+    "motivo": "Listagem idêntica a /noticias"
+  },
+  {
+    "from": "/Noticias/Noticia",
+    "to": "/noticias?pagina=:p",
+    "has": [
+      {
+        "type": "query",
+        "key": "nroPagina",
+        "value": "(?<p>\\d+)"
+      }
+    ],
+    "motivo": "Paginação antiga de notícias"
+  },
+  {
+    "from": "/Noticias/Noticia",
+    "to": "/noticias",
+    "motivo": "Rota antiga de notícias sem página"
+  },
+  {
+    "from": "/Artigos/Artigo",
+    "to": "/artigos?pagina=:p",
+    "has": [
+      {
+        "type": "query",
+        "key": "nroPagina",
+        "value": "(?<p>\\d+)"
+      }
+    ],
+    "motivo": "Paginação antiga de artigos"
+  },
+  {
+    "from": "/Artigos/Artigo",
+    "to": "/artigos",
+    "motivo": "Rota antiga de artigos sem página"
+  },
+  {
+    "from": "/Associacao/PerguntasFrequentes",
+    "to": "/perguntas-frequentes",
+    "motivo": "Paginação antiga do FAQ (agora em categorias)"
+  },
+  {
+    "from": "/Busca/Resultado/buscar",
+    "to": "/busca?q=:q",
+    "has": [
+      {
+        "type": "query",
+        "key": "valorBusca",
+        "value": "(?<q>.*)"
+      }
+    ],
+    "motivo": "Busca antiga"
+  },
+  {
+    "from": "/Busca/Resultado/buscar",
+    "to": "/busca",
+    "motivo": "Busca antiga sem termo"
+  },
+  {
+    "from": "/MinhaConta/Login",
+    "to": "/area-do-associado",
+    "motivo": "Login antigo da Área do Associado"
+  },
+  {
+    "from": "/MinhaConta/RecuperacaoSenha/:path*",
+    "to": "/area-do-associado#esqueci-senha",
+    "motivo": "Recuperação de senha antiga"
+  },
+  {
+    "from": "/FaleConosco/Contato/:path*",
+    "to": "/contato",
+    "motivo": "Endpoint antigo do formulário"
+  },
+  {
+    "from": "/pergunta-frequente/236",
+    "to": "/perguntas-frequentes/o-que-e-o-sne-servico-de-notificacao-eletronica",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/237",
+    "to": "/perguntas-frequentes/prazo-para-repassar-multas-ao-cliente",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/238",
+    "to": "/perguntas-frequentes/multa-recebida-apos-30-dias-da-infracao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/239",
+    "to": "/perguntas-frequentes/defesa-de-multas-cometidas-por-locatarios",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/240",
+    "to": "/perguntas-frequentes/pontos-de-multas-de-locatarios-vao-para-o-dono-da-empresa",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/241",
+    "to": "/perguntas-frequentes/procedimento-para-multas-cometidas-por-locatarios",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/242",
+    "to": "/perguntas-frequentes/cursos-para-gestores-de-locadoras",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/243",
+    "to": "/perguntas-frequentes/cursos-sao-so-para-associados",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/244",
+    "to": "/perguntas-frequentes/dificuldade-de-financiamento-nos-bancos-parceiros",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/245",
+    "to": "/perguntas-frequentes/beneficios-fiscais-na-compra-de-veiculos-para-locacao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/246",
+    "to": "/perguntas-frequentes/desconto-de-ipva-para-locadoras",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/247",
+    "to": "/perguntas-frequentes/corretoras-de-seguro-parceiras",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/248",
+    "to": "/perguntas-frequentes/desconto-no-seguro",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/249",
+    "to": "/perguntas-frequentes/montadoras-parceiras-e-tabela-de-descontos",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/250",
+    "to": "/perguntas-frequentes/desconto-na-compra-de-veiculos-zero-km",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/251",
+    "to": "/perguntas-frequentes/vantagens-de-se-associar-a-abla",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/252",
+    "to": "/perguntas-frequentes/multas-de-veiculo-furtado-ou-roubado",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/253",
+    "to": "/perguntas-frequentes/placa-clonada-e-multas-indevidas",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/254",
+    "to": "/perguntas-frequentes/multas-e-indicacao-de-condutor-estrangeiro",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/255",
+    "to": "/perguntas-frequentes/cnh-estrangeira-vale-no-brasil",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/256",
+    "to": "/perguntas-frequentes/condutor-de-pais-com-alfabeto-diferente",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/257",
+    "to": "/perguntas-frequentes/multas-na-terceirizacao-de-frotas-para-orgaos-publicos",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/258",
+    "to": "/perguntas-frequentes/multa-por-nao-indicacao-do-condutor-nic",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/259",
+    "to": "/perguntas-frequentes/dirigir-sem-comprovante-do-ipva-e-infracao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/260",
+    "to": "/perguntas-frequentes/renaptv-registro-nacional-de-posse-e-uso-temporario",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/261",
+    "to": "/perguntas-frequentes/clausula-de-multas-e-pontos-no-contrato-de-locacao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/262",
+    "to": "/perguntas-frequentes/regularizacao-de-veiculos-blindados",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/263",
+    "to": "/perguntas-frequentes/tributos-na-venda-de-veiculos-da-locadora",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/264",
+    "to": "/perguntas-frequentes/iss-e-emissao-de-nfs-e-na-locacao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/265",
+    "to": "/perguntas-frequentes/nota-fiscal-e-iss-na-locacao-de-veiculos",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/266",
+    "to": "/perguntas-frequentes/principais-compradores-de-carros-usados-de-locadoras",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/267",
+    "to": "/perguntas-frequentes/tempo-minimo-para-vender-o-veiculo-da-locadora",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/268",
+    "to": "/perguntas-frequentes/modelo-de-contrato-de-locacao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/269",
+    "to": "/perguntas-frequentes/tempo-de-arquivo-dos-contratos-de-locacao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/270",
+    "to": "/perguntas-frequentes/tamanho-minimo-da-letra-no-contrato-de-adesao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/271",
+    "to": "/perguntas-frequentes/abrangencia-dos-dados-do-anuario-abla",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/272",
+    "to": "/perguntas-frequentes/numero-de-locadoras-no-brasil",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/273",
+    "to": "/perguntas-frequentes/lucro-cessante-em-caso-de-sinistro",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/274",
+    "to": "/perguntas-frequentes/locacao-e-isenta-de-pis-e-cofins",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/275",
+    "to": "/perguntas-frequentes/legislacao-para-abrir-uma-locadora",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/276",
+    "to": "/perguntas-frequentes/idade-minima-para-alugar-veiculo",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/277",
+    "to": "/perguntas-frequentes/documentos-do-motorista-adicional",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/278",
+    "to": "/perguntas-frequentes/exigir-cartao-de-credito-ou-caucao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/279",
+    "to": "/perguntas-frequentes/porte-do-documento-original-do-veiculo-alugado",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/280",
+    "to": "/perguntas-frequentes/cliente-nao-devolveu-o-veiculo-no-prazo",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/281",
+    "to": "/perguntas-frequentes/caucao-em-cartao-negativado",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/282",
+    "to": "/perguntas-frequentes/van-apreendida-por-transporte-irregular-de-passageiros",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/283",
+    "to": "/perguntas-frequentes/porte-da-copia-do-contrato-de-locacao",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/284",
+    "to": "/perguntas-frequentes/locacao-para-atravessar-a-fronteira",
+    "motivo": "FAQ: id → slug"
+  },
+  {
+    "from": "/pergunta-frequente/285",
+    "to": "/perguntas-frequentes/documentos-do-motorista-adicional",
+    "motivo": "FAQ duplicada (igual à #277)"
+  }
 ]

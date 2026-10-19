@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
     return redirects.map((r) => ({
       source: r.from,
       destination: r.to,
-      permanent: true,
+      statusCode: 301 as const, // requisito do projeto: 301 (o padrão "permanent" do Next emite 308)
       ...(r.has ? { has: r.has as never } : {}),
     }));
   },

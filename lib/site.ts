@@ -14,8 +14,8 @@ export type ItemNav = {
 
 export const NAV_PRINCIPAL = navegacao.principal as ItemNav[];
 
-export function cn(...classes: (string | false | null | undefined)[]) {
-  return classes.filter(Boolean).join(" ");
+export function cn(...classes: (string | number | bigint | boolean | null | undefined)[]) {
+  return classes.filter((c) => typeof c === "string" && c).join(" ");
 }
 
 export function ehExterno(href: string) {
