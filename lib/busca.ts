@@ -26,11 +26,16 @@ const PAGINAS: { titulo: string; href: string; resumo: string; chaves: string }[
   { titulo: "Política de privacidade e cookies", href: "/politica-de-privacidade", resumo: "Como a ABLA trata dados pessoais e usa cookies.", chaves: "lgpd privacidade cookies dados pessoais" },
 ];
 
+/** Primeiros ~700 caracteres do corpo: suficientes para a busca, sem inflar o índice. */
+function corpo(body: { type: string; text?: string; items?: string[] }[]) {
+  return body.map((b) => b.text ?? b.items?.join(" ") ?? "").join(" ").slice(0, 700);
+}
+
 export function indiceBusca(): ResultadoBusca[] {
   return [
     ...PAGINAS.map((p) => ({ tipo: "Página" as const, titulo: p.titulo, href: p.href, resumo: p.resumo, texto: `${p.titulo} ${p.resumo} ${p.chaves}` })),
-    ...noticias().map((n) => ({ tipo: "Notícia" as const, titulo: n.title, href: `/noticia/${n.slug}`, resumo: resumo(n.body, 160), data: n.date, texto: `${n.title} ${n.tema ?? ""} ${n.body.map((b) => ("text" in b ? b.text : b.items.join(" "))).join(" ")}` })),
-    ...artigos().map((a) => ({ tipo: "Artigo" as const, titulo: a.title, href: `/artigo/${a.slug}`, resumo: `Por ${a.author.name}. ${resumo(a.body, 130)}`, data: a.date, texto: `${a.title} ${a.author.name} ${a.body.map((b) => ("text" in b ? b.text : b.items.join(" "))).join(" ")}` })),
+    ...noticias().map((n) => ({ tipo: "Notícia" as const, titulo: n.title, href: `/noticia/${n.slug}`, resumo: resumo(n.body, 160), data: n.date, texto: `${n.title} ${n.tema ?? ""} ${corpo(n.body)}` })),
+    ...artigos().map((a) => ({ tipo: "Artigo" as const, titulo: a.title, href: `/artigo/${a.slug}`, resumo: `Por ${a.author.name}. ${resumo(a.body, 130)}`, data: a.date, texto: `${a.title} ${a.author.name} ${corpo(a.body)}` })),
     ...PERGUNTAS.map((p) => ({ tipo: "Pergunta frequente" as const, titulo: p.pergunta, href: `/perguntas-frequentes/${p.slug}`, resumo: `${tituloCategoria(p.categoria)}. ${respostaTexto(p).slice(0, 150)}…`, texto: `${p.pergunta} ${p.slug.replace(/-/g, " ")} ${respostaTexto(p)}` })),
     ...eventos().map((e) => ({ tipo: "Evento" as const, titulo: e.titulo, href: `/eventos/${e.slug}`, resumo: e.resumo, data: e.inicio, texto: `${e.titulo} ${e.tipo} ${e.cidade} ${e.resumo} ${e.programacao.join(" ")}` })),
   ].map((r) => ({ ...r, texto: r.texto.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") }));

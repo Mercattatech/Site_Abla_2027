@@ -12,7 +12,7 @@ Atualize este arquivo ao fim de cada fase. Leia-o antes de começar qualquer fas
 | 05 | Setor, Benefícios e Associe-se | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 06 | Notícias, Artigos e Eventos | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 07 | Contato e Área do Associado | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
-| 08 | Revisão final | ⬜ Não iniciada | | |
+| 08 | Revisão final | ✅ Concluída (execução contínua) — aguarda revisão humana do relatório | Execução contínua pedida pelo usuário | 19/10/2026 |
 
 Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · ✅ Aprovada
 
@@ -235,6 +235,28 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
   - Texto jurídico da política, CNPJ e encarregado (DPO).
   - Horários de atendimento.
   - E-mail de parcerias.
+
+### Fase 08 — Revisão final (19/10/2026)
+- **Inventário:** 98 de 98 itens marcados.
+- **Acervo completo migrado:** 255 notícias e 74 artigos, com URLs originais.
+  - Duas notícias homônimas (`…veiculos` e `…veiculos--`) foram preservadas como páginas distintas.
+  - Imagens em base64 embutidas no HTML também foram migradas.
+- **Redirects:** `qa/redirects.mjs` testou 409 URLs antigas; 409 corretas (345 preservadas e 64 com 301). As rotas legadas com query passaram para `proxy.ts`, para destinos limpos.
+- **Links:** 37.913 internos, `mailto:` e `tel:` sem nenhum quebrado.
+  - 18 links mortos de terceiros no acervo foram desfeitos, com o texto mantido (`docs/links-removidos.json`).
+  - O link da Uniabla foi trocado para `uniabla.com.br`, porque `www.uniabla.com.br` está com erro 522.
+- **Acessibilidade:**
+  - axe sem violações em 40 páginas × 4 larguras, mais o banner de cookies.
+  - Reflow a 320 px OK (corrigido um overflow em /imprensa).
+  - Teclado OK em 6 páginas.
+- **SEO:** 406 páginas com title e description únicos (desambiguação de homônimos por data e autor), 1 H1, canonical e JSON-LD válido. Também foram criados `sitemap.xml`, `robots.txt`, manifest e favicons.
+- **Performance (Lighthouse mobile):** 91 a 95; Acessibilidade, Boas práticas e SEO com 100.
+  - Otimizações: banner de cookies renderizado no servidor, Montserrat com `display: optional`, favicon de 36 KB → 1,5 KB e índice da busca em JSON estático sob demanda.
+  - O LCP de laboratório ficou em 2,9–3,3 s. Fica a recomendação de medir com dados de campo após publicar com CDN (relatório §4).
+- **LGPD/GTM:** 0 requisições ao Google antes do consentimento; GTM-NXPG59J só após "Aceitar"; Consent Mode v2; eventos de conversão verificados.
+- **Dependências:** `npm audit` com 0 vulnerabilidades (puppeteer-core atualizado para a v25; Lighthouse rodado via pasta temporária, fora do projeto).
+- **Scripts:** a migração foi versionada em `scripts/migracao/`.
+- **Saída:** `docs/relatorio-final.md`.
 
 <!-- ### Fase XX
 - O que foi feito:

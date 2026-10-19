@@ -20,7 +20,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/eventos/[slug]">) {
   const e = evento((await params).slug);
   if (!e) return {};
-  return meta({ titulo: `${e.titulo} – ${intervaloDatas(e.inicio, e.fim)}`, descricao: e.resumo, caminho: `/eventos/${e.slug}` });
+  return meta({ titulo: `${e.titulo} – ${intervaloDatas(e.inicio, e.fim)}`, descricao: e.resumo.length > 160 ? `${e.resumo.slice(0, 157).replace(/\s+\S*$/, "")}…` : e.resumo, caminho: `/eventos/${e.slug}` });
 }
 
 export default async function Evento({ params }: PageProps<"/eventos/[slug]">) {

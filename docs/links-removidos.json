@@ -1,0 +1,95 @@
+{
+  "_nota": "Links de conteúdo antigo que não funcionam mais (verificados em navegador real em 19/10/2026). O texto foi mantido; só o link foi retirado. Se o cliente tiver os arquivos/endereços atualizados, basta recolocar o link no JSON.",
+  "links": [
+    {
+      "arquivo": "content/noticias/a-abla-estara-no-wtm2018-para-debater-a-mobilidade.json",
+      "texto": "www.wtm18.com.br",
+      "url": "https://www.wtm18.com.br"
+    },
+    {
+      "arquivo": "content/noticias/carro-por-assinatura-tambem-chama-atencao-de-gestores-de-frotas.json",
+      "texto": "https://conferenciaparar.com.br",
+      "url": "https://conferenciaparar.com.br"
+    },
+    {
+      "arquivo": "content/noticias/conecta-autos-2024-da-olx-tem-apoio-abla-e-novos-speakers.json",
+      "texto": "https://conectaautos.olx.com.br/",
+      "url": "https://conectaautos.olx.com.br/"
+    },
+    {
+      "arquivo": "content/noticias/cresce-importancia-de-taxas-competitivas-para-renovar-frotas.json",
+      "texto": "https://parceria.rodobens.com.br/",
+      "url": "https://parceria.rodobens.com.br/"
+    },
+    {
+      "arquivo": "content/noticias/executivo-do-reino-unido-tratara-da-eletrificacao-de-frotas-no-18-forum-das-locadoras.json",
+      "texto": "clique aqui",
+      "url": "https://www.forumdaslocadoras.com.br/c%C3%B3pia-inscri%C3%A7%C3%A3o-1"
+    },
+    {
+      "arquivo": "content/noticias/inscricoes-abertas-para-o-xiv-forum-internacional-do-aluguel-de-veiculos.json",
+      "texto": "http://forum2019.abla.com.br",
+      "url": "https://forum2019.abla.com.br/"
+    },
+    {
+      "arquivo": "content/noticias/inscricoes-abertas-para-o-xiv-forum-internacional-do-aluguel-de-veiculos.json",
+      "texto": "http://forum2019.abla.com.br",
+      "url": "https://forum2019.abla.com.br/"
+    },
+    {
+      "arquivo": "content/noticias/locadoras-precisam-planejar-ja-o-licenciamento-da-frota-para-2022.json",
+      "texto": "www.evora.com.br",
+      "url": "https://www.evora.com.br"
+    },
+    {
+      "arquivo": "content/noticias/locadoras-tem-receita-extra-ao-revender-assistencia-24-horas.json",
+      "texto": "www.multiassistveiculos.com.br",
+      "url": "https://www.multiassistveiculos.com.br"
+    },
+    {
+      "arquivo": "content/noticias/nova-sede-do-sindlocsc-reflete-forca-da-locacao-no-sul.json",
+      "texto": "www.sindlocsc.com.br",
+      "url": "https://www.sindlocsc.com.br"
+    },
+    {
+      "arquivo": "content/noticias/setor-de-locacao-de-veiculos-estara-na-wtm-latin-america.json",
+      "texto": "www.latinamerica.wtm.com",
+      "url": "https://www.latinamerica.wtm.com"
+    },
+    {
+      "arquivo": "content/noticias/setor-de-locacao-entra-em-iniciativa-para-estimular-turismo.json",
+      "texto": "www.visitsp.tur.br",
+      "url": "https://www.visitsp.tur.br"
+    },
+    {
+      "arquivo": "content/noticias/setor-de-locacao-estara-no-conecta-autos-da-olx-brasil.json",
+      "texto": "https://shortest.link/-vx",
+      "url": "https://shortest.link/-vx"
+    },
+    {
+      "arquivo": "content/noticias/walter-longo-e-flavio-tavares-farao-painel-no-xiv-forum-abla.json",
+      "texto": "http://forum2019.abla.com.br/",
+      "url": "https://forum2019.abla.com.br/"
+    },
+    {
+      "arquivo": "content/noticias/xvi-forum-das-locadoras-tera-palestrante-direto-de-portugal.json",
+      "texto": "www.forumdaslocadoras",
+      "url": "https://www.forumdaslocadoras"
+    },
+    {
+      "arquivo": "(não localizado)",
+      "texto": "(texto mantido)",
+      "url": "https://www.inmetro.gov.br/"
+    },
+    {
+      "arquivo": "origem: noticia/situacao/de/emergencia/para/prevencao/e/enfrentamento/a/covid19",
+      "texto": "(texto mantido)",
+      "url": "/wp-content/uploads/2020/03/089-080-ABLA-Covid-19-Ofício-Circular-SC.pdf"
+    },
+    {
+      "arquivo": "origem: noticia/situacao/de/emergencia/para/prevencao/e/enfrentamento/a/covid19",
+      "texto": "(texto mantido)",
+      "url": "/wp-content/uploads/2020/03/ofi´cio-Fe-Come´rcio-orientac¸o~es-coronavi´rus.pdf"
+    }
+  ]
+}

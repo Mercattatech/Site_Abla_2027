@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps<"/perguntas-frequen
   const { slug } = await params;
   const p = perguntaPorSlug(slug);
   if (!p) return {};
-  const texto = respostaTexto(p);
+  const texto = `${p.pergunta} ${respostaTexto(p)}`;
   const titulo = p.pergunta.length > 70 ? `${p.pergunta.slice(0, 67).replace(/\s+\S*$/, "")}…` : p.pergunta;
   return meta({
     titulo,

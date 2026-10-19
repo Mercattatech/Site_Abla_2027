@@ -1,0 +1,49 @@
+{
+  "slug": "consulta-cpf-gera-mais-seguranca-para-a-locacao-dos-veiculos",
+  "title": "‘Consulta CPF’ gera mais segurança para a locação dos veículos",
+  "date": "2024-06-04",
+  "tema": "Tributação",
+  "temaAutomatico": true,
+  "body": [
+    {
+      "type": "p",
+      "text": "A Consulta CPF é uma solução simples: permite que sejam feitas consultas às bases de dados do CPF para verificar se o documento consultado possui alguma restrição junto à Receita Federal do Brasil (RFB). É uma forma de validar informações de clientes e de adicionar inteligência aos negócios, aumentando a proteção contra fraudes ou problemas cadastrais."
+    },
+    {
+      "type": "p",
+      "text": "Na prática, o uso de uma API como a Consulta CPF permite reduzir a inadimplência, melhorar a análise de crédito e a gestão de carteiras, evitar fraudes e prospectar clientes, tudo isso de forma automatizada e com uma base de dados confiável e atualizada."
+    },
+    {
+      "type": "p",
+      "text": "Graças à confiabilidade dos sistemas do Serpro, empresa com 59 anos de tradição em oferecer soluções para governo e sociedade, até mesmo as demandas mais exigentes podem ser atendidas no uso da Consulta CPF. A API suporta até 60 requisições por segundo, ou 3.600 requisições por minuto."
+    },
+    {
+      "type": "p",
+      "text": "As tecnologias na API da Consulta CPF garantem que a integração seja feita com os sistemas de qualquer contratante, devido à flexibilidade de formatos com a qual as informações podem ser trocadas."
+    },
+    {
+      "type": "p",
+      "text": "A base utilizada pela Consulta CPF é a mesma usada pelos órgãos de governo, mantida pelo Serpro e pela RFB. A contratação é feita de forma 100% online, com liberação imediata de uso após a efetivação da opção pela Consulta CPF e com custo unitário de buscas, que diminui conforme se fazem mais buscas."
+    },
+    {
+      "type": "p",
+      "text": "Ainda assim, não importando se você faz menos de mil ou mais de 30 milhões de consultas mensais, os preços da API são competitivos e se adequam ao seu volume de negócios. E tudo sem franquia nem taxa de instalação, já que a Consulta CPF é pay-per-use."
+    },
+    {
+      "type": "p",
+      "text": "O produto também permite realizar a automação de processos vitais no dia a dia de uma locadora, como por exemplo, fazendo verificação de idade; ou preencher automaticamente formulários, reduzindo o tempo de atendimento de clientes. Isso reduz custos de forma significativa para aqueles que contratarem a Consulta."
+    },
+    {
+      "type": "p",
+      "text": "A flexibilidade da Consulta CPF vem do fato de ser uma API, sigla que, em português, significa Interface de Programação de Aplicativos. É uma tecnologia que permite conectar sistemas diferentes sem que um interfira no outro."
+    },
+    {
+      "type": "p",
+      "text": "No caso, a Consulta CPF é uma API REST: permite a troca de dados entre os sistemas utilizando diferentes formatos de informações. Significa dizer que ela pode integrar-se a quase qualquer sistema que o contratante já possua, sem que seja preciso fazer grandes alterações."
+    },
+    {
+      "type": "p",
+      "text": "A Consulta CPF é parte da Plataforma de Inteligência de Negócios do Serpro, uma solução completa de obtenção de informações vitais para empresas de todos os tamanhos. Junto com ela, estão soluções de consulta de CNPJ, Nota Fiscal Eletrônica (NFe) e Certidões Negativas de Débito (CND), entre outras. O Serpro está pronto para fornecer mais informações sobre estes e outros produtos."
+    }
+  ]
+}

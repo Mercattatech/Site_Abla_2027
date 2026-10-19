@@ -11,6 +11,11 @@
     "motivo": "Canonicalização do host (sem www → www)"
   },
   {
+    "from": "/uniabla",
+    "to": "https://uniabla.com.br/",
+    "motivo": "Link antigo usado em notícias para a Uniabla"
+  },
+  {
     "from": "/home",
     "to": "/",
     "motivo": "Conteúdo duplicado da home"
@@ -30,12 +35,14 @@
         "value": "(?<p>\\d+)"
       }
     ],
-    "motivo": "Paginação antiga de notícias"
+    "motivo": "Paginação antiga de notícias",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/Noticias/Noticia",
     "to": "/noticias",
-    "motivo": "Rota antiga de notícias sem página"
+    "motivo": "Rota antiga de notícias sem página",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/Artigos/Artigo",
@@ -47,17 +54,20 @@
         "value": "(?<p>\\d+)"
       }
     ],
-    "motivo": "Paginação antiga de artigos"
+    "motivo": "Paginação antiga de artigos",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/Artigos/Artigo",
     "to": "/artigos",
-    "motivo": "Rota antiga de artigos sem página"
+    "motivo": "Rota antiga de artigos sem página",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/Associacao/PerguntasFrequentes",
     "to": "/perguntas-frequentes",
-    "motivo": "Paginação antiga do FAQ (agora em categorias)"
+    "motivo": "Paginação antiga do FAQ (agora em categorias)",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/Busca/Resultado/buscar",
@@ -69,22 +79,26 @@
         "value": "(?<q>.*)"
       }
     ],
-    "motivo": "Busca antiga"
+    "motivo": "Busca antiga",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/Busca/Resultado/buscar",
     "to": "/busca",
-    "motivo": "Busca antiga sem termo"
+    "motivo": "Busca antiga sem termo",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/MinhaConta/Login",
     "to": "/area-do-associado",
-    "motivo": "Login antigo da Área do Associado"
+    "motivo": "Login antigo da Área do Associado",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/MinhaConta/RecuperacaoSenha/:path*",
     "to": "/area-do-associado#esqueci-senha",
-    "motivo": "Recuperação de senha antiga"
+    "motivo": "Recuperação de senha antiga",
+    "tratadoEm": "proxy.ts"
   },
   {
     "from": "/FaleConosco/Contato/:path*",

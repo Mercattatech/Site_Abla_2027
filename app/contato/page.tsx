@@ -11,7 +11,7 @@ import { Secao } from "@/components/ui/Secao";
 
 export const metadata = meta({
   titulo: "Contato: fale com a ABLA",
-  descricao: "Encontre o canal certo para o seu assunto: associação, assessoria ao associado, serviços, Uniabla, imprensa, governo e parcerias. Telefones, WhatsApp, e-mails e formulário.",
+  descricao: "O canal certo para cada assunto: associação, assessoria, serviços, Uniabla, imprensa, governo e parcerias. Telefones, WhatsApp, e-mails e formulário.",
   caminho: "/contato",
 });
 

@@ -39,11 +39,11 @@ export default function Imprensa() {
       <Secao id="assessoria" titulo="Assessoria de imprensa">
         <ul className="grid gap-6 md:grid-cols-2">
           {CONTATOS.map((c) => (
-            <li key={c.email} className="rounded-xl border border-tinta-200 p-6">
+            <li key={c.email} className="min-w-0 rounded-xl border border-tinta-200 p-6">
               <p className="font-display text-sm font-bold uppercase tracking-[0.12em] text-azul-600">{c.org}</p>
               <h3 className="mt-1 text-2xl font-bold">{c.nome}</h3>
               <ul className="mt-4 grid gap-2">
-                <li className="flex items-center gap-2"><Icone nome="email" className="text-azul-600" /><a href={`mailto:${c.email}`} className="link font-semibold" data-track="contact_click" data-track-params={JSON.stringify({ channel: "email", purpose: "imprensa" })}>{c.email}</a></li>
+                <li className="flex items-center gap-2"><Icone nome="email" className="shrink-0 text-azul-600" /><a href={`mailto:${c.email}`} className="link break-all font-semibold" data-track="contact_click" data-track-params={JSON.stringify({ channel: "email", purpose: "imprensa" })}>{c.email}</a></li>
                 {c.tels.map((t) => <li key={t.t} className="flex items-center gap-2"><Icone nome="telefone" className="text-azul-600" /><a href={`tel:${t.t}`} className="link font-semibold" data-track="contact_click" data-track-params={JSON.stringify({ channel: "phone", purpose: "imprensa" })}>{t.n}</a></li>)}
               </ul>
             </li>

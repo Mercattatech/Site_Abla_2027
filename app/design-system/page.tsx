@@ -184,7 +184,7 @@ export default function DesignSystem() {
               <BotaoLink href="/area-do-associado" variante="secundario" iconeAntes="cadeado">Área do Associado</BotaoLink>
               <BotaoLink href="/beneficios" variante="contorno">Conheça os benefícios</BotaoLink>
               <BotaoLink href="/noticias" variante="link" icone="seta">Ver todas as notícias</BotaoLink>
-              <BotaoLink href="https://www.uniabla.com.br/" variante="contorno">Uniabla</BotaoLink>
+              <BotaoLink href="https://uniabla.com.br/" variante="contorno">Uniabla</BotaoLink>
             </div>
             <div className="flex flex-wrap items-center gap-3">
               <Botao tamanho="sm">Pequeno</Botao>

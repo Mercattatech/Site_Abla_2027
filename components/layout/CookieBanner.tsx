@@ -14,7 +14,9 @@ import { Icone } from "@/components/ui/Icone";
  * - Reabrível pelo rodapé ("Preferências de cookies").
  */
 export function CookieBanner() {
-  const [visivel, setVisivel] = useState(false);
+  // Renderizado no servidor já visível: o banner entra na primeira pintura, em vez de surgir depois
+  // da hidratação (o que atrasava o LCP). Quem já escolheu tem o banner oculto por CSS antes da pintura.
+  const [visivel, setVisivel] = useState(true);
   const [detalhes, setDetalhes] = useState(false);
   const [analiticos, setAnaliticos] = useState(false);
   const [marketing, setMarketing] = useState(false);
@@ -25,6 +27,7 @@ export function CookieBanner() {
     const c = lerConsentimento();
     if (!c) setVisivel(true);
     else {
+      setVisivel(false);
       setAnaliticos(c.analiticos);
       setMarketing(c.marketing);
     }
@@ -34,6 +37,7 @@ export function CookieBanner() {
       setMarketing(atual?.marketing ?? false);
       setDetalhes(true);
       setVisivel(true);
+      delete document.documentElement.dataset.consentimento;
       requestAnimationFrame(() => ref.current?.focus());
     };
     window.addEventListener(EVENTO_ABRIR_PREFERENCIAS, abrir);
@@ -42,6 +46,7 @@ export function CookieBanner() {
 
   function decidir(a: boolean, m: boolean) {
     salvarConsentimento(a, m);
+    document.documentElement.dataset.consentimento = "1";
     track("cookie_consent", { analytics: a ? "granted" : "denied", marketing: m ? "granted" : "denied" });
     setVisivel(false);
   }
@@ -53,6 +58,7 @@ export function CookieBanner() {
       tabIndex={-1}
       role="region"
       aria-labelledby={titulo}
+      data-banner-cookies
       className="fixed inset-x-0 bottom-0 z-[60] border-t-4 border-sol-500 bg-white shadow-elevado focus:outline-none"
     >
       <div className="container-site max-h-[80vh] overflow-y-auto py-5">

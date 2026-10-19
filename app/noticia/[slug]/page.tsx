@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { jsonLdArtigo, meta } from "@/lib/seo";
-import { noticia, noticias, resumo, tempoDeLeitura } from "@/lib/conteudo";
+import { metaNoticia, noticia, noticias, resumo, tempoDeLeitura } from "@/lib/conteudo";
 import { dataPorExtenso, site } from "@/lib/site";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { Compartilhar } from "@/components/conteudo/Compartilhar";
@@ -20,7 +20,8 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/noticia/[slug]">) {
   const n = noticia((await params).slug);
   if (!n) return {};
-  return meta({ titulo: n.title, descricao: resumo(n.body, 155), caminho: `/noticia/${n.slug}`, imagem: n.image?.src, tipo: "article" });
+  const m = metaNoticia(n);
+  return meta({ titulo: m.titulo, descricao: m.descricao, caminho: `/noticia/${n.slug}`, imagem: n.image?.src, tipo: "article" });
 }
 
 export default async function Noticia({ params }: PageProps<"/noticia/[slug]">) {

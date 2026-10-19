@@ -11,7 +11,9 @@ type MetaArgs = {
 };
 
 /** Metadata padrão por página: title único, description, canonical e Open Graph. */
-export function meta({ titulo, descricao, caminho, imagem, tipo = "website", semIndexar }: MetaArgs): Metadata {
+export function meta({ titulo, descricao: original, caminho, imagem, tipo = "website", semIndexar }: MetaArgs): Metadata {
+  // Buscadores exibem ~155–160 caracteres; corta em palavra inteira.
+  const descricao = original.length > 160 ? `${original.slice(0, 157).replace(/\s+\S*$/, "").replace(/[,;:.]$/, "")}…` : original;
   return {
     title: titulo,
     description: descricao,

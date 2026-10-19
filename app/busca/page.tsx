@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { meta } from "@/lib/seo";
-import { indiceBusca } from "@/lib/busca";
 import { CabecalhoPagina } from "@/components/layout/CabecalhoPagina";
 import { Buscador } from "./Buscador";
 
@@ -15,14 +14,13 @@ export const metadata = meta({
 const SUGESTOES = ["multas", "IPVA", "filiação provisória", "EXPO ABLA", "CNH estrangeira", "reforma tributária"];
 
 export default function Busca() {
-  const indice = indiceBusca();
   return (
     <>
       <CabecalhoPagina tom="claro" migalhas={[{ nome: "Busca", href: "/busca" }]} titulo="Buscar no site" />
       <div className="secao">
         <div className="container-site max-w-4xl">
           <Suspense fallback={<p>Carregando a busca…</p>}>
-            <Buscador indice={indice} />
+            <Buscador />
           </Suspense>
           <div className="mt-12">
             <h2 className="text-lg font-bold">Buscas comuns</h2>

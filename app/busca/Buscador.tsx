@@ -35,7 +35,11 @@ function casa(texto: string, palavra: string) {
   return texto.includes(r) || (SINONIMOS[palavra] ?? []).some((s) => texto.includes(s));
 }
 
-export function Buscador({ indice }: { indice: ResultadoBusca[] }) {
+export function Buscador() {
+  const [indice, setIndice] = useState<ResultadoBusca[] | null>(null);
+  useEffect(() => {
+    fetch("/busca-indice.json").then((r) => r.json()).then(setIndice).catch(() => setIndice([]));
+  }, []);
   const params = useSearchParams();
   const router = useRouter();
   const q = params.get("q") ?? "";
@@ -43,7 +47,7 @@ export function Buscador({ indice }: { indice: ResultadoBusca[] }) {
   const [tipo, setTipo] = useState<string>("todos");
   useEffect(() => setTermo(q), [q]);
 
-  const normalizado = useMemo(() => indice.map((r) => ({ r, t: normalizar(r.texto), ti: normalizar(r.titulo) })), [indice]);
+  const normalizado = useMemo(() => (indice ?? []).map((r) => ({ r, t: normalizar(r.texto), ti: normalizar(r.titulo) })), [indice]);
 
   const resultados = useMemo(() => {
     const palavras = normalizar(q).split(/\s+/).filter((p) => p.length > 1);
@@ -56,8 +60,8 @@ export function Buscador({ indice }: { indice: ResultadoBusca[] }) {
   }, [q, normalizado]);
 
   useEffect(() => {
-    if (q) track("search", { search_term: q, results_count: resultados.length, search_scope: "global" });
-  }, [q, resultados.length]);
+    if (q && indice) track("search", { search_term: q, results_count: resultados.length, search_scope: "global" });
+  }, [q, resultados.length, indice]);
 
   const visiveis = tipo === "todos" ? resultados : resultados.filter((r) => r.tipo === tipo);
   const contagem = (t: string) => resultados.filter((r) => r.tipo === t).length;
@@ -88,7 +92,8 @@ export function Buscador({ indice }: { indice: ResultadoBusca[] }) {
         </button>
       </form>
 
-      {q && (
+      {q && !indice && <p role="status" className="mt-6 text-tinta-600">Buscando…</p>}
+      {q && indice && (
         <>
           <p aria-live="polite" className="mt-6 text-lg">
             <strong>{resultados.length}</strong> {resultados.length === 1 ? "resultado" : "resultados"} para “{q}”

@@ -19,7 +19,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/artigo/[slug]">) {
   const a = artigo((await params).slug);
   if (!a) return {};
-  return meta({ titulo: `${a.title} – ${a.author.name}`, descricao: resumo(a.body, 155), caminho: `/artigo/${a.slug}`, imagem: a.image?.src, tipo: "article" });
+  return meta({ titulo: `${a.title} – ${a.author.name}`, descricao: `Artigo de ${a.author.name}: ${resumo(a.body, 125)}`, caminho: `/artigo/${a.slug}`, imagem: a.image?.src, tipo: "article" });
 }
 
 export default async function Artigo({ params }: PageProps<"/artigo/[slug]">) {

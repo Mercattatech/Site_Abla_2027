@@ -47,7 +47,7 @@
         { "rotulo": "Vídeos", "href": "/videos", "descricao": "Fala, Associado!, institucional e eventos" }
       ]
     },
-    { "rotulo": "Uniabla", "href": "https://www.uniabla.com.br/", "externo": true },
+    { "rotulo": "Uniabla", "href": "https://uniabla.com.br/", "externo": true },
     {
       "rotulo": "Contato",
       "href": "/contato",
@@ -87,7 +87,7 @@
       { "rotulo": "Imprensa", "href": "/imprensa" },
       { "rotulo": "Seja parceiro", "href": "/seja-parceiro" },
       { "rotulo": "Área do Associado", "href": "/area-do-associado" },
-      { "rotulo": "Uniabla", "href": "https://www.uniabla.com.br/", "externo": true }
+      { "rotulo": "Uniabla", "href": "https://uniabla.com.br/", "externo": true }
     ],
     "legal": [
       { "rotulo": "Política de privacidade e cookies", "href": "/politica-de-privacidade" },

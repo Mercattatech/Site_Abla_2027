@@ -98,6 +98,20 @@ export function resumo(body: Bloco[], max = 180) {
   return corte.slice(0, corte.lastIndexOf(" ")).replace(/[,;:.\s]+$/, "") + "…";
 }
 
+/** Title/description únicos: notícias homônimas ou com o mesmo início ganham a data. */
+export function metaNoticia(n: Noticia) {
+  const [a, m, d] = n.date.split("-");
+  const data = `${d}/${m}/${a}`;
+  const outras = noticias().filter((x) => x.slug !== n.slug);
+  const tituloRepetido = outras.some((x) => x.title.trim() === n.title.trim());
+  const base = resumo(n.body, 130);
+  const descRepetida = outras.some((x) => resumo(x.body, 130) === base);
+  return {
+    titulo: tituloRepetido ? `${n.title.trim()} (${data})` : n.title,
+    descricao: tituloRepetido || descRepetida ? `${base} Publicada em ${data}.` : resumo(n.body, 155),
+  };
+}
+
 export function tempoDeLeitura(body: Bloco[]) {
   const palavras = body
     .map((b) => ("text" in b ? b.text : b.items.join(" ")))

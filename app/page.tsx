@@ -20,7 +20,7 @@ export const metadata = {
   ...meta({
     titulo: "ABLA – Associação Brasileira das Locadoras de Automóveis",
     descricao:
-      "Desde 1977, a ABLA representa as locadoras de veículos de todo o Brasil: defesa do setor, condições especiais com montadoras, bancos e seguradoras, e assessoria jurídica, fiscal e operacional.",
+      "Desde 1977, a ABLA representa as locadoras de veículos do Brasil: defesa do setor, condições especiais com montadoras e bancos e assessoria jurídica e fiscal.",
     caminho: "/",
   }),
   title: { absolute: "ABLA – Associação Brasileira das Locadoras de Automóveis" },

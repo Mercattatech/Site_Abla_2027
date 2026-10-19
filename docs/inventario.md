@@ -78,7 +78,7 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 
 ### Técnico
 - [x] Google Tag Manager GTM-NXPG59J
-- [ ] Todas as URLs atuais preservadas ou com redirect 301
+- [x] Todas as URLs atuais preservadas ou com redirect 301
 
 ### Levantado na Fase 01 (19/10/2026)
 Coletado do site em produção (HTML bruto + imagens dos banners). Itens que antes estavam como "A levantar".
