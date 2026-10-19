@@ -72,7 +72,7 @@ for (const rota of rotas) {
     }
     resultado.push({ rota, largura: w, status, ...info, violacoes });
     const prob = [
-      status >= 400 && `HTTP ${status}`,
+      status >= 400 && !rota.includes("nao-existe") && `HTTP ${status}`,
       info.h1.length !== 1 && `H1=${info.h1.length}`,
       !info.descricao && "sem description",
       info.overflow > 0 && `overflow ${info.overflow}px (${info.largos.join(", ")})`,
@@ -85,5 +85,5 @@ for (const rota of rotas) {
 }
 await browser.close();
 fs.writeFileSync(path.join(SAIDA, "auditoria.json"), JSON.stringify(resultado, null, 2));
-const falhas = resultado.filter((r) => r.violacoes.length || r.overflow > 0 || r.h1.length !== 1 || (r.status ?? 0) >= 400);
+const falhas = resultado.filter((r) => r.violacoes.length || r.overflow > 0 || r.h1.length !== 1 || (r.status ?? 0) >= 400 && !r.rota.includes("nao-existe"));
 console.log(`\n${resultado.length} verificações, ${falhas.length} com problema. Detalhes em qa-output/auditoria.json`);

@@ -1,5 +1,7 @@
 "use client";
 
+import { Suspense } from "react";
+import { useSearchParams } from "next/navigation";
 import contato from "@/content/contato.json";
 import { track } from "@/lib/analytics";
 import { validarContato } from "@/lib/validacao";
@@ -12,7 +14,23 @@ const ROTULOS: Record<string, string> = {
 };
 
 /** Formulário do "Fale com a ABLA". Mantém os campos do formulário atual (nome, e-mail, telefone, empresa, mensagem) + assunto e consentimento. */
-export function FormContato({ assuntoInicial = "" }: { assuntoInicial?: string }) {
+/** Lê ?assunto= da URL para pré-selecionar o assunto (links do site como /contato?assunto=associacao). */
+function ComAssuntoDaUrl() {
+  const p = useSearchParams();
+  const a = p.get("assunto") ?? "";
+  return <Formulario assuntoInicial={contato.assuntos.some((x) => x.id === a) ? a : ""} />;
+}
+
+export function FormContato({ assuntoInicial }: { assuntoInicial?: string }) {
+  if (assuntoInicial !== undefined) return <Formulario assuntoInicial={assuntoInicial} />;
+  return (
+    <Suspense fallback={<Formulario assuntoInicial="" />}>
+      <ComAssuntoDaUrl />
+    </Suspense>
+  );
+}
+
+function Formulario({ assuntoInicial }: { assuntoInicial: string }) {
   const { estado, erros, mensagemServidor, resumoRef, onSubmit } = useEnvio("/api/contato", validarContato, (d) =>
     track("generate_lead", { form_id: "contato", subject: d.assunto }),
   );
@@ -55,6 +73,7 @@ export function FormContato({ assuntoInicial = "" }: { assuntoInicial?: string }
         id="assunto"
         rotulo="Assunto"
         obrigatorio
+        key={assuntoInicial}
         defaultValue={assuntoInicial}
         ajuda="Sua mensagem vai direto para a equipe responsável."
         opcoes={contato.assuntos.map((a) => ({ valor: a.id, rotulo: a.titulo }))}

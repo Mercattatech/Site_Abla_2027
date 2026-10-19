@@ -23,7 +23,7 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 - [x] Notícias (/noticias e /destaques)
 - [x] Benefícios (/beneficios)
 - [x] Uniabla (externo: uniabla.com.br)
-- [ ] Contato (/contato)
+- [x] Contato (/contato)
 
 ### Home
 - [x] Carrossel com 4 banners (2 para Contato, 1 para Associe-se, 1 para WhatsApp 11 99201-1110)
@@ -100,11 +100,11 @@ Coletado do site em produção (HTML bruto + imagens dos banners). Itens que ant
 - [x] **Código de Conduta** (/codigo-de-conduta): **a página está vazia** (só o título). Não há texto nem PDF. `[PENDENTE CLIENTE]` enviar o documento.
 
 #### Contato — formulário e canais
-- [ ] Formulário (`POST /FaleConosco/Contato/enviar`): Nome (máx. 50), E-mail (máx. 100), Telefone, "Empresa" (o campo técnico se chama `assunto`, mas o placeholder diz Empresa), Mensagem. Só placeholders, sem `<label>`, sem marcação de obrigatório, **sem consentimento LGPD**. Usa Google reCAPTCHA.
-- [ ] Imprensa ABLA: Olivo Pucci — olivo@abla.com.br — (11) 5087-4100 / (11) 97179-7674
-- [ ] Imprensa agência EMFOCO Comunicação: Aurea de Andrade Figueira — aurea@agenciaemfoco.com.br — (11) 3819-3031 / (11) 98579-2035
-- [ ] WhatsApp (11) 93429-7652 exibido em /contato
-- [ ] Horários de atendimento: não publicados
+- [x] Formulário (`POST /FaleConosco/Contato/enviar`): Nome (máx. 50), E-mail (máx. 100), Telefone, "Empresa" (o campo técnico se chama `assunto`, mas o placeholder diz Empresa), Mensagem. Só placeholders, sem `<label>`, sem marcação de obrigatório, **sem consentimento LGPD**. Usa Google reCAPTCHA.
+- [x] Imprensa ABLA: Olivo Pucci — olivo@abla.com.br — (11) 5087-4100 / (11) 97179-7674
+- [x] Imprensa agência EMFOCO Comunicação: Aurea de Andrade Figueira — aurea@agenciaemfoco.com.br — (11) 3819-3031 / (11) 98579-2035
+- [x] WhatsApp (11) 93429-7652 exibido em /contato
+- [x] Horários de atendimento: não publicados *(nada a migrar; campo previsto na central de contato quando o cliente informar: [PENDENTE CLIENTE])*
 
 #### Home — seções Eventos, Fala, Associado! e Institucional
 As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via editor, em tamanho pequeno (249px), o que explica a impressão de "vazias" no diagnóstico.
@@ -120,12 +120,12 @@ As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via edi
 - [x] **Detalhe de evento (/evento/{id})**: no desktop a página fica praticamente vazia. No mobile redireciona para o Associatec EventosPro **com o slug de outra entidade ("abravet")**, provável bug.
 
 ### Descobertos na Fase 01 (não constavam no inventário)
-- [ ] **Busca** no topo (`/Busca/Resultado/buscar?valorBusca=`): procura só em Notícias e **não funciona** (teste "ipva" = 0 resultados, embora exista a notícia "Entendimentos sobre o IPVA").
-- [ ] **Login da Área do Associado** (/area-do-associado → `/MinhaConta/Login`): campos CNPJ + Senha, link "Esqueci minha senha" (modal `/MinhaConta/RecuperacaoSenha/modal-recuperar-senha`), integra com `sistema.abla.com.br` (cookie de login externo). Cadastro de novo associado via `app.associatec.com.br/AreaAssociados/abla?returnUrl=…CadastroAssociadoPJ?idTipoAssociado=1314`.
+- [x] **Busca** no topo (`/Busca/Resultado/buscar?valorBusca=`): procura só em Notícias e **não funciona** (teste "ipva" = 0 resultados, embora exista a notícia "Entendimentos sobre o IPVA").
+- [x] **Login da Área do Associado** (/area-do-associado → `/MinhaConta/Login`): campos CNPJ + Senha, link "Esqueci minha senha" (modal `/MinhaConta/RecuperacaoSenha/modal-recuperar-senha`), integra com `sistema.abla.com.br` (cookie de login externo). Cadastro de novo associado via `app.associatec.com.br/AreaAssociados/abla?returnUrl=…CadastroAssociadoPJ?idTipoAssociado=1314`.
 - [x] **Newsletter**: campos Nome + E-mail (`POST /Mailings/Mailing/enviar`, via AJAX). Sem consentimento LGPD.
 - [x] **Google Analytics 4 G-4V2ZLN2W6S** via gtag direto, em paralelo ao GTM.
 - [x] **Popup na home** (`#modalPopupHome`, abre automaticamente): mecanismo ativo, sem conteúdo no momento do levantamento.
-- [ ] **Barra lateral das páginas internas**: linkme.bio + banner PriceFleet + banner Uniabla/WhatsApp (11) 93429-7652.
+- [x] **Barra lateral das páginas internas**: linkme.bio + banner PriceFleet + banner Uniabla/WhatsApp (11) 93429-7652.
 - [x] **Âncoras em /beneficios**: #descontos, #bancos, #seguros, #servicos, #negocios (devem ser preservadas).
 - [x] **Anuário Brasileiro do Setor de Locação (Anuário ABLA)**: citado nas FAQs #271/#272 e em artigos como a principal fonte de dados do setor (edição 2026: faturamento de R$ 61,7 bi em 2025; investimento de R$ 79 bi em compra de veículos). **Não está hospedado no site.** `[PENDENTE CLIENTE]` arquivo PDF e autorização para publicar.
 - [x] **Serviços para locadoras: Biometria facial, Checklist e Serasa**: aparecem só dentro da imagem do banner 4 do carrossel (→ WhatsApp 99201-1110) e no banner Serasa ("não há franquia mínima; pague só o que consultar; consulta-teste" → WhatsApp 91608-1013). **Não estão na página de Benefícios.**

@@ -11,7 +11,7 @@ Atualize este arquivo ao fim de cada fase. Leia-o antes de começar qualquer fas
 | 04 | Quem Somos | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 05 | Setor, Benefícios e Associe-se | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 06 | Notícias, Artigos e Eventos | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
-| 07 | Contato e Área do Associado | ⬜ Não iniciada | | |
+| 07 | Contato e Área do Associado | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 08 | Revisão final | ⬜ Não iniciada | | |
 
 Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · ✅ Aprovada
@@ -210,6 +210,31 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
 - Pendências:
   - Migração das ~250 notícias e ~70 artigos restantes (o script de migração usado está descrito no relatório final).
   - Detalhes dos eventos do Associatec (local, horário, valores).
+
+### Fase 07 — Contato e Área do Associado (19/10/2026)
+- O que foi feito:
+  - **/contato:**
+    - Central por assunto, com 8 assuntos e todos os canais rotulados (telefones de SP, Brasília e 0800, 3 WhatsApps com finalidade, e-mails). Cada assunto tem atalho para o formulário já com o assunto escolhido (`?assunto=`).
+    - Formulário com os campos do atual (nome, e-mail, telefone, empresa, mensagem), mais assunto, consentimento LGPD e mensagens de sucesso e erro.
+    - Redes sociais e as duas sedes com mapa sob demanda.
+  - **/area-do-associado:** entrada com botão para o sistema de associados (https://sistema.abla.com.br/AreaAssociados, com aviso de nova aba), "o que tem lá dentro" (a partir das FAQs #244/#247/#249 e de "atualização de cadastro via site"), atalhos (benefícios, assessoria, 0800, Perguntas & Respostas, Uniabla, PriceFleet), "Esqueci minha senha" com o texto real do botão do sistema e "Ainda não é associado?".
+  - **/imprensa (nova):** contatos ABLA e EMFOCO, números do setor, porta-vozes (presidente e vice), logotipo para download e notícias recentes.
+  - **/seja-parceiro (nova):** oportunidade em números, formas de parceria, parceiros atuais e formulário "Quero ser parceiro".
+  - **/busca (nova):** busca global em páginas, notícias, artigos, FAQ e eventos, com filtro por tipo, radical das palavras, sinônimos do setor (CNH ↔ habilitação, multa ↔ infração) e eventos `search` / `search_result_click`.
+  - **404:** busca e 6 atalhos.
+  - **/politica-de-privacidade e /acessibilidade (novas):** a política descreve com precisão o funcionamento técnico do site; o texto jurídico final está `[PENDENTE CLIENTE]`.
+  - O botão flutuante de contato já estava em todas as páginas desde a fase 02. Ele é ocultado em /contato, onde seria redundante.
+- Verificação:
+  - 20 verificações sem problema, depois de corrigir um overflow de e-mail longo e o contraste do "404".
+  - Teste funcional `qa/formularios.mjs`, com 11 checagens aprovadas: assunto pela URL, resumo de erros com foco, sucesso, generate_lead, newsletter bloqueando sem consentimento, parceiro e 4 buscas.
+  - Um receptor de webhook de teste recebeu os 3 envios com o destino certo por assunto (imprensa → olivo@abla.com.br) e o consentimento registrado.
+  - Sem webhook, a API de produção responde 503 com canal alternativo, de propósito, para não simular envio.
+- Integrações Associatec: cadastro (link atual mantido) e login (sistema.abla.com.br) verificados em navegador real; ambos abrem a tela de login da plataforma. O SSO direto do site para a plataforma continua `[PENDENTE TÉCNICO]`.
+- Pendências:
+  - Destino real dos formulários (SMTP/CRM) e ferramenta de newsletter.
+  - Texto jurídico da política, CNPJ e encarregado (DPO).
+  - Horários de atendimento.
+  - E-mail de parcerias.
 
 <!-- ### Fase XX
 - O que foi feito:
