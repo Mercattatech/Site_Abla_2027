@@ -1,0 +1,74 @@
+{
+  "nome": "ABLA",
+  "nomeCompleto": "Associação Brasileira das Locadoras de Automóveis",
+  "url": "https://www.abla.com.br",
+  "fundacao": "1977-03-30",
+  "descricao": "Desde 1977, a voz das locadoras de veículos no Brasil: representação, economia e conhecimento para locadoras de todos os portes.",
+  "cnpj": null,
+  "gtmId": "GTM-NXPG59J",
+  "ga4Id": "G-4V2ZLN2W6S",
+  "redes": [
+    { "rede": "Instagram", "url": "https://www.instagram.com/ablabrasil/", "usuario": "@ablabrasil" },
+    { "rede": "LinkedIn", "url": "https://www.linkedin.com/company/abla---associa%C3%A7%C3%A3o-brasileira-das-locadoras-de-autom%C3%B3veis/", "usuario": "ABLA" },
+    { "rede": "Facebook", "url": "https://www.facebook.com/ablabrasil/", "usuario": "ablabrasil" },
+    { "rede": "X", "url": "https://twitter.com/Abla_br", "usuario": "@Abla_br" }
+  ],
+  "todosOsLinks": "https://linkme.bio/ablabrasil",
+  "unidades": [
+    {
+      "id": "sp",
+      "nome": "ABLA São Paulo",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "predio": "Condomínio Central Park",
+      "endereco": "Rua Estela, 515, Bloco A, 5º andar",
+      "bairro": "Vila Mariana",
+      "cep": "04011-904",
+      "telefones": [
+        { "numero": "(11) 5087-4100", "tel": "+551150874100", "rotulo": "Telefone" },
+        { "numero": "0800 777 4200", "tel": "08007774200", "rotulo": "Ligação gratuita para quem está fora de São Paulo" }
+      ],
+      "email": "abla@abla.com.br",
+      "funcao": "Reúne equipe de apoio e prestadores de serviços para auxiliar, em abrangência nacional, as associadas em questões relacionadas com administração, gestão financeira, gestão comercial, operações, comunicação e marketing. Em São Paulo ficam concentradas as soluções das questões administrativas, comerciais, financeiras e operacionais da ABLA.",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Estela+515+Vila+Mariana+S%C3%A3o+Paulo+SP+04011-904"
+    },
+    {
+      "id": "bsb",
+      "nome": "ABLA Brasília",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "predio": "Edifício CNT",
+      "endereco": "SAUS Quadra 1, Bloco J, 5º andar, Sala 511",
+      "bairro": "Asa Sul",
+      "cep": "70070-010",
+      "telefones": [{ "numero": "(61) 3225-6728", "tel": "+556132256728", "rotulo": "Telefone" }],
+      "email": "adm.bsb@abla.com.br",
+      "funcao": "Em Brasília é feito o acompanhamento das normas legislativas e dos projetos de lei relacionados à atividade, assim como o acompanhamento das questões jurídicas que envolvem o aluguel de carros. A equipe de apoio atende e auxilia os diretores regionais da ABLA e também presta apoio para a realização dos cursos da UNIABLA.",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=Edif%C3%ADcio+CNT+SAUS+Quadra+1+Bloco+J+Bras%C3%ADlia+DF+70070-010"
+    },
+    {
+      "id": "bh",
+      "nome": "ABLA Belo Horizonte",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "predio": "Centro Comercial Vivaldi",
+      "endereco": "Avenida Bias Fortes, 349, Sala 302",
+      "bairro": null,
+      "cep": "30170-010",
+      "telefones": [],
+      "email": null,
+      "funcao": "Em Belo Horizonte são desenvolvidas ferramentas tecnológicas com foco em gerar informações para a gestão e tomadas de decisões. O objetivo é proporcionar apoio para que a ABLA e as locadoras associadas possam vir a lidar com velocidade cada vez maior diante dos avanços do mercado.",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=Avenida+Bias+Fortes+349+Belo+Horizonte+MG+30170-010",
+      "pendente": "[PENDENTE CLIENTE] telefone e e-mail da unidade, se houver atendimento ao público"
+    }
+  ],
+  "links": {
+    "cadastroAssociatec": "https://app.associatec.com.br/AreaAssociados/abla?returnUrl=https://app.associatec.com.br/AreaAssociados/MinhaConta/CadastroAssociadoPJ?idTipoAssociado=1314",
+    "loginAssociatec": "https://sistema.abla.com.br/AreaAssociados",
+    "uniabla": "https://www.uniabla.com.br/",
+    "uniablaSestSenat": "https://uniabla.com.br/cursos-sest-senat",
+    "pricefleet": "https://abla.pricefleet.com.br/",
+    "sebrae": "https://www.sebrae.com.br/sites/PortalSebrae",
+    "expoAbla": "https://www.expoabla.com/"
+  }
+}

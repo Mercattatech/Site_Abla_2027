@@ -6,7 +6,7 @@ Atualize este arquivo ao fim de cada fase. Leia-o antes de começar qualquer fas
 | Fase | Arquivo | Status | Aprovado por | Data |
 |---|---|---|---|---|
 | 01 | Estratégia e sitemap | ✅ Aprovada | Revisão humana (chat) | 19/10/2026 |
-| 02 | Design system | ⬜ Não iniciada | | |
+| 02 | Design system | ✅ Concluída (execução contínua autorizada) | Execução contínua pedida pelo usuário em 19/10/2026 | 19/10/2026 |
 | 03 | Home | ⬜ Não iniciada | | |
 | 04 | Quem Somos | ⬜ Não iniciada | | |
 | 05 | Setor, Benefícios e Associe-se | ⬜ Não iniciada | | |
@@ -29,6 +29,15 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
 - 19/10/2026 — Popup automático da home vira barra de aviso dispensável; barra lateral vira blocos contextuais — mesma função, sem bloquear a tela.
 - 19/10/2026 — GA4 (G-4V2ZLN2W6S) passa a disparar só via GTM, com Consent Mode v2 — elimina a contagem dupla e atende à LGPD.
 - 19/10/2026 — Central de contato organizada por assunto; nenhum WhatsApp sem rótulo; rebrand.ly/WhatsPaula substituído por wa.me direto — resolve o diagnóstico 4.
+- 19/10/2026 — Usuário autorizou executar as fases 02 a 08 em sequência, sem parar para revisão, com commit ao fim de cada fase. As fases ficam como "Concluída (execução contínua)"; a aprovação humana fica para a revisão final.
+- 19/10/2026 — Next.js 16 + Tailwind 4 (em vez de Next 15 + Tailwind 3): as versões anteriores tinham vulnerabilidades conhecidas sem correção (postcss/braces); com as atuais o `npm audit` fica zerado. Tokens via `@theme` no CSS, o equivalente do `tailwind.config` no Tailwind 4.
+- 19/10/2026 — Cores medidas nos pixels dos materiais atuais: Azul ABLA #003566 e Amarelo ABLA #FFC300. O amarelo é usado só como fundo (botão primário com texto azul-900, 10,8:1), nunca como texto sobre branco (1,6:1).
+- 19/10/2026 — Tipografia Montserrat + Open Sans (as famílias dos banners atuais), auto-hospedadas via next/font (sem requisição ao Google no navegador).
+- 19/10/2026 — Header em duas camadas no desktop (≥1280px): barra utilitária (0800, busca, Área do Associado) + barra principal (logo, menu, "Quero ser associado"). Numa linha só, não cabia a 1280px (a auditoria acusou overflow de 24px).
+- 19/10/2026 — GTM carregado somente após o consentimento de cookies de medição (Consent Mode v2, padrão "negado"). O GA4 G-4V2ZLN2W6S passa a vir pelo GTM (antes era carregado duas vezes).
+- 19/10/2026 — Vídeos do YouTube com fachada: só carregam (youtube-nocookie) após o clique. Melhora performance e privacidade.
+- 19/10/2026 — Formulários enviam para webhooks configuráveis (FORMS_WEBHOOK_URL, NEWSLETTER_WEBHOOK_URL). Sem destino configurado, a API de produção devolve erro com canal alternativo, nunca um falso "enviado".
+- 19/10/2026 — Área do Associado aponta para https://sistema.abla.com.br/AreaAssociados (login "Login, CPF ou CNPJ" + senha + "Esqueceu a senha?", verificado em navegador). O link de cadastro atual do Associatec foi mantido e funciona em navegador (no curl sem cookies cai em "sem-organizacao").
 
 ## Pendências do cliente `[PENDENTE CLIENTE]`
 - [ ] Códigos de cor oficiais e logo em vetor (SVG)
@@ -66,7 +75,34 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
 - Pendências: ver listas acima.
 - Revisão (19/10/2026): aprovadas a mudança de Perguntas Frequentes para Contato, a saída das redes sociais do header e os rótulos "Como atuamos" e "Propósito, valores e qualidade". As pendências do cliente ficam para depois. Elas não bloqueiam a fase 02 e seguem marcadas como `[PENDENTE CLIENTE]` nas fases seguintes.
 
-<!-- ### Fase XX — título
+### Fase 02 — Design system e setup (19/10/2026)
+- O que foi feito:
+  - Projeto Next.js 16 + TypeScript + Tailwind 4, com viewport de zoom liberado, fontes, metadados padrão, headers de segurança e GTM com consentimento.
+  - Tokens: paleta azul/sol/tinta/feedback, tipografia, espaçamento, raios, sombras e breakpoints.
+  - Componentes: Header com mega-menu e gaveta mobile, Botões, Cards (notícia, artigo, benefício, evento, parceiro), Contador, Seção, Depoimento em vídeo, FAQ, Formulário (campos, consentimento LGPD, alertas, resumo de erros), Breadcrumb, Banner de cookies, Botão flutuante de contato, Rodapé completo e Barra de aviso.
+  - Página /design-system (noindex) com tokens, tabela de contraste calculada e todos os estados.
+- Migração de conteúdo feita nesta fase (base para as seguintes):
+  - 10 notícias e 6 artigos reais em `content/`, com imagens otimizadas de 16 MB para 1,8 MB.
+  - 50 FAQs com resposta completa (`content/faq.json` na fase 04).
+  - Eventos (`content/eventos.json`), vídeos (`content/videos.json`) e ofertas transcritas dos banners (`content/parceiros.json`).
+- Verificação (servidor de produção):
+  - `qa/auditar.mjs`: 0 violações axe (WCAG 2.2 AA + boas práticas) a 360 e 1280px, sem overflow horizontal em 360/768/1280/1440.
+  - `qa/teclado.mjs`: skip link é o primeiro foco e funciona; 129 paradas de Tab no /design-system, todas com foco visível; mega-menu abre com Enter e fecha com Esc devolvendo o foco; menu mobile é diálogo com foco preso.
+  - Contraste: 18 pares em uso, todos ≥ 4,5:1 (texto) ou ≥ 3:1 (interface).
+  - `tsc` e `next build` sem erros; `npm audit` com 0 vulnerabilidades.
+- Correções feitas durante a fase:
+  - Header estourava a 360px e a 1280px → criada a barra utilitária.
+  - Botões de submenu com alvo de 19px → `shrink-0`.
+  - Ano no card de evento encerrado com contraste 4,0:1 → sem opacidade.
+  - Landmarks duplicados (newsletter, breadcrumb de exemplo) e tabela rolável sem foco → corrigidos.
+- Descobertas que alteram a fase 01:
+  - A FAQ #248 não está vazia: é "Há desconto no seguro?" (categoria Associação). Só a #285 é duplicada (da #277).
+  - O banner do C-Move MG divulgava um evento de agosto de 2024, já encerrado.
+  - A imagem de duas notícias da home atual só se associa pela ordem no HTML (o script corrigiu um deslocamento).
+- Arquivos: `app/`, `components/`, `lib/`, `content/`, `public/`, `qa/`, `next.config.ts`, `package.json`, `README.md`.
+- Pendências: códigos de cor oficiais e logo SVG (o logo PNG atual foi recortado e usado como provisório).
+
+<!-- ### Fase XX
 - O que foi feito:
 - Arquivos criados/alterados:
 - Pendências:

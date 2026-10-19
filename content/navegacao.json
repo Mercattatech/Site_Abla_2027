@@ -1,0 +1,98 @@
+{
+  "principal": [
+    {
+      "rotulo": "Quem Somos",
+      "href": "/quem-somos",
+      "resumo": "Desde 1977, a voz das locadoras de veículos no Brasil.",
+      "filhos": [
+        { "rotulo": "Nossa história", "href": "/historias", "descricao": "De 1956 à fundação da ABLA, em 1977" },
+        { "rotulo": "Como atuamos", "href": "/modernizacao", "descricao": "Abrangência, qualificação, governança" },
+        { "rotulo": "Propósito, valores e qualidade", "href": "/grandes-principios", "descricao": "Valores, visão e política ISO 9001" },
+        { "rotulo": "Diretoria", "href": "/diretoria", "descricao": "Conselhos e diretores regionais 2024–2026" },
+        { "rotulo": "Onde estamos", "href": "/onde-estamos", "descricao": "São Paulo, Brasília e Belo Horizonte" },
+        { "rotulo": "Código de conduta", "href": "/codigo-de-conduta", "descricao": "Ética e concorrência leal no setor" }
+      ]
+    },
+    {
+      "rotulo": "Setor de Locação",
+      "href": "/setor-de-locacao",
+      "resumo": "Números, tendências e caminhos para empreender.",
+      "filhos": [
+        { "rotulo": "Panorama e números", "href": "/setor-de-locacao", "descricao": "Frota, locadoras e cultura da locação" },
+        { "rotulo": "Como abrir uma locadora", "href": "/como-abrir-uma-locadora", "descricao": "Guia para quem vai empreender" },
+        { "rotulo": "Anuário ABLA", "href": "/anuario", "descricao": "A principal fonte de dados do setor" }
+      ]
+    },
+    {
+      "rotulo": "Benefícios",
+      "href": "/beneficios",
+      "resumo": "Economia e suporte para a sua locadora.",
+      "filhos": [
+        { "rotulo": "Montadoras", "href": "/beneficios#descontos", "descricao": "Condições exclusivas na compra de veículos" },
+        { "rotulo": "Bancos e financiamento", "href": "/beneficios#bancos", "descricao": "Crédito, consórcios e adquirência" },
+        { "rotulo": "Seguros", "href": "/beneficios#seguros", "descricao": "Corretoras parceiras do setor" },
+        { "rotulo": "Ferramentas e serviços", "href": "/beneficios#ferramentas", "descricao": "PriceFleet, Serasa, biometria, checklist" },
+        { "rotulo": "Assessoria", "href": "/beneficios#servicos", "descricao": "Jurídico, fiscal, operacional e 0800" },
+        { "rotulo": "Negócios", "href": "/beneficios#negocios", "descricao": "Fornecedores com condições diferenciadas" }
+      ]
+    },
+    {
+      "rotulo": "Notícias",
+      "href": "/noticias",
+      "resumo": "O que acontece no setor e na ABLA.",
+      "filhos": [
+        { "rotulo": "Notícias", "href": "/noticias", "descricao": "Novidades do setor e da associação" },
+        { "rotulo": "Artigos", "href": "/artigos", "descricao": "Opinião assinada de quem faz o setor" },
+        { "rotulo": "Eventos", "href": "/eventos", "descricao": "EXPO ABLA, Talks, cursos e encontros" },
+        { "rotulo": "Vídeos", "href": "/videos", "descricao": "Fala, Associado!, institucional e eventos" }
+      ]
+    },
+    { "rotulo": "Uniabla", "href": "https://www.uniabla.com.br/", "externo": true },
+    {
+      "rotulo": "Contato",
+      "href": "/contato",
+      "resumo": "Encontre o canal certo para o seu assunto.",
+      "filhos": [
+        { "rotulo": "Fale com a ABLA", "href": "/contato", "descricao": "Central de atendimento por assunto" },
+        { "rotulo": "Perguntas frequentes", "href": "/perguntas-frequentes", "descricao": "Respostas sobre multas, contratos e tributos" },
+        { "rotulo": "Imprensa", "href": "/imprensa", "descricao": "Assessoria de imprensa e porta-vozes" },
+        { "rotulo": "Seja parceiro", "href": "/seja-parceiro", "descricao": "Para montadoras, bancos e fornecedores" }
+      ]
+    }
+  ],
+  "rodape": {
+    "navegacao": [
+      { "rotulo": "Quem Somos", "href": "/quem-somos" },
+      { "rotulo": "Nossa história", "href": "/historias" },
+      { "rotulo": "Como atuamos", "href": "/modernizacao" },
+      { "rotulo": "Propósito, valores e qualidade", "href": "/grandes-principios" },
+      { "rotulo": "Diretoria", "href": "/diretoria" },
+      { "rotulo": "Onde estamos", "href": "/onde-estamos" },
+      { "rotulo": "Código de conduta", "href": "/codigo-de-conduta" },
+      { "rotulo": "Setor de Locação", "href": "/setor-de-locacao" },
+      { "rotulo": "Como abrir uma locadora", "href": "/como-abrir-uma-locadora" },
+      { "rotulo": "Benefícios", "href": "/beneficios" },
+      { "rotulo": "Associe-se", "href": "/associe-se" }
+    ],
+    "conteudo": [
+      { "rotulo": "Notícias", "href": "/noticias" },
+      { "rotulo": "Artigos", "href": "/artigos" },
+      { "rotulo": "Eventos", "href": "/eventos" },
+      { "rotulo": "Vídeos", "href": "/videos" },
+      { "rotulo": "Anuário ABLA", "href": "/anuario" }
+    ],
+    "atendimento": [
+      { "rotulo": "Contato", "href": "/contato" },
+      { "rotulo": "Perguntas frequentes", "href": "/perguntas-frequentes" },
+      { "rotulo": "Imprensa", "href": "/imprensa" },
+      { "rotulo": "Seja parceiro", "href": "/seja-parceiro" },
+      { "rotulo": "Área do Associado", "href": "/area-do-associado" },
+      { "rotulo": "Uniabla", "href": "https://www.uniabla.com.br/", "externo": true }
+    ],
+    "legal": [
+      { "rotulo": "Política de privacidade e cookies", "href": "/politica-de-privacidade" },
+      { "rotulo": "Acessibilidade", "href": "/acessibilidade" },
+      { "rotulo": "Busca", "href": "/busca" }
+    ]
+  }
+}

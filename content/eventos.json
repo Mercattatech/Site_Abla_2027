@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "expo-abla-2026",
+    "titulo": "EXPO ABLA 2026",
+    "tipo": "Feira e congresso",
+    "inicio": "2026-10-28",
+    "fim": "2026-10-29",
+    "local": "São Paulo Expo",
+    "cidade": "São Paulo/SP",
+    "endereco": null,
+    "organizador": "ABLA",
+    "resumo": "A 21ª edição do principal encontro da locação de veículos da América Latina reúne especialistas, empresários e executivos para debater competitividade, gestão e o futuro do setor.",
+    "descricao": [
+      { "type": "p", "text": "As principais transformações que vêm impactando a locação de veículos estarão em pauta na EXPO ABLA 2026, nos dias 28 e 29 de outubro, no São Paulo Expo. A programação reúne especialistas, empresários e executivos em torno dos temas que influenciam a competitividade, a gestão e o futuro do setor." },
+      { "type": "p", "text": "Em 2025, a EXPO ABLA reuniu cerca de dois mil participantes, 70 marcas expositoras e mais de 50 palestrantes, com aproximadamente 14 horas de conteúdo especializado. Em 2026, o evento chega à sua 21ª edição." }
+    ],
+    "programacao": [
+      "Cenário econômico pós-eleições: impactos sobre custos, crédito, renovação de frota e rentabilidade",
+      "Inteligência artificial aplicada aos negócios, com exemplos práticos para produtividade e eficiência",
+      "Tributação e suas novas regras",
+      "Gestão moderna das locadoras",
+      "Perspectivas de mercado para o próximo ciclo da locação de veículos no Brasil"
+    ],
+    "numerosEdicaoAnterior": [
+      { "valor": "~2 mil", "rotulo": "participantes em 2025" },
+      { "valor": "70", "rotulo": "marcas expositoras" },
+      { "valor": "50+", "rotulo": "palestrantes" },
+      { "valor": "~14 h", "rotulo": "de conteúdo" }
+    ],
+    "inscricao": { "href": "https://www.expoabla.com/", "rotulo": "Inscreva-se no portal da EXPO ABLA", "plataforma": "Portal oficial EXPO ABLA" },
+    "expositores": [{ "nome": "Banco Stellantis", "detalhe": "Estande B12 – financiamento de frotas" }],
+    "video": { "youtubeId": "MDWsvwDa48o", "titulo": "Como foi a EXPO ABLA 2025" },
+    "noticiaRelacionada": "expo-abla-2026-ja-tem-programacao-com-temas-definidos-",
+    "fonte": "Notícia ABLA de 30/07/2026 e banner do Banco Stellantis na home atual"
+  },
+  {
+    "slug": "curso-precificacao-para-locadoras-maceio-2026",
+    "titulo": "Curso Precificação para Locadoras de Veículos – Maceió/AL",
+    "tipo": "Curso",
+    "inicio": "2026-11-10",
+    "fim": "2026-11-10",
+    "local": "Maceió/AL",
+    "cidade": "Maceió/AL",
+    "endereco": null,
+    "organizador": "ABLA / Uniabla",
+    "resumo": "Curso presencial sobre precificação para locadoras de veículos.",
+    "descricao": [],
+    "programacao": [],
+    "inscricao": { "href": "https://app.associatec.com.br/AreaAssociados/abla?returnUrl=https://app.associatec.com.br/AreaAssociados/EventosPro/EventoProDetalhe/index/5684", "rotulo": "Ver detalhes e inscrição", "plataforma": "Plataforma de eventos da ABLA (Associatec)" },
+    "idAntigo": 5684,
+    "pendente": "[PENDENTE CLIENTE] local exato, horário, carga horária, valor e descrição (a página atual do evento está vazia)"
+  },
+  {
+    "slug": "talks-da-reforma-tributaria-ce-2026",
+    "titulo": "Talks da Reforma Tributária – CE",
+    "tipo": "Talks",
+    "inicio": "2026-11-17",
+    "fim": "2026-11-17",
+    "local": "Ceará",
+    "cidade": "CE",
+    "endereco": null,
+    "organizador": "ABLA",
+    "resumo": "Encontro para discutir os impactos da reforma tributária nas locadoras de veículos.",
+    "descricao": [],
+    "programacao": [],
+    "inscricao": { "href": "https://app.associatec.com.br/AreaAssociados/abla?returnUrl=https://app.associatec.com.br/AreaAssociados/EventosPro/EventoProDetalhe/index/5847", "rotulo": "Ver detalhes e inscrição", "plataforma": "Plataforma de eventos da ABLA (Associatec)" },
+    "idAntigo": 5847,
+    "pendente": "[PENDENTE CLIENTE] cidade, local, horário, palestrantes e descrição (a página atual do evento está vazia)"
+  },
+  {
+    "slug": "c-move-minas-gerais-2024",
+    "titulo": "C-MOVE Minas Gerais",
+    "tipo": "Congresso",
+    "inicio": "2024-08-22",
+    "fim": "2024-08-23",
+    "local": "Casa Fiat de Cultura",
+    "cidade": "Belo Horizonte/MG",
+    "endereco": "Praça da Liberdade, 10, Funcionários, Belo Horizonte/MG",
+    "organizador": "MES Eventos",
+    "resumo": "Congresso sobre mobilidade verde, com debates sobre hibridização do etanol e do hidrogênio verde, tendências de mercado e veículos elétricos.",
+    "descricao": [
+      { "type": "p", "text": "Congresso sobre mobilidade verde, com debates sobre hibridização do etanol e do hidrogênio verde, tendências de mercado e veículos elétricos. Incluiu palestras de especialistas e exposição de produtos e soluções de mobilidade." }
+    ],
+    "programacao": [],
+    "inscricao": { "href": "https://www.sympla.com.br/evento/c-move-minas-gerais/2486504", "rotulo": "Página do evento no Sympla", "plataforma": "Sympla" },
+    "fonte": "Página do evento no Sympla (banner da home atual)"
+  }
+]

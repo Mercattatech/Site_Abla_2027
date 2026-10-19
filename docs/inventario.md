@@ -5,10 +5,10 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 ## 1. Inventário
 
 ### Topo
-- [ ] Link "Associe-se" → /associe-se
-- [ ] Link "Área do Associado" → /area-do-associado (Associatec)
-- [ ] Redes sociais: X (twitter.com/Abla_br), Facebook (facebook.com/ablabrasil), Instagram (instagram.com/ablabrasil), LinkedIn (company/abla---associação-brasileira-das-locadoras-de-automóveis)
-- [ ] Logo ABLA + selo ISO 9001
+- [x] Link "Associe-se" → /associe-se
+- [x] Link "Área do Associado" → /area-do-associado (Associatec)
+- [x] Redes sociais: X (twitter.com/Abla_br), Facebook (facebook.com/ablabrasil), Instagram (instagram.com/ablabrasil), LinkedIn (company/abla---associação-brasileira-das-locadoras-de-automóveis)
+- [x] Logo ABLA + selo ISO 9001
 
 ### Menu principal
 - [ ] Quem Somos
@@ -22,7 +22,7 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 - [ ] Setor de Locação (/setor-de-locacao)
 - [ ] Notícias (/noticias e /destaques)
 - [ ] Benefícios (/beneficios)
-- [ ] Uniabla (externo: uniabla.com.br)
+- [x] Uniabla (externo: uniabla.com.br)
 - [ ] Contato (/contato)
 
 ### Home
@@ -69,15 +69,15 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
 - [ ] Botão "Quero ser Associado" (Associatec – cadastro PJ)
 
 ### Rodapé
-- [ ] Newsletter (cadastro de e-mail)
-- [ ] Redes sociais + linkme.bio/ablabrasil
-- [ ] ABLA São Paulo: R. Estela 515, Bloco A, 5º andar, Vila Mariana, CEP 04011-904, São Paulo/SP — (11) 5087-4100 — abla@abla.com.br — 0800 777 4200 (fora de SP)
-- [ ] ABLA Brasília: Ed. CNT, SAUS Quadra 01, Bloco J, Sala 511, CEP 70070-010, Brasília/DF — (61) 3225-6728 — adm.bsb@abla.com.br
-- [ ] Menu completo repetido
-- [ ] Logo Uniabla
+- [x] Newsletter (cadastro de e-mail)
+- [x] Redes sociais + linkme.bio/ablabrasil
+- [x] ABLA São Paulo: R. Estela 515, Bloco A, 5º andar, Vila Mariana, CEP 04011-904, São Paulo/SP — (11) 5087-4100 — abla@abla.com.br — 0800 777 4200 (fora de SP)
+- [x] ABLA Brasília: Ed. CNT, SAUS Quadra 01, Bloco J, Sala 511, CEP 70070-010, Brasília/DF — (61) 3225-6728 — adm.bsb@abla.com.br
+- [x] Menu completo repetido
+- [x] Logo Uniabla
 
 ### Técnico
-- [ ] Google Tag Manager GTM-NXPG59J
+- [x] Google Tag Manager GTM-NXPG59J
 - [ ] Todas as URLs atuais preservadas ou com redirect 301
 
 ### Levantado na Fase 01 (19/10/2026)
@@ -122,9 +122,9 @@ As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via edi
 ### Descobertos na Fase 01 (não constavam no inventário)
 - [ ] **Busca** no topo (`/Busca/Resultado/buscar?valorBusca=`): procura só em Notícias e **não funciona** (teste "ipva" = 0 resultados, embora exista a notícia "Entendimentos sobre o IPVA").
 - [ ] **Login da Área do Associado** (/area-do-associado → `/MinhaConta/Login`): campos CNPJ + Senha, link "Esqueci minha senha" (modal `/MinhaConta/RecuperacaoSenha/modal-recuperar-senha`), integra com `sistema.abla.com.br` (cookie de login externo). Cadastro de novo associado via `app.associatec.com.br/AreaAssociados/abla?returnUrl=…CadastroAssociadoPJ?idTipoAssociado=1314`.
-- [ ] **Newsletter**: campos Nome + E-mail (`POST /Mailings/Mailing/enviar`, via AJAX). Sem consentimento LGPD.
-- [ ] **Google Analytics 4 G-4V2ZLN2W6S** via gtag direto, em paralelo ao GTM.
-- [ ] **Popup na home** (`#modalPopupHome`, abre automaticamente): mecanismo ativo, sem conteúdo no momento do levantamento.
+- [x] **Newsletter**: campos Nome + E-mail (`POST /Mailings/Mailing/enviar`, via AJAX). Sem consentimento LGPD.
+- [x] **Google Analytics 4 G-4V2ZLN2W6S** via gtag direto, em paralelo ao GTM.
+- [x] **Popup na home** (`#modalPopupHome`, abre automaticamente): mecanismo ativo, sem conteúdo no momento do levantamento.
 - [ ] **Barra lateral das páginas internas**: linkme.bio + banner PriceFleet + banner Uniabla/WhatsApp (11) 93429-7652.
 - [ ] **Âncoras em /beneficios**: #descontos, #bancos, #seguros, #servicos, #negocios (devem ser preservadas).
 - [ ] **Anuário Brasileiro do Setor de Locação (Anuário ABLA)**: citado nas FAQs #271/#272 e em artigos como a principal fonte de dados do setor (edição 2026: faturamento de R$ 61,7 bi em 2025; investimento de R$ 79 bi em compra de veículos). **Não está hospedado no site.** `[PENDENTE CLIENTE]` arquivo PDF e autorização para publicar.
@@ -137,7 +137,7 @@ As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via edi
 - [ ] O "Banner Área do Associado" é a arte **"Preço Justo 2.0"**: o software PriceFleet/Preço Justo também é acessado pela Área do Associado. Banner PriceFleet: "Sistema de precificação ABLA, acesso gratuito, versão exclusiva para associados; automação, reforma tributária atualizada, rentabilidade, inteligência de dados".
 - [ ] Banner Uniabla: "Capacitar é investir no crescimento da sua locadora" (→ WhatsApp 93429-7652).
 - [ ] Banner do evento C-Move Minas Gerais (Sympla): o link existe, mas **sem imagem visível** no HTML atual.
-- [ ] Logos em uso: `logo-atualizado-2024.png` (header) e `logo-2024.png` (rodapé). Favicon: `abla-busca-google.png`.
+- [x] Logos em uso: `logo-atualizado-2024.png` (header) e `logo-2024.png` (rodapé). Favicon: `abla-busca-google.png`.
 
 #### Problemas técnicos adicionais (entram no diagnóstico)
 - Sem `robots.txt` e sem `sitemap.xml` (404, que exibe a página de erro padrão do ASP.NET com detalhes do servidor).

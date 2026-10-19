@@ -1,0 +1,101 @@
+{
+  "_nota": "Central de contato (docs/estrategia.md §3). Itens com 'pendente' têm finalidade inferida dos banners do site atual e precisam de confirmação do cliente.",
+  "assuntos": [
+    {
+      "id": "associacao",
+      "titulo": "Quero me associar",
+      "descricao": "Requisitos, documentos, taxa de adesão e contribuição associativa.",
+      "icone": "aperto",
+      "destino": "relacionamento@abla.com.br",
+      "canais": [
+        { "tipo": "email", "valor": "relacionamento@abla.com.br", "rotulo": "Relacionamento com associados" },
+        { "tipo": "email", "valor": "admsp@abla.com.br", "rotulo": "Administrativo (taxa e documentação)" }
+      ],
+      "link": { "href": "/associe-se", "rotulo": "Ver como se associar" },
+      "pendente": "[PENDENTE CLIENTE] confirmar qual e-mail é o principal e se há WhatsApp de relacionamento"
+    },
+    {
+      "id": "assessoria",
+      "titulo": "Sou associado e preciso de assessoria",
+      "descricao": "Dúvidas jurídicas, fiscais e operacionais: multas, sinistros, devolução de veículos, contratos.",
+      "icone": "balanca",
+      "destino": "abla@abla.com.br",
+      "canais": [
+        { "tipo": "telefone", "valor": "0800 777 4200", "href": "tel:08007774200", "rotulo": "Ligação gratuita (fora de São Paulo)" },
+        { "tipo": "telefone", "valor": "(11) 5087-4100", "href": "tel:+551150874100", "rotulo": "São Paulo" },
+        { "tipo": "email", "valor": "abla@abla.com.br", "rotulo": "E-mail da assessoria" }
+      ],
+      "link": { "href": "/perguntas-frequentes", "rotulo": "Consultar as perguntas frequentes" },
+      "pendente": "[PENDENTE CLIENTE] horário de atendimento"
+    },
+    {
+      "id": "servicos",
+      "titulo": "Serviços para locadoras e ofertas de parceiros",
+      "descricao": "Biometria facial, checklist de vistoria, consultas Serasa e condições comerciais de parceiros.",
+      "icone": "ferramenta",
+      "destino": "abla@abla.com.br",
+      "canais": [
+        { "tipo": "whatsapp", "valor": "(11) 99201-1110", "href": "https://wa.me/5511992011110?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20os%20servi%C3%A7os%20da%20ABLA%20para%20locadoras.", "rotulo": "WhatsApp – serviços e parcerias" },
+        { "tipo": "whatsapp", "valor": "(11) 91608-1013", "href": "https://wa.me/5511916081013?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20as%20consultas%20Serasa%20da%20ABLA.", "rotulo": "WhatsApp – consultas Serasa" }
+      ],
+      "link": { "href": "/beneficios#ferramentas", "rotulo": "Conhecer as ferramentas" },
+      "pendente": "[PENDENTE CLIENTE] finalidade dos dois números inferida dos banners atuais; confirmar"
+    },
+    {
+      "id": "uniabla",
+      "titulo": "Cursos e capacitação (Uniabla)",
+      "descricao": "Programa de cursos para gestores e equipes de locadoras.",
+      "icone": "capelo",
+      "destino": "abla@abla.com.br",
+      "canais": [
+        { "tipo": "whatsapp", "valor": "(11) 93429-7652", "href": "https://wa.me/5511934297652?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20os%20cursos%20da%20Uniabla.", "rotulo": "WhatsApp – Uniabla" },
+        { "tipo": "site", "valor": "uniabla.com.br", "href": "https://www.uniabla.com.br/", "rotulo": "Portal da Uniabla" }
+      ],
+      "pendente": "[PENDENTE CLIENTE] este número também aparece como WhatsApp geral no site atual; confirmar finalidade"
+    },
+    {
+      "id": "imprensa",
+      "titulo": "Imprensa",
+      "descricao": "Entrevistas, dados do setor e posicionamentos da ABLA.",
+      "icone": "megafone",
+      "destino": "olivo@abla.com.br",
+      "canais": [
+        { "tipo": "email", "valor": "olivo@abla.com.br", "rotulo": "Olivo Pucci – ABLA" },
+        { "tipo": "telefone", "valor": "(11) 97179-7674", "href": "tel:+5511971797674", "rotulo": "Olivo Pucci – celular" },
+        { "tipo": "email", "valor": "aurea@agenciaemfoco.com.br", "rotulo": "Aurea Figueira – EMFOCO Comunicação" }
+      ],
+      "link": { "href": "/imprensa", "rotulo": "Ir para a sala de imprensa" }
+    },
+    {
+      "id": "governo",
+      "titulo": "Governo, legislação e diretorias regionais",
+      "descricao": "Acompanhamento legislativo, questões jurídicas do setor e apoio às regionais.",
+      "icone": "predio",
+      "destino": "adm.bsb@abla.com.br",
+      "canais": [
+        { "tipo": "telefone", "valor": "(61) 3225-6728", "href": "tel:+556132256728", "rotulo": "ABLA Brasília" },
+        { "tipo": "email", "valor": "adm.bsb@abla.com.br", "rotulo": "ABLA Brasília" }
+      ]
+    },
+    {
+      "id": "parceria",
+      "titulo": "Quero ser parceiro ou fornecedor",
+      "descricao": "Montadoras, bancos, seguradoras e empresas de tecnologia que querem chegar às locadoras.",
+      "icone": "aperto",
+      "destino": "abla@abla.com.br",
+      "canais": [],
+      "link": { "href": "/seja-parceiro", "rotulo": "Ver formatos de parceria" },
+      "pendente": "[PENDENTE CLIENTE] e-mail responsável por parcerias"
+    },
+    {
+      "id": "outros",
+      "titulo": "Outros assuntos",
+      "descricao": "Qualquer outra mensagem para a ABLA.",
+      "icone": "chat",
+      "destino": "abla@abla.com.br",
+      "canais": [
+        { "tipo": "email", "valor": "abla@abla.com.br", "rotulo": "E-mail geral" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+import site from "@/content/site.json";
+import navegacao from "@/content/navegacao.json";
+
+export { site, navegacao };
+
+export type ItemNav = {
+  rotulo: string;
+  href: string;
+  externo?: boolean;
+  resumo?: string;
+  descricao?: string;
+  filhos?: ItemNav[];
+};
+
+export const NAV_PRINCIPAL = navegacao.principal as ItemNav[];
+
+export function cn(...classes: (string | false | null | undefined)[]) {
+  return classes.filter(Boolean).join(" ");
+}
+
+export function ehExterno(href: string) {
+  return /^https?:\/\//.test(href);
+}
+
+const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+
+/** "2026-10-08" → "8 de outubro de 2026" (sem depender de fuso horário). */
+export function dataPorExtenso(iso: string) {
+  const [a, m, d] = iso.split("-").map(Number);
+  return `${d} de ${MESES[m - 1]} de ${a}`;
+}
+
+/** "2026-10-08" → "08/10/2026" */
+export function dataCurta(iso: string) {
+  const [a, m, d] = iso.split("-");
+  return `${d}/${m}/${a}`;
+}
+
+export function slugify(s: string) {
+  return s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+/** Normaliza texto para busca: sem acento, minúsculo. */
+export function normalizar(s: string) {
+  return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+}

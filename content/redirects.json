@@ -1,0 +1,15 @@
+[
+  { "from": "/:path*", "to": "https://www.abla.com.br/:path*", "has": [{ "type": "host", "value": "abla.com.br" }], "motivo": "Canonicalização do host (sem www → www)" },
+  { "from": "/home", "to": "/", "motivo": "Conteúdo duplicado da home" },
+  { "from": "/destaques", "to": "/noticias", "motivo": "Listagem idêntica a /noticias" },
+  { "from": "/Noticias/Noticia", "to": "/noticias?pagina=:p", "has": [{ "type": "query", "key": "nroPagina", "value": "(?<p>\\d+)" }], "motivo": "Paginação antiga de notícias" },
+  { "from": "/Noticias/Noticia", "to": "/noticias", "motivo": "Rota antiga de notícias sem página" },
+  { "from": "/Artigos/Artigo", "to": "/artigos?pagina=:p", "has": [{ "type": "query", "key": "nroPagina", "value": "(?<p>\\d+)" }], "motivo": "Paginação antiga de artigos" },
+  { "from": "/Artigos/Artigo", "to": "/artigos", "motivo": "Rota antiga de artigos sem página" },
+  { "from": "/Associacao/PerguntasFrequentes", "to": "/perguntas-frequentes", "motivo": "Paginação antiga do FAQ (agora em categorias)" },
+  { "from": "/Busca/Resultado/buscar", "to": "/busca?q=:q", "has": [{ "type": "query", "key": "valorBusca", "value": "(?<q>.*)" }], "motivo": "Busca antiga" },
+  { "from": "/Busca/Resultado/buscar", "to": "/busca", "motivo": "Busca antiga sem termo" },
+  { "from": "/MinhaConta/Login", "to": "/area-do-associado", "motivo": "Login antigo da Área do Associado" },
+  { "from": "/MinhaConta/RecuperacaoSenha/:path*", "to": "/area-do-associado#esqueci-senha", "motivo": "Recuperação de senha antiga" },
+  { "from": "/FaleConosco/Contato/:path*", "to": "/contato", "motivo": "Endpoint antigo do formulário" }
+]

@@ -1,0 +1,7 @@
+{
+  "_nota": "Substitui o popup automático da home (#modalPopupHome). Ative preenchendo os campos e mudando 'ativo' para true. Troque o 'id' a cada novo aviso para que quem dispensou o anterior veja o novo.",
+  "ativo": false,
+  "id": "aviso-exemplo",
+  "texto": "",
+  "link": { "href": "", "rotulo": "" }
+}

@@ -1,0 +1,62 @@
+{
+  "_fonte": "Texto transcrito dos banners-imagem da home atual (diagnóstico 2: nenhum conteúdo dentro de imagem).",
+  "_pendente": "[PENDENTE CLIENTE] logos em alta resolução, autorização de uso e data de validade de cada oferta",
+  "ofertas": [
+    {
+      "id": "pricefleet",
+      "parceiro": "PriceFleet",
+      "categoria": "Ferramenta",
+      "titulo": "Sistema de precificação ABLA",
+      "descricao": "Acesso gratuito, em versão exclusiva para associados: automação inteligente, reforma tributária atualizada, visão da rentabilidade e inteligência de dados.",
+      "href": "https://abla.pricefleet.com.br/",
+      "cta": "Acessar o PriceFleet",
+      "exclusivo": true
+    },
+    {
+      "id": "serasa",
+      "parceiro": "Serasa",
+      "categoria": "Crédito",
+      "titulo": "Consulte crédito e situação cadastral",
+      "descricao": "Informações de crédito e situação cadastral de clientes e fornecedores. Sem franquia mínima: você paga só o que consultar. Faça uma consulta-teste para conhecer os relatórios.",
+      "href": "https://wa.me/5511916081013?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20as%20consultas%20Serasa%20da%20ABLA.",
+      "cta": "Falar no WhatsApp (11) 91608-1013",
+      "exclusivo": true
+    },
+    {
+      "id": "banco-stellantis",
+      "parceiro": "Banco Stellantis",
+      "categoria": "Financiamento",
+      "titulo": "Financiamento de frotas",
+      "descricao": "Atendimento personalizado, agilidade e condições especiais para frotistas. Na EXPO ABLA 2026, visite o estande B12.",
+      "href": "https://www.bancostellantis.com.br/frotistas/financiamento.html",
+      "cta": "Conhecer o financiamento para frotistas",
+      "exclusivo": false
+    },
+    {
+      "id": "chevrolet",
+      "parceiro": "Chevrolet – GM Envolve",
+      "categoria": "Montadora",
+      "titulo": "O novo Chevrolet Sonic chegou",
+      "descricao": "Conheça essa e outras novidades da Chevrolet na EXPO ABLA.",
+      "href": "https://www.chevrolet.com.br/gm-envolve",
+      "cta": "Conhecer o GM Envolve",
+      "exclusivo": false
+    },
+    {
+      "id": "byd",
+      "parceiro": "BYD",
+      "categoria": "Montadora",
+      "titulo": "Vendas diretas BYD",
+      "descricao": "Melhor investimento, maior economia: modelos com até 1.200 km de autonomia e mais economia por km rodado, segundo a fabricante. Consulte condições.",
+      "href": "https://wa.me/5511992011110?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20as%20vendas%20diretas%20BYD%20para%20associados%20ABLA.",
+      "cta": "Falar no WhatsApp (11) 99201-1110",
+      "exclusivo": false
+    }
+  ],
+  "servicos": [
+    { "id": "biometria", "titulo": "Biometria facial", "icone": "rosto", "descricao": "Confirmação de identidade do cliente no balcão, para prevenir fraudes na locação." },
+    { "id": "checklist", "titulo": "Checklist", "icone": "prancheta", "descricao": "Registro padronizado da vistoria do veículo na retirada e na devolução." },
+    { "id": "serasa", "titulo": "Consultas Serasa", "icone": "lupaCheck", "descricao": "Informações de crédito e situação cadastral de clientes e fornecedores, sem franquia mínima." }
+  ],
+  "_servicos_nota": "Os três serviços aparecem no banner 'Conheça os nossos serviços' da home atual ('soluções inteligentes que tornam o dia a dia da sua locadora mais seguro, ágil e eficiente'). As descrições de Biometria e Checklist são explicativas e precisam de validação: [PENDENTE CLIENTE]."
+}

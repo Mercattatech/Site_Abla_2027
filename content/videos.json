@@ -1,0 +1,16 @@
+{
+  "_fonte": "Vídeos do canal da ABLA no YouTube, embutidos hoje na home (seções Eventos, Fala, Associado! e Institucional). Títulos obtidos do próprio YouTube.",
+  "institucional": { "youtubeId": "iM398JKaCgY", "titulo": "Institucional ABLA" },
+  "eventos": [{ "youtubeId": "MDWsvwDa48o", "titulo": "EXPO ABLA 2025" }],
+  "depoimentos": [
+    { "youtubeId": "rQ453a1rpd8", "nome": "Carmem Marcela", "empresa": "Rovema Locadora", "titulo": "Carmem Marcela da Rovema Locadora", "citacao": null },
+    { "youtubeId": "G1-2AJigx8U", "nome": "Antonio Henrique", "empresa": "Caiena Locadora de Veículos", "titulo": "Antonio Henrique da Caiena Locadora de Veículos", "citacao": null },
+    { "youtubeId": "mh_Qe4hUYvE", "nome": "Christian Sérgio do Couto", "empresa": "Locadora Pollo Veículos", "titulo": "Christian Sérgio do Couto da Locadora Pollo Veículos", "citacao": null },
+    { "youtubeId": "_hfYydcpxxE", "nome": "Cláudia Marques", "empresa": "Experience Locadora", "titulo": "Cláudia Marques da Experience Locadora", "citacao": null },
+    { "youtubeId": "FX6ykMg04WA", "nome": "Vitor Couto", "empresa": "Locavel Locadora", "titulo": "Vitor Couto da Locavel Locadora", "citacao": null },
+    { "youtubeId": "YMuTULt7HAg", "nome": "Paulo Tarso", "empresa": "Cananéia Locadora", "titulo": "Paulo Tarso da Cananéia Locadora", "citacao": null },
+    { "youtubeId": "kxFcCWeZJJo", "nome": "Pâmela Seibel", "empresa": "Locadora Wincar Aluguel de Veículos", "titulo": "Pâmela Seibel da Locadora Wincar Aluguel de Veículos", "citacao": null },
+    { "youtubeId": "HEhteSYeZZI", "nome": "Hugo Picao", "empresa": "Locadora Mac Aluguel de Veículos", "titulo": "Hugo Picao da Locadora Mac Aluguel de Veículos", "citacao": null }
+  ],
+  "_pendente": "[PENDENTE CLIENTE] frases curtas de cada depoimento em texto (campo 'citacao') e confirmação de autorização de uso em destaque; legendas/transcrições dos vídeos (WCAG 1.2.2)"
+}
