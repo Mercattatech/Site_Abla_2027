@@ -59,6 +59,47 @@ export function jsonLdOrganizacao() {
   };
 }
 
+const EDITOR = { "@type": "Organization", "@id": `${site.url}/#organizacao`, name: site.nomeCompleto, logo: { "@type": "ImageObject", url: `${site.url}/marca/logo-abla-horizontal.png` } };
+
+/** NewsArticle (notícias) ou Article (artigos assinados). Datas em fuso de Brasília. */
+export function jsonLdArtigo(a: { tipo: "NewsArticle" | "Article"; titulo: string; descricao: string; caminho: string; data: string; imagem?: string; autor?: { nome: string; cargo?: string | null } }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": a.tipo,
+    headline: a.titulo.slice(0, 110),
+    description: a.descricao,
+    mainEntityOfPage: `${site.url}${a.caminho}`,
+    url: `${site.url}${a.caminho}`,
+    datePublished: `${a.data}T09:00:00-03:00`,
+    inLanguage: "pt-BR",
+    image: a.imagem ? [`${site.url}${a.imagem}`] : [`${site.url}/marca/logo-abla-horizontal.png`],
+    author: a.autor ? { "@type": "Person", name: a.autor.nome, ...(a.autor.cargo ? { jobTitle: a.autor.cargo } : {}) } : EDITOR,
+    publisher: EDITOR,
+  };
+}
+
+export function jsonLdEvento(e: { nome: string; descricao: string; inicio: string; fim: string; local: string; cidade: string; endereco: string | null; caminho: string; inscricao: string; organizador: string; encerrado: boolean }) {
+  const [cidade, uf] = e.cidade.split("/");
+  return {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    name: e.nome,
+    description: e.descricao,
+    startDate: e.inicio,
+    endDate: e.fim,
+    eventStatus: "https://schema.org/EventScheduled",
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    url: `${site.url}${e.caminho}`,
+    location: {
+      "@type": "Place",
+      name: e.local,
+      address: { "@type": "PostalAddress", ...(e.endereco ? { streetAddress: e.endereco } : {}), addressLocality: uf ? cidade : undefined, addressRegion: uf ?? cidade, addressCountry: "BR" },
+    },
+    organizer: { "@type": "Organization", name: e.organizador, url: site.url },
+    ...(e.encerrado ? {} : { offers: { "@type": "Offer", url: e.inscricao, availability: "https://schema.org/InStock" } }),
+  };
+}
+
 export function jsonLdBreadcrumb(itens: { nome: string; href: string }[]) {
   return {
     "@context": "https://schema.org",

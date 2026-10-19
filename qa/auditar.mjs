@@ -10,7 +10,7 @@ const AXE = fs.readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
 
 const args = process.argv.slice(2);
 const base = args.find((a) => a.startsWith("http")) ?? "http://localhost:3100";
-const opt = (n) => args.find((a) => a.startsWith(`--${n}=`))?.split("=")[1];
+const opt = (n) => args.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3);
 const rotas = (opt("rotas") ?? JSON.parse(fs.readFileSync(new URL("./rotas.json", import.meta.url), "utf8")).join(",")).split(",");
 const larguras = (opt("larguras") ?? "360,768,1280,1440").split(",").map(Number);
 const fotos = !args.includes("--sem-fotos");

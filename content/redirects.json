@@ -340,5 +340,20 @@
     "from": "/pergunta-frequente/285",
     "to": "/perguntas-frequentes/documentos-do-motorista-adicional",
     "motivo": "FAQ duplicada (igual à #277)"
+  },
+  {
+    "from": "/evento/5684",
+    "to": "/eventos/curso-precificacao-para-locadoras-maceio-2026",
+    "motivo": "Evento: id → slug"
+  },
+  {
+    "from": "/evento/5847",
+    "to": "/eventos/talks-da-reforma-tributaria-ce-2026",
+    "motivo": "Evento: id → slug"
+  },
+  {
+    "from": "/evento/:id",
+    "to": "/eventos",
+    "motivo": "Eventos antigos sem correspondência → listagem (acrescentar IDs antigos conhecidos acima desta regra)"
   }
 ]

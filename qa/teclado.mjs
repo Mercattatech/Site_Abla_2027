@@ -5,7 +5,7 @@ import puppeteer from "puppeteer-core";
 
 const args = process.argv.slice(2);
 const base = args.find((a) => a.startsWith("http")) ?? "http://localhost:3100";
-const opt = (n) => args.find((a) => a.startsWith(`--${n}=`))?.split("=")[1];
+const opt = (n) => args.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3);
 const rotas = (opt("rotas") ?? "/").split(",");
 const MAX = Number(opt("max") ?? 250);
 const CHROME = process.env.CHROME_PATH ?? "C:/Program Files/Google/Chrome/Application/chrome.exe";

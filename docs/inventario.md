@@ -20,7 +20,7 @@ Fonte da verdade do que existe hoje em https://www.abla.com.br. Todo item marcad
   - [x] Perguntas Frequentes (/perguntas-frequentes)
   - [x] Código de Conduta (/codigo-de-conduta)
 - [x] Setor de Locação (/setor-de-locacao)
-- [ ] Notícias (/noticias e /destaques)
+- [x] Notícias (/noticias e /destaques)
 - [x] Benefícios (/beneficios)
 - [x] Uniabla (externo: uniabla.com.br)
 - [ ] Contato (/contato)
@@ -113,11 +113,11 @@ As seções **não estão vazias**. Contêm vídeos do YouTube embutidos via edi
 - [x] Institucional: vídeo "Institucional ABLA" (iM398JKaCgY)
 
 #### Listagens de Notícias, Destaques, Artigos e Eventos
-- [ ] Notícias (/noticias): 5 por página, cerca de 52 páginas (~260 notícias), paginação `/Noticias/Noticia?nroPagina=N`, **sem filtros nem categorias**. Detalhe em `/noticia/{slug}` com data, título, imagem e corpo. Sem autor estruturado, sem compartilhamento e sem relacionadas.
-- [ ] Destaques (/destaques): **conteúdo idêntico a /noticias** (mesma listagem e paginação). É URL duplicada.
-- [ ] Artigos (/artigos): 5 por página, cerca de 15 páginas (~75 artigos), paginação `/Artigos/Artigo?nroPagina=N`, sem filtros. Detalhe em `/artigo/{slug}` com data, título, corpo e assinatura do autor no fim do texto (ex.: "Paulo Miguel Júnior é Vice-Presidente da ABLA"). Alguns trazem nota de republicação (ex.: SINDLOC-MG).
-- [ ] **Eventos (/eventos)** — *não constava no inventário*: listagem com data + título + "Acessar..." (2 eventos em 10/2026: Curso Precificação para Locadoras – Maceió/AL, 10/11/2026; Talks da Reforma Tributária – CE, 17/11/2026). Paginação. Não tem link em nenhum menu.
-- [ ] **Detalhe de evento (/evento/{id})**: no desktop a página fica praticamente vazia. No mobile redireciona para o Associatec EventosPro **com o slug de outra entidade ("abravet")**, provável bug.
+- [x] Notícias (/noticias): 5 por página, cerca de 52 páginas (~260 notícias), paginação `/Noticias/Noticia?nroPagina=N`, **sem filtros nem categorias**. Detalhe em `/noticia/{slug}` com data, título, imagem e corpo. Sem autor estruturado, sem compartilhamento e sem relacionadas.
+- [x] Destaques (/destaques): **conteúdo idêntico a /noticias** (mesma listagem e paginação). É URL duplicada.
+- [x] Artigos (/artigos): 5 por página, cerca de 15 páginas (~75 artigos), paginação `/Artigos/Artigo?nroPagina=N`, sem filtros. Detalhe em `/artigo/{slug}` com data, título, corpo e assinatura do autor no fim do texto (ex.: "Paulo Miguel Júnior é Vice-Presidente da ABLA"). Alguns trazem nota de republicação (ex.: SINDLOC-MG).
+- [x] **Eventos (/eventos)** — *não constava no inventário*: listagem com data + título + "Acessar..." (2 eventos em 10/2026: Curso Precificação para Locadoras – Maceió/AL, 10/11/2026; Talks da Reforma Tributária – CE, 17/11/2026). Paginação. Não tem link em nenhum menu.
+- [x] **Detalhe de evento (/evento/{id})**: no desktop a página fica praticamente vazia. No mobile redireciona para o Associatec EventosPro **com o slug de outra entidade ("abravet")**, provável bug.
 
 ### Descobertos na Fase 01 (não constavam no inventário)
 - [ ] **Busca** no topo (`/Busca/Resultado/buscar?valorBusca=`): procura só em Notícias e **não funciona** (teste "ipva" = 0 resultados, embora exista a notícia "Entendimentos sobre o IPVA").

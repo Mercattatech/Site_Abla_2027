@@ -10,7 +10,7 @@ Atualize este arquivo ao fim de cada fase. Leia-o antes de começar qualquer fas
 | 03 | Home | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 04 | Quem Somos | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 05 | Setor, Benefícios e Associe-se | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
-| 06 | Notícias, Artigos e Eventos | ⬜ Não iniciada | | |
+| 06 | Notícias, Artigos e Eventos | ✅ Concluída (execução contínua) | Execução contínua pedida pelo usuário | 19/10/2026 |
 | 07 | Contato e Área do Associado | ⬜ Não iniciada | | |
 | 08 | Revisão final | ⬜ Não iniciada | | |
 
@@ -189,6 +189,27 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
   - Faixa de valores da associação.
   - PDF do Anuário.
   - Validação das descrições de Biometria e Checklist (texto explicativo novo, a partir do banner).
+
+### Fase 06 — Notícias, Artigos e Eventos (19/10/2026)
+- O que foi feito:
+  - **/noticias:** destaque principal, grade, busca, filtro por tema e paginação de 9 por página. Tudo sincronizado com a URL (`?q=`, `?tema=`, `?pagina=`), para que filtros possam ser compartilhados. A 1ª página sai em HTML estático (fallback indexável).
+  - **/noticia/[slug]:** URL original preservada, inclusive slugs com hífen final ou duplo. Tem tema, data, tempo de leitura, imagem, corpo, compartilhamento por links simples (WhatsApp, LinkedIn, Facebook, X, copiar link), relacionadas (mesmo tema primeiro), NewsArticle e CTA "Ainda não é associado?".
+  - **/artigos e /artigo/[slug]:** cards com nome, cargo e foto do autor; página com bio ("Sobre o autor", a partir da assinatura do texto original), outros artigos e schema Article com o autor como Person.
+  - **/eventos:** próximos e realizados, recalculados diariamente (revalidate 24h).
+  - **/eventos/[slug]:** programação, números da edição anterior, vídeo, local, organização, plataforma de inscrição (portal EXPO ABLA, Associatec ou Sympla), expositores e notícia relacionada, com schema Event.
+  - **/videos (nova):** os 8 "Fala, Associado!", o institucional e a EXPO ABLA 2025.
+- Conteúdo de exemplo real migrado: 10 notícias, 6 artigos e 4 eventos (EXPO ABLA 2026, Curso Precificação – Maceió, Talks Reforma Tributária – CE, C-MOVE MG 2024).
+- Redirects: /evento/5684 e /evento/5847 → slugs novos; demais /evento/{id} → /eventos. /destaques → /noticias. Paginação antiga → `?pagina=`.
+- Decisões:
+  - As notícias atuais não têm categoria. Criei 5 temas editoriais (Tributação, Eventos, Associação, Capacitação, Mercado) e classifiquei as 10 migradas; o cliente pode renomear em `content/noticias/*.json`.
+  - O link de inscrição dos eventos do Associatec usa a organização "abla", corrigindo o "abravet" do site atual. `[PENDENTE TÉCNICO]` validar com a Associatec.
+- Verificação:
+  - 22 verificações (12 rotas × 360/1280) sem problemas.
+  - Teste em navegador: paginação (9 + 1), filtro por tema (3 em Tributação), busca ("ipva" encontra 1, a notícia que a busca atual não achava), resultado vazio com saída e select de tema atualizando a URL.
+  - JSON-LD presente: NewsArticle, Article, Event e BreadcrumbList.
+- Pendências:
+  - Migração das ~250 notícias e ~70 artigos restantes (o script de migração usado está descrito no relatório final).
+  - Detalhes dos eventos do Associatec (local, horário, valores).
 
 <!-- ### Fase XX
 - O que foi feito:
