@@ -3,6 +3,12 @@ import navegacao from "@/content/navegacao.json";
 
 export { site, navegacao };
 
+/**
+ * Homologação: na Vercel o site fica fora dos buscadores e sem GTM (visitas de teste não poluem o Analytics da ABLA).
+ * No lançamento, definir SITE_LANCADO=1 nas variáveis de ambiente da Vercel.
+ */
+export const homologacao = process.env.VERCEL === "1" && process.env.SITE_LANCADO !== "1";
+
 export type ItemNav = {
   rotulo: string;
   href: string;

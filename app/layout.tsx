@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Montserrat, Open_Sans } from "next/font/google";
 import "./globals.css";
-import { site } from "@/lib/site";
+import { site, homologacao } from "@/lib/site";
 import { VERSAO_CONSENTIMENTO } from "@/lib/consentimento";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -55,7 +55,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Footer />
         <ContatoFlutuante />
         <CookieBanner />
-        <Gtm gtmId={site.gtmId} />
+        {!homologacao && <Gtm gtmId={site.gtmId} />}
         <RastreadorCliques />
       </body>
     </html>

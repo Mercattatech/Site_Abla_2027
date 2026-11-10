@@ -258,6 +258,13 @@ Legenda: ⬜ Não iniciada · 🟨 Em andamento · 🟦 Aguardando revisão · �
 - **Scripts:** a migração foi versionada em `scripts/migracao/`.
 - **Saída:** `docs/relatorio-final.md`.
 
+### Homologação na Vercel (10/11/2026)
+- **Publicação:** `redesign-2027` incorporada à `main`. O preview para o cliente fica em `siteabla2027.vercel.app`.
+- **Modo homologação (`homologacao` em `lib/site.ts`):** vale para qualquer deploy na Vercel.
+  - `robots.txt` com `Disallow: /` e header `X-Robots-Tag: noindex, nofollow` em todas as páginas.
+  - GTM-NXPG59J não carrega, para que as visitas de teste não entrem no Analytics da ABLA.
+- **No lançamento:** definir `SITE_LANCADO=1` nas variáveis de ambiente da Vercel (Production) e fazer um novo deploy.
+
 <!-- ### Fase XX
 - O que foi feito:
 - Arquivos criados/alterados:

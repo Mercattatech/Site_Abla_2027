@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 import redirects from "./content/redirects.json";
 
+// Mesma regra de lib/site.ts (lá o import usa o alias "@/", que o next.config não resolve).
+const homologacao = process.env.VERCEL === "1" && process.env.SITE_LANCADO !== "1";
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
@@ -25,6 +28,8 @@ const nextConfig: NextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+          // Homologação (ver lib/site.ts): nenhuma página indexada antes do lançamento.
+          ...(homologacao ? [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] : []),
         ],
       },
     ];
