@@ -17,13 +17,28 @@ npm run build && npm start
 ```
 Página interna com tokens e componentes: `/design-system`.
 
-## Variáveis de ambiente (produção)
-| Variável | Para quê |
-|---|---|
-| `FORMS_WEBHOOK_URL` | Recebe os envios do formulário de contato e de parceria (JSON com e-mail de destino por assunto). |
-| `NEWSLETTER_WEBHOOK_URL` | Recebe as inscrições da newsletter (ferramenta de e-mail marketing). |
+## Variáveis de ambiente
+Veja o modelo em [`.env.example`](.env.example).
 
-Sem essas variáveis, em produção os formulários respondem com erro e indicam um canal alternativo. O site nunca simula um envio.
+| Variável | Escopo no Coolify | Para quê |
+|---|---|---|
+| `FORMS_WEBHOOK_URL` | Runtime | Recebe os envios do formulário de contato e de parceria (JSON com e-mail de destino por assunto). |
+| `NEWSLETTER_WEBHOOK_URL` | Runtime | Recebe as inscrições da newsletter (ferramenta de e-mail marketing). |
+| `SITE_LANCADO` | Buildtime + Runtime | Defina `1` no lançamento oficial para liberar indexação (`robots.txt` / sem `X-Robots-Tag`) e ativar o GTM. |
+| `HOMOLOGACAO` | Buildtime + Runtime (opcional) | Defina `1` para forçar modo homologação fora de Coolify/Vercel. |
+
+Sem `FORMS_WEBHOOK_URL` e `NEWSLETTER_WEBHOOK_URL`, em produção os formulários respondem com erro e indicam um canal alternativo. O site nunca simula um envio.
+
+## Deploy no Coolify
+1. Crie uma aplicação a partir do repositório Git e selecione:
+   - **Build Pack:** `Dockerfile`
+   - **Port Exposes:** `3000`
+   - **Healthcheck:** `/api/health` (já configurado também no `HEALTHCHECK` do `Dockerfile`)
+2. **Homologação automática:** enquanto `SITE_LANCADO` não for `1`, deploys no Coolify (onde `COOLIFY_URL` / `COOLIFY_RESOURCE_UUID` estão presentes) ficam automaticamente em modo homologação (`Disallow: /` no `robots.txt`, `X-Robots-Tag: noindex, nofollow` e GTM desligado).
+3. **Variáveis de ambiente:** configure `FORMS_WEBHOOK_URL` e `NEWSLETTER_WEBHOOK_URL` como variáveis **Runtime** (sem marcar Buildtime).
+4. **Virada para produção:**
+   - Configure os domínios `https://www.abla.com.br,https://abla.com.br` (o redirect sem `www` → `www` é feito pelo app).
+   - Adicione `SITE_LANCADO=1` marcando **Available at Buildtime** (e Runtime) e faça **redeploy**.
 
 ## Qualidade (com o servidor rodando em :3100)
 ```bash

@@ -4,10 +4,12 @@ import navegacao from "@/content/navegacao.json";
 export { site, navegacao };
 
 /**
- * Homologação: na Vercel o site fica fora dos buscadores e sem GTM (visitas de teste não poluem o Analytics da ABLA).
- * No lançamento, definir SITE_LANCADO=1 nas variáveis de ambiente da Vercel.
+ * Homologação: em deploys de nuvem (Coolify/Vercel) ou com HOMOLOGACAO=1, o site fica fora dos buscadores
+ * e sem GTM (visitas de teste não poluem o Analytics da ABLA).
+ * No lançamento, definir SITE_LANCADO=1 nas variáveis de ambiente (marcando Buildtime no Coolify) e fazer redeploy.
  */
-export const homologacao = process.env.VERCEL === "1" && process.env.SITE_LANCADO !== "1";
+const emNuvem = Boolean(process.env.VERCEL === "1" || process.env.COOLIFY_URL || process.env.COOLIFY_RESOURCE_UUID);
+export const homologacao = (process.env.HOMOLOGACAO === "1" || emNuvem) && process.env.SITE_LANCADO !== "1";
 
 export type ItemNav = {
   rotulo: string;

@@ -1,0 +1,14 @@
+.git
+.gitignore
+node_modules
+.next
+out
+qa
+qa-output
+docs
+scripts
+.cache-migracao
+.env*
+*.md
+.DS_Store
+*.tsbuildinfo

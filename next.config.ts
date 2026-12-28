@@ -2,9 +2,11 @@ import type { NextConfig } from "next";
 import redirects from "./content/redirects.json";
 
 // Mesma regra de lib/site.ts (lá o import usa o alias "@/", que o next.config não resolve).
-const homologacao = process.env.VERCEL === "1" && process.env.SITE_LANCADO !== "1";
+const emNuvem = Boolean(process.env.VERCEL === "1" || process.env.COOLIFY_URL || process.env.COOLIFY_RESOURCE_UUID);
+const homologacao = (process.env.HOMOLOGACAO === "1" || emNuvem) && process.env.SITE_LANCADO !== "1";
 
 const nextConfig: NextConfig = {
+  output: "standalone",
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
